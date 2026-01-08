@@ -1,0 +1,1139 @@
+{
+  "ftp://if0_40774061@ftpupload.net:21": {
+    ".htaccess": {
+      "type": "-",
+      "size": 534,
+      "lmtime": 0,
+      "modified": false
+    },
+    ".override": {
+      "type": "-",
+      "size": 0,
+      "lmtime": 0,
+      "modified": false
+    },
+    "DO NOT UPLOAD FILES HERE": {
+      "type": "-",
+      "size": 0,
+      "lmtime": 0,
+      "modified": false
+    },
+    "home": {},
+    "htdocs": {
+      ".htaccess": {
+        "type": "-",
+        "size": 1135,
+        "lmtime": 1767833724914.4697,
+        "modified": false
+      },
+      "README.md": {
+        "type": "-",
+        "size": 57,
+        "lmtime": 1767628216092.5474,
+        "modified": false
+      },
+      "about": {
+        "index.html": {
+          "type": "-",
+          "size": 9507,
+          "lmtime": 1767628216093.5457,
+          "modified": false
+        }
+      },
+      "api": {
+        "config.php": {
+          "type": "-",
+          "size": 183,
+          "lmtime": 1767628216094.542,
+          "modified": false
+        },
+        "db.inc": {
+          "type": "-",
+          "size": 408,
+          "lmtime": 1767628216094.542,
+          "modified": false
+        },
+        "gallery.php": {
+          "type": "-",
+          "size": 1090,
+          "lmtime": 1767628216095.539,
+          "modified": false
+        },
+        "insert_client.php": {
+          "type": "-",
+          "size": 2359,
+          "lmtime": 1767628216095.539,
+          "modified": false
+        },
+        "list-clients.php": {
+          "type": "-",
+          "size": 1362,
+          "lmtime": 1767628216096.5366,
+          "modified": false
+        }
+      },
+      "assets": {
+        "css": {
+          "gallery-slider.css": {
+            "type": "-",
+            "size": 725,
+            "lmtime": 1767628216097.534,
+            "modified": false
+          },
+          "styles.css": {
+            "type": "-",
+            "size": 7309,
+            "lmtime": 1767834866934.0166,
+            "modified": false
+          }
+        },
+        "images": {
+          "gallery": {
+            "image (1).png": {
+              "type": "-",
+              "size": 838320,
+              "lmtime": 1767628216106.5098,
+              "modified": false
+            },
+            "image (2).jpg.png": {
+              "type": "-",
+              "size": 715768,
+              "lmtime": 1767628216110.4988,
+              "modified": false
+            },
+            "image (3).jpg.png": {
+              "type": "-",
+              "size": 551459,
+              "lmtime": 1767628216113.491,
+              "modified": false
+            },
+            "image (4).jpg.png": {
+              "type": "-",
+              "size": 603995,
+              "lmtime": 1767628216119.4753,
+              "modified": false
+            }
+          },
+          "project1.svg": {
+            "type": "-",
+            "size": 1110,
+            "lmtime": 1767628216119.4753,
+            "modified": false
+          },
+          "project2.svg": {
+            "type": "-",
+            "size": 1257,
+            "lmtime": 1767628216120.473,
+            "modified": false
+          },
+          "project3.svg": {
+            "type": "-",
+            "size": 1276,
+            "lmtime": 1767628216121.4702,
+            "modified": false
+          },
+          "project4.svg": {
+            "type": "-",
+            "size": 1372,
+            "lmtime": 1767628216121.4702,
+            "modified": false
+          },
+          "project5.svg": {
+            "type": "-",
+            "size": 1476,
+            "lmtime": 1767628216122.4697,
+            "modified": false
+          },
+          "project6.svg": {
+            "type": "-",
+            "size": 1449,
+            "lmtime": 1767628216123.4646,
+            "modified": false
+          },
+          "test1.png": {
+            "type": "-",
+            "size": 313870,
+            "lmtime": 1767628216126.4565,
+            "modified": false
+          }
+        },
+        "js": {
+          "gallery-api-1.js": {
+            "type": "-",
+            "size": 1539,
+            "lmtime": 1767628216127.4543,
+            "modified": false
+          },
+          "gallery-api.js": {
+            "type": "-",
+            "size": 1626,
+            "lmtime": 1767628216128.4512,
+            "modified": false
+          },
+          "gallery-slider.js": {
+            "type": "-",
+            "size": 706,
+            "lmtime": 1767628216128.4512,
+            "modified": false
+          },
+          "insert-client.js": {
+            "type": "-",
+            "size": 1301,
+            "lmtime": 1767628216129.4485,
+            "modified": false
+          },
+          "main.js": {
+            "type": "-",
+            "size": 0,
+            "lmtime": 1767628216129.4485,
+            "modified": false
+          }
+        },
+        "templates": {
+          "gallery.mustache": {
+            "type": "-",
+            "size": 151,
+            "lmtime": 1767628216130.446,
+            "modified": false
+          },
+          "layout.mustache": {
+            "type": "-",
+            "size": 96,
+            "lmtime": 1767628216131.443,
+            "modified": false
+          },
+          "parent.mustache": {
+            "type": "-",
+            "size": 21,
+            "lmtime": 1767628216132.4404,
+            "modified": false
+          },
+          "test.mustache": {
+            "type": "-",
+            "size": 10,
+            "lmtime": 1767628216132.4404,
+            "modified": false
+          }
+        }
+      },
+      "blog": {
+        "1": {
+          "1.html": {
+            "type": "-",
+            "size": 5748,
+            "lmtime": 1767628216133.4377,
+            "modified": false
+          },
+          "2.html": {
+            "type": "-",
+            "size": 1049,
+            "lmtime": 1767628216134.4358,
+            "modified": false
+          }
+        },
+        "2025": {
+          "articles": {
+            "sample.html": {
+              "type": "-",
+              "size": 5747,
+              "lmtime": 1767628216136.4302,
+              "modified": false
+            }
+          },
+          "test.html": {
+            "type": "-",
+            "size": 5732,
+            "lmtime": 1767628216137.4272,
+            "modified": false
+          }
+        },
+        "article.html": {
+          "type": "-",
+          "size": 5629,
+          "lmtime": 1767628216137.4272,
+          "modified": false
+        },
+        "index.html": {
+          "type": "-",
+          "size": 6030,
+          "lmtime": 1767628216138.4246,
+          "modified": false
+        }
+      },
+      "child.html": {
+        "type": "-",
+        "size": 1333,
+        "lmtime": 1767628216139.4243,
+        "modified": false
+      },
+      "clients": {
+        "create_clients_table.sql": {
+          "type": "-",
+          "size": 0,
+          "lmtime": 1767628216140.4192,
+          "modified": false
+        },
+        "insert.html": {
+          "type": "-",
+          "size": 6169,
+          "lmtime": 1767628216141.4165,
+          "modified": false
+        },
+        "insert_client.html": {
+          "type": "-",
+          "size": 0,
+          "lmtime": 1767628216141.4165,
+          "modified": false
+        },
+        "insert_client.js": {
+          "type": "-",
+          "size": 0,
+          "lmtime": 1767628216141.4165,
+          "modified": false
+        },
+        "insert_client.php": {
+          "type": "-",
+          "size": 0,
+          "lmtime": 1767628216142.4138,
+          "modified": false
+        }
+      },
+      "compile.dev.js": {
+        "type": "-",
+        "size": 48558,
+        "lmtime": 1767628216143.4111,
+        "modified": false
+      },
+      "compile.js": {
+        "type": "-",
+        "size": 42870,
+        "lmtime": 1767833826894.3503,
+        "modified": false
+      },
+      "contact.html": {
+        "type": "-",
+        "size": 8366,
+        "lmtime": 1767628216145.4058,
+        "modified": false
+      },
+      "cv.html": {
+        "type": "-",
+        "size": 428,
+        "lmtime": 1767628216145.4058,
+        "modified": false
+      },
+      "gallery-api-1.html": {
+        "type": "-",
+        "size": 6131,
+        "lmtime": 1767628216146.403,
+        "modified": false
+      },
+      "gallery-api.html": {
+        "type": "-",
+        "size": 6129,
+        "lmtime": 1767628216148.398,
+        "modified": false
+      },
+      "gallery.html": {
+        "type": "-",
+        "size": 7195,
+        "lmtime": 1767628216148.398,
+        "modified": false
+      },
+      "index.html": {
+        "type": "-",
+        "size": 13117,
+        "lmtime": 1767835063184.5774,
+        "modified": false
+      },
+      "layouts": {
+        "layout.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835063225.468,
+          "modified": false
+        },
+        "parent.html": {
+          "type": "-",
+          "size": 710,
+          "lmtime": 1767835063575.4634,
+          "modified": false
+        },
+        "products.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835063732.1511,
+          "modified": false
+        }
+      },
+      "mustache-website": {},
+      "mustache-website.code-workspace": {
+        "type": "-",
+        "size": 309,
+        "lmtime": 1767628216151.3909,
+        "modified": false
+      },
+      "node_modules": {
+        ".bin": {
+          "mustache": {
+            "type": "-",
+            "size": 407,
+            "lmtime": 1767628216152.3877,
+            "modified": false
+          },
+          "mustache.cmd": {
+            "type": "-",
+            "size": 326,
+            "lmtime": 1767628216154.382,
+            "modified": false
+          },
+          "mustache.ps1": {
+            "type": "-",
+            "size": 837,
+            "lmtime": 1767628216154.382,
+            "modified": false
+          }
+        },
+        ".package-lock.json": {
+          "type": "-",
+          "size": 455,
+          "lmtime": 1767628216155.38,
+          "modified": false
+        },
+        "mustache": {
+          "CHANGELOG.md": {
+            "type": "-",
+            "size": 22855,
+            "lmtime": 1767628216156.3796,
+            "modified": false
+          },
+          "LICENSE": {
+            "type": "-",
+            "size": 1194,
+            "lmtime": 1767628216157.3752,
+            "modified": false
+          },
+          "bin": {
+            "mustache": {
+              "type": "-",
+              "size": 3618,
+              "lmtime": 1767628216160.3665,
+              "modified": false
+            }
+          },
+          "mustache.js": {
+            "type": "-",
+            "size": 25896,
+            "lmtime": 1767628216161.3633,
+            "modified": false
+          },
+          "mustache.min.js": {
+            "type": "-",
+            "size": 11791,
+            "lmtime": 1767628216162.3606,
+            "modified": false
+          },
+          "mustache.mjs": {
+            "type": "-",
+            "size": 24286,
+            "lmtime": 1767628216162.3606,
+            "modified": false
+          },
+          "package.json": {
+            "type": "-",
+            "size": 2120,
+            "lmtime": 1767628216163.358,
+            "modified": false
+          },
+          "README.md": {
+            "type": "-",
+            "size": 17447,
+            "lmtime": 1767628216158.371,
+            "modified": false
+          },
+          "wrappers": {
+            "dojo": {
+              "mustache.js.post": {
+                "type": "-",
+                "size": 61,
+                "lmtime": 1767628216164.356,
+                "modified": false
+              },
+              "mustache.js.pre": {
+                "type": "-",
+                "size": 201,
+                "lmtime": 1767628216164.356,
+                "modified": false
+              }
+            },
+            "jquery": {
+              "mustache.js.post": {
+                "type": "-",
+                "size": 372,
+                "lmtime": 1767628216165.3525,
+                "modified": false
+              },
+              "mustache.js.pre": {
+                "type": "-",
+                "size": 150,
+                "lmtime": 1767628216165.3525,
+                "modified": false
+              }
+            },
+            "mootools": {
+              "mustache.js.post": {
+                "type": "-",
+                "size": 133,
+                "lmtime": 1767628216166.3499,
+                "modified": false
+              },
+              "mustache.js.pre": {
+                "type": "-",
+                "size": 16,
+                "lmtime": 1767628216167.3472,
+                "modified": false
+              }
+            },
+            "qooxdoo": {
+              "mustache.js.post": {
+                "type": "-",
+                "size": 192,
+                "lmtime": 1767628216168.3452,
+                "modified": false
+              },
+              "mustache.js.pre": {
+                "type": "-",
+                "size": 6548,
+                "lmtime": 1767628216168.3452,
+                "modified": false
+              }
+            },
+            "yui3": {
+              "mustache.js.post": {
+                "type": "-",
+                "size": 49,
+                "lmtime": 1767628216169.342,
+                "modified": false
+              },
+              "mustache.js.pre": {
+                "type": "-",
+                "size": 35,
+                "lmtime": 1767628216170.3403,
+                "modified": false
+              }
+            }
+          }
+        }
+      },
+      "package-lock.json": {
+        "type": "-",
+        "size": 538,
+        "lmtime": 1767628216170.3403,
+        "modified": false
+      },
+      "package.json": {
+        "type": "-",
+        "size": 58,
+        "lmtime": 1767628216171.337,
+        "modified": false
+      },
+      "pages": {
+        "about": {
+          "index.html": {
+            "type": "-",
+            "size": 9168,
+            "lmtime": 1767835063765.3293,
+            "modified": false
+          }
+        },
+        "blog": {
+          "1": {
+            "1.html": {
+              "type": "-",
+              "size": 9168,
+              "lmtime": 1767835063799.226,
+              "modified": false
+            },
+            "2.html": {
+              "type": "-",
+              "size": 1049,
+              "lmtime": 1767835063862.4558,
+              "modified": false
+            }
+          },
+          "2025": {
+            "articles": {
+              "sample.html": {
+                "type": "-",
+                "size": 9168,
+                "lmtime": 1767835063902.4546,
+                "modified": false
+              }
+            },
+            "test.html": {
+              "type": "-",
+              "size": 9168,
+              "lmtime": 1767835063963.293,
+              "modified": false
+            }
+          },
+          "article.html": {
+            "type": "-",
+            "size": 9168,
+            "lmtime": 1767835064001.7263,
+            "modified": false
+          },
+          "index.html": {
+            "type": "-",
+            "size": 9168,
+            "lmtime": 1767835064038.6274,
+            "modified": false
+          }
+        },
+        "child.html": {
+          "type": "-",
+          "size": 1372,
+          "lmtime": 1767835064082.5872,
+          "modified": false
+        },
+        "clients": {
+          "insert.html": {
+            "type": "-",
+            "size": 9168,
+            "lmtime": 1767835064118.529,
+            "modified": false
+          }
+        },
+        "contact.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835064151.2146,
+          "modified": false
+        },
+        "gallery-api-1.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835064184.8892,
+          "modified": false
+        },
+        "gallery-api.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835064222.7476,
+          "modified": false
+        },
+        "gallery.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835064263.638,
+          "modified": false
+        },
+        "index.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835064285.5803,
+          "modified": false
+        },
+        "products": {
+          "product1.html": {
+            "type": "-",
+            "size": 9168,
+            "lmtime": 1767835064358.6543,
+            "modified": false
+          },
+          "product2.html": {
+            "type": "-",
+            "size": 9168,
+            "lmtime": 1767835064407.5217,
+            "modified": false
+          }
+        },
+        "products.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835064429.4626,
+          "modified": false
+        },
+        "projects.html": {
+          "type": "-",
+          "size": 9168,
+          "lmtime": 1767835064479.1025,
+          "modified": false
+        }
+      },
+      "partials": {
+        "contact-form.html": {
+          "type": "-",
+          "size": 841,
+          "lmtime": 1767835064573.6292,
+          "modified": false
+        },
+        "contact-info-cards.html": {
+          "type": "-",
+          "size": 663,
+          "lmtime": 1767835064597.7573,
+          "modified": false
+        },
+        "feature-card.html": {
+          "type": "-",
+          "size": 184,
+          "lmtime": 1767835064629.3372,
+          "modified": false
+        },
+        "footer.html": {
+          "type": "-",
+          "size": 6610,
+          "lmtime": 1767835064701.1917,
+          "modified": false
+        },
+        "header.html": {
+          "type": "-",
+          "size": 1809,
+          "lmtime": 1767835065018.344,
+          "modified": false
+        },
+        "metadata.html": {
+          "type": "-",
+          "size": 590,
+          "lmtime": 1767835065116.3794,
+          "modified": false
+        },
+        "project-card.html": {
+          "type": "-",
+          "size": 712,
+          "lmtime": 1767835065146.353,
+          "modified": false
+        },
+        "scripts.html": {
+          "type": "-",
+          "size": 5,
+          "lmtime": 1767835065199.5222,
+          "modified": false
+        },
+        "skills-section.html": {
+          "type": "-",
+          "size": 483,
+          "lmtime": 1767835065226.4512,
+          "modified": false
+        },
+        "social.html": {
+          "type": "-",
+          "size": 250,
+          "lmtime": 1767835065250.9492,
+          "modified": false
+        },
+        "styles.html": {
+          "type": "-",
+          "size": 7,
+          "lmtime": 1767835065281.7756,
+          "modified": false
+        },
+        "timeline-item.html": {
+          "type": "-",
+          "size": 238,
+          "lmtime": 1767835065316.0852,
+          "modified": false
+        }
+      },
+      "products": {
+        "product1.html": {
+          "type": "-",
+          "size": 5373,
+          "lmtime": 1767628216173.3318,
+          "modified": false
+        },
+        "product2.html": {
+          "type": "-",
+          "size": 5390,
+          "lmtime": 1767628216173.3318,
+          "modified": false
+        }
+      },
+      "products.html": {
+        "type": "-",
+        "size": 5502,
+        "lmtime": 1767628216172.335,
+        "modified": false
+      },
+      "projects.html": {
+        "type": "-",
+        "size": 17664,
+        "lmtime": 1767628216174.3293,
+        "modified": false
+      },
+      "settings.json": {
+        "type": "-",
+        "size": 332,
+        "lmtime": 1767833777121.2058,
+        "modified": false
+      },
+      "templates": {
+        "data": {
+          "about": {
+            "index.json": {
+              "type": "-",
+              "size": 1786,
+              "lmtime": 1767628216176.324,
+              "modified": false
+            }
+          },
+          "about.json": {
+            "type": "-",
+            "size": 1786,
+            "lmtime": 1767628216175.3264,
+            "modified": false
+          },
+          "blog": {
+            "1": {
+              "1.json": {
+                "type": "-",
+                "size": 497,
+                "lmtime": 1767628216177.1465,
+                "modified": false
+              },
+              "2.json": {
+                "type": "-",
+                "size": 494,
+                "lmtime": 1767628216177.1465,
+                "modified": false
+              }
+            },
+            "2025": {
+              "articles": {
+                "sample.json": {
+                  "type": "-",
+                  "size": 489,
+                  "lmtime": 1767628216178.436,
+                  "modified": false
+                }
+              },
+              "test.json": {
+                "type": "-",
+                "size": 515,
+                "lmtime": 1767628216178.436,
+                "modified": false
+              }
+            },
+            "article.json": {
+              "type": "-",
+              "size": 457,
+              "lmtime": 1767628216179.6628,
+              "modified": false
+            },
+            "index.json": {
+              "type": "-",
+              "size": 1126,
+              "lmtime": 1767628216179.6628,
+              "modified": false
+            }
+          },
+          "clients": {
+            "insert.json": {
+              "type": "-",
+              "size": 961,
+              "lmtime": 1767628216180.6619,
+              "modified": false
+            }
+          },
+          "contact.json": {
+            "type": "-",
+            "size": 932,
+            "lmtime": 1767628216181.111,
+            "modified": false
+          },
+          "data.json": {
+            "type": "-",
+            "size": 3802,
+            "lmtime": 1767833436746.4575,
+            "modified": false
+          },
+          "footer.json": {
+            "type": "-",
+            "size": 3950,
+            "lmtime": 1767832835945.391,
+            "modified": false
+          },
+          "gallery-api-1.json": {
+            "type": "-",
+            "size": 1003,
+            "lmtime": 1767628216181.111,
+            "modified": false
+          },
+          "gallery-api.json": {
+            "type": "-",
+            "size": 1001,
+            "lmtime": 1767628216181.9229,
+            "modified": false
+          },
+          "gallery.json": {
+            "type": "-",
+            "size": 1537,
+            "lmtime": 1767628216181.9229,
+            "modified": false
+          },
+          "global.json": {
+            "type": "-",
+            "size": 1280,
+            "lmtime": 1767833902089.6995,
+            "modified": false
+          },
+          "index.json": {
+            "type": "-",
+            "size": 1120,
+            "lmtime": 1767630577054.2185,
+            "modified": true
+          },
+          "projects.json": {
+            "type": "-",
+            "size": 2342,
+            "lmtime": 1767628216183.611,
+            "modified": false
+          }
+        },
+        "index.mustache": {
+          "type": "-",
+          "size": 4659,
+          "lmtime": 1767835031381.3435,
+          "modified": false
+        },
+        "layouts": {
+          "layout.mustache": {
+            "type": "-",
+            "size": 1928,
+            "lmtime": 1767835029045.869,
+            "modified": false
+          },
+          "parent.mustache": {
+            "type": "-",
+            "size": 816,
+            "lmtime": 1767628216184.558,
+            "modified": false
+          },
+          "products.mustache": {
+            "type": "-",
+            "size": 206,
+            "lmtime": 1767628216185.561,
+            "modified": false
+          }
+        },
+        "pages": {
+          "about": {
+            "index.mustache": {
+              "type": "-",
+              "size": 1024,
+              "lmtime": 1767628216186.558,
+              "modified": false
+            }
+          },
+          "blog": {
+            "1": {
+              "1.mustache": {
+                "type": "-",
+                "size": 511,
+                "lmtime": 1767628216187.85,
+                "modified": false
+              },
+              "2.mustache": {
+                "type": "-",
+                "size": 407,
+                "lmtime": 1767628216188.855,
+                "modified": false
+              }
+            },
+            "2025": {
+              "articles": {
+                "sample.mustache": {
+                  "type": "-",
+                  "size": 511,
+                  "lmtime": 1767628216189.848,
+                  "modified": false
+                }
+              },
+              "test.mustache": {
+                "type": "-",
+                "size": 489,
+                "lmtime": 1767628216189.848,
+                "modified": false
+              }
+            },
+            "article.mustache": {
+              "type": "-",
+              "size": 404,
+              "lmtime": 1767628216190.8452,
+              "modified": false
+            },
+            "index.mustache": {
+              "type": "-",
+              "size": 818,
+              "lmtime": 1767628216190.8452,
+              "modified": false
+            }
+          },
+          "child.mustache": {
+            "type": "-",
+            "size": 809,
+            "lmtime": 1767628216191.8423,
+            "modified": false
+          },
+          "clients": {
+            "insert.mustache": {
+              "type": "-",
+              "size": 362,
+              "lmtime": 1767628216192.6392,
+              "modified": false
+            }
+          },
+          "contact.mustache": {
+            "type": "-",
+            "size": 877,
+            "lmtime": 1767628216193.0696,
+            "modified": false
+          },
+          "gallery-api-1.mustache": {
+            "type": "-",
+            "size": 226,
+            "lmtime": 1767628216193.5356,
+            "modified": false
+          },
+          "gallery-api.mustache": {
+            "type": "-",
+            "size": 226,
+            "lmtime": 1767628216193.5356,
+            "modified": false
+          },
+          "gallery.mustache": {
+            "type": "-",
+            "size": 541,
+            "lmtime": 1767628216193.5356,
+            "modified": false
+          },
+          "index.mustache": {
+            "type": "-",
+            "size": 1245,
+            "lmtime": 1767628216194.652,
+            "modified": false
+          },
+          "products": {
+            "product1.mustache": {
+              "type": "-",
+              "size": 142,
+              "lmtime": 1767628216195.6218,
+              "modified": false
+            },
+            "product2.mustache": {
+              "type": "-",
+              "size": 2740,
+              "lmtime": 1767628216195.6218,
+              "modified": false
+            }
+          },
+          "products.mustache": {
+            "type": "-",
+            "size": 285,
+            "lmtime": 1767628216194.652,
+            "modified": false
+          },
+          "projects.mustache": {
+            "type": "-",
+            "size": 818,
+            "lmtime": 1767628216196.6206,
+            "modified": false
+          }
+        },
+        "partials": {
+          "analytics.mustache": {
+            "type": "-",
+            "size": 0,
+            "lmtime": 1767628216197.0762,
+            "modified": false
+          },
+          "comments.mustache": {
+            "type": "-",
+            "size": 0,
+            "lmtime": 1767628216197.6968,
+            "modified": false
+          },
+          "contact-form.mustache": {
+            "type": "-",
+            "size": 841,
+            "lmtime": 1767628216198.0154,
+            "modified": false
+          },
+          "contact-info-cards.mustache": {
+            "type": "-",
+            "size": 663,
+            "lmtime": 1767628216198.0154,
+            "modified": false
+          },
+          "feature-card.mustache": {
+            "type": "-",
+            "size": 216,
+            "lmtime": 1767628216198.8103,
+            "modified": false
+          },
+          "footer.mustache": {
+            "type": "-",
+            "size": 4422,
+            "lmtime": 1767832835945.391,
+            "modified": false
+          },
+          "header.mustache": {
+            "type": "-",
+            "size": 1487,
+            "lmtime": 1767628216199.618,
+            "modified": false
+          },
+          "metadata.mustache": {
+            "type": "-",
+            "size": 856,
+            "lmtime": 1767628216199.618,
+            "modified": false
+          },
+          "project-card.mustache": {
+            "type": "-",
+            "size": 1603,
+            "lmtime": 1767628216200.4268,
+            "modified": false
+          },
+          "scripts.mustache": {
+            "type": "-",
+            "size": 89,
+            "lmtime": 1767628216200.4268,
+            "modified": false
+          },
+          "skills-section.mustache": {
+            "type": "-",
+            "size": 799,
+            "lmtime": 1767628216201.4258,
+            "modified": false
+          },
+          "social.mustache": {
+            "type": "-",
+            "size": 286,
+            "lmtime": 1767628216201.9663,
+            "modified": false
+          },
+          "styles.mustache": {
+            "type": "-",
+            "size": 72,
+            "lmtime": 1767628216201.9663,
+            "modified": false
+          },
+          "timeline-item.mustache": {
+            "type": "-",
+            "size": 271,
+            "lmtime": 1767628216202.8147,
+            "modified": false
+          }
+        }
+      },
+      "test.js": {
+        "type": "-",
+        "size": 211,
+        "lmtime": 1767628216202.8147,
+        "modified": false
+      }
+    }
+  },
+  "$version": 1
+}

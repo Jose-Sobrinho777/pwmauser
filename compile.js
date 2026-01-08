@@ -101,11 +101,11 @@ function convertRelativeUrlsInHtml(htmlContent) {
 }
 
 // Configuration using settings
-    const templatesDir = path.join(__dirname, settings.templates);
-    const partialsDir = path.join(__dirname, settings.partials);
-    const layoutsDir = path.join(__dirname, settings.layouts);
-    const dataDir = path.join(__dirname, settings.data);
-    const outputBasePath = __dirname;
+const templatesDir = path.join(__dirname, settings.templates);
+const partialsDir = path.join(__dirname, settings.partials);
+const layoutsDir = path.join(__dirname, settings.layout ? path.dirname(settings.layout) : 'templates/layouts');
+const dataDir = path.join(__dirname, settings.data);
+const outputBasePath = __dirname;
 
 
 
@@ -344,11 +344,23 @@ function loadPageData(templateInfo) {
         let dataPath = templateInfo.template.replace('.mustache', '.json');
         dataPath = path.join(dataDir, dataPath);
 
+        // Load footer data
+        let footerData = {};
+        try {
+            const footerDataPath = path.join(dataDir, 'footer.json');
+            if (fs.existsSync(footerDataPath)) {
+                const footerContent = fs.readFileSync(footerDataPath, 'utf8');
+                footerData = JSON.parse(footerContent);
+            }
+        } catch (error) {
+            console.warn('⚠️  Could not load footer data:', error.message);
+        }
+
         if (fs.existsSync(dataPath)) {
             const pageDataContent = fs.readFileSync(dataPath, 'utf8');
             const pageData = JSON.parse(pageDataContent);
 
-            let mergedData = { ...data, ...pageData };
+            let mergedData = { ...data, ...pageData, ...footerData };
 
             // Convert relative URLs to absolute URLs
             if (siteUrl) {
@@ -390,7 +402,7 @@ function loadPageData(templateInfo) {
             return mergedData;
         } else {
             console.warn(`⚠️  No specific data file found for ${templateInfo.template}, using global data only`);
-            let globalData = { ...data };
+            let globalData = { ...data, ...footerData };
 
             if (siteUrl) {
                 globalData = convertRelativeToAbsolute(globalData);

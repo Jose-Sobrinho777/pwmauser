@@ -1,10 +1,12 @@
 {
-  "siteUrl": "http://localhost/Mustache-website/",
+  "siteUrl": "https://pwmauserjoselauradiogo.infinityfree.me",
   "mustache.compiler": {
-    "templates": "templates/pages",
-    "layouts": "templates/layouts",
+    "output": ".",
+    "templates": "templates",
+    "layout": "templates/layouts/layout.mustache",
     "partials": "templates/partials",
     "data": "templates/data",
-    "createDirectories": true
-   }
+    "createDirectories": true,
+    "validateOutput": true
+  }
 }

@@ -1,33 +1,89 @@
-<footer class="footer">
+<footer>
+  <div class="container">
+    <!-- Top Yellow Bar -->
+    <div class="footer-top-bar">
+      <div class="footer-contact-buttons">
+        <a href="mailto:{{company.email}}" class="footer-contact-btn">{{company.email}}</a>
+        <a href="tel:{{company.phone}}" class="footer-contact-btn underline">{{company.phoneFormatted}}</a>
+      </div>
+      <div class="footer-logos">
+        {{#logos}}
+        <img src="{{src}}" alt="{{alt}}" style="height: {{height}};">
+        {{/logos}}
+      </div>
+    </div>
+    <!-- Main Footer Content -->
     <div class="footer-content">
-        <div class="footer-section">
-            <h3>Connect With Me</h3>
-            <div class="social-links">
-                <a href="#" class="social-link">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="#" class="social-link">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="#" class="social-link">
-                    <i class="fab fa-twitter"></i>
-                </a>
-                <a href="#" class="social-link">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
+      <!-- Left Column -->
+      <div class="footer-left">
+        <!-- Logo -->
+        <svg class="footer-logo" viewBox="0 0 115 73" xmlns="http://www.w3.org/2000/svg" style="fill: #F1352B;">
+          <path d="M114.432 14.3403C114.605 12.4453 113.913 10.5074 112.365 9.15832L103.642 1.55663C101.055 -0.702464 97.1043 -0.456214 94.8317 2.10267L69.3217 30.7429V14.2868L69.2784 14.3296C69.4516 12.4346 68.759 10.4967 67.2112 9.14763L58.4879 1.54592C55.9009 -0.713171 51.9506 -0.466921 49.6777 2.09196L24.1354 30.7643V30.7214L0.941607 56.7386C0.335515 57.4238 0 58.3015 0 59.2226V68.4193C0 70.4859 1.69922 72.1666 3.78808 72.1666H13.5938C14.9358 72.1666 16.2237 71.6101 17.1437 70.6355C18.5615 69.1153 19.5681 68.0446 19.6114 67.9911L49.5805 34.608C51.8207 32.0598 55.7497 31.8242 58.293 34.0942C60.8038 36.3317 60.8796 40.2184 58.6608 42.745L45.6082 57.5521C45.3595 58.0662 45.2079 58.6228 45.2079 59.2009V68.4407C45.2079 70.5072 46.9073 72.1882 48.9958 72.1882H58.7258C60.0353 72.1882 61.2911 71.6422 62.1784 70.6893C63.6179 69.1583 64.6354 68.0555 64.6787 68.0125L94.6476 34.6294C96.8881 32.0812 100.817 31.8456 103.36 34.1155C105.871 36.353 105.958 40.2397 103.728 42.7663L92.1585 55.8819C91.011 57.1882 90.3725 58.8583 90.3725 60.5928V66.0211C90.3725 68.3445 91.682 70.3465 93.5976 71.3958C94.496 71.8883 95.5136 72.1882 96.6066 72.1882H108.231C111.683 72.1882 114.475 69.4257 114.475 66.0106V14.2975L114.432 14.3403Z" />
+        </svg>
+        <!-- Company Name -->
+        <div class="footer-company-name">{{company.name}}</div>
+        <!-- Social Icons -->
+        <div class="footer-social">
+          {{#socialIcons}}
+          <a href="{{url}}" class="social-icon" title="{{name}}">{{icon}}</a>
+          {{/socialIcons}}
         </div>
-        <div class="footer-section">
-            <h3>Quick Links</h3>
-            <ul class="footer-links">
-                <li><a href="{{site.url}}/index.html">Home</a></li>
-                <li><a href="{{site.url}}/about/index.html">About</a></li>
-                <li><a href="{{site.url}}/projects.html">Projectos</a></li>
-                <li><a href="{{site.url}}/contact.html">Contactos</a></li>
-            </ul>
+        <!-- Copyright -->
+        <div class="footer-copyright">
+          NIF {{company.nif}} | {{company.location}} {{currentYear}} © Todos os direitos reservados
         </div>
+        <!-- Legal Text -->
+        <div class="footer-legal">
+          {{company.legalText}}
+        </div>
+        <!-- Certifications -->
+        <img src="{{certifications.src}}" alt="{{certifications.alt}}" class="footer-certifications">
+      </div>
+      <!-- Right Columns - Links -->
+      <div class="footer-links-grid">
+        <!-- SERVIÇOS Column -->
+        <div class="footer-column">
+          <h4>{{columns.services.title}}</h4>
+          <ul>
+            {{#columns.services.links}}
+            <li><a href="{{link}}">{{name}}</a></li>
+            {{/columns.services.links}}
+          </ul>
+          <h4 style="margin-top: 2rem;">{{columns.international.title}}</h4>
+          <button class="language-selector">
+            <img src="{{language.flagSrc}}" alt="{{language.name}}">
+            <span>{{language.code}}</span>
+            <span>▼</span>
+          </button>
+        </div>
+        <!-- LOJAS MAUSER Column -->
+        <div class="footer-column">
+          <h4>{{columns.stores.title}}</h4>
+          <ul>
+            {{#columns.stores.links}}
+            <li><a href="{{link}}">{{name}}</a></li>
+            {{/columns.stores.links}}
+          </ul>
+        </div>
+        <!-- ENCOMENDAS Column -->
+        <div class="footer-column">
+          <h4>{{columns.orders.title}}</h4>
+          <ul>
+            {{#columns.orders.links}}
+            <li><a href="{{link}}">{{name}}</a></li>
+            {{/columns.orders.links}}
+          </ul>
+        </div>
+        <!-- INFORMAÇÕES Column -->
+        <div class="footer-column">
+          <h4>{{columns.info.title}}</h4>
+          <ul>
+            {{#columns.info.links}}
+            <li><a href="{{link}}">{{name}}</a></li>
+            {{/columns.info.links}}
+          </ul>
+        </div>
+      </div>
     </div>
-    <div class="footer-bottom">
-        <p>&copy; 2025 Portfolio. All rights reserved.</p>
-    </div>
+  </div>
 </footer>
