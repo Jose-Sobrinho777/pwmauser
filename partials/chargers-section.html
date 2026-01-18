@@ -1,0 +1,83 @@
+<section class="chargers-section">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+            <h1 class="chargers-section-title"></h1>
+            <button class="chargers-view-all-btn">
+                
+                <span class="view-all-icon">›</span>
+            </button>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="chargers-hero-section">
+            <div class="chargers-hero-grid">
+                <!-- Featured Product -->
+                <div class="chargers-featured-product">
+                    <div class="chargers-featured-content">
+                        <h2 class="chargers-featured-title">
+                            
+                        </h2>
+                        <p class="chargers-featured-subtitle"></p>
+                        <button class="chargers-featured-btn"></button>
+                    </div>
+                    <div class="chargers-featured-image">
+                        <img src="" alt="">
+                    </div>
+                </div>
+
+                <!-- Categories Grid -->
+                <div class="chargers-categories-grid">
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Section -->
+        <div class="chargers-products-section">
+            <!-- Navigation Buttons -->
+            <button class="chargers-nav-button prev" disabled aria-label="Previous slide">
+                <svg class="chargers-nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7.825 13L13.425 18.6L12 20L4 12L12 4L13.425 5.4L7.825 11H20V13H7.825Z" fill="#1D1B20"/>
+                </svg>
+            </button>
+
+            <button class="chargers-nav-button next" aria-label="Next slide">
+                <svg class="chargers-nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.175 13H4V11H16.175L10.575 5.4L12 4L20 12L12 20L10.575 18.6L16.175 13Z" fill="#1D1B20"/>
+                </svg>
+            </button>
+
+            <!-- Products Grid -->
+            <div class="chargers-products-container">
+                <div class="chargers-products-grid">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Favorite button functionality
+    document.querySelectorAll('.chargers-section .favorite-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            this.classList.toggle('active');
+        });
+    });
+
+    // Category card click handlers
+    document.querySelectorAll('.chargers-category-card').forEach(card => {
+        card.addEventListener('click', function() {
+            console.log('Category clicked');
+        });
+    });
+
+    // Featured button click handler
+    document.querySelector('.chargers-featured-btn').addEventListener('click', function() {
+        console.log('Shop now clicked');
+    });
+
+    // View All button click handler
+    document.querySelector('.chargers-view-all-btn').addEventListener('click', function() {
+        console.log('View all clicked');
+    });
+</script>

@@ -1,0 +1,139 @@
+<section class="projeto-diy-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    {{> breadcrumb}}
+    
+    <div class="projeto-diy-header">
+      <a class="back-link" href="makers.html">← Voltar aos projetos</a>
+      <h1 id="projectTitle">{{project.title}}</h1>
+      <p>{{project.subtitle}}</p>
+    </div>
+
+    <div class="projeto-diy-hero">
+      <div class="projeto-diy-video">
+        <iframe
+          src="https://www.youtube.com/embed/{{project.videoId}}"
+          title="{{project.videoTitle}}"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="projeto-diy-preview">
+        <div class="preview-card">
+          <div class="preview-label">Passo atual</div>
+          <div class="preview-title" id="stepTitle">{{firstStep.title}}</div>
+          <p class="preview-text" id="stepText">{{firstStep.description}}</p>
+          <div class="preview-image">
+            <img id="stepImage" src="{{firstStep.image}}" alt="{{firstStep.title}}">
+          </div>
+        </div>
+        <div class="preview-actions">
+          <button class="preview-btn" id="prevStep" type="button">Anterior</button>
+          <button class="preview-btn primary" id="nextStep" type="button">Próximo</button>
+        </div>
+      </div>
+    </div>
+
+    {{#shop}}
+    <div class="maker-shop">
+      <h4>{{title}}</h4>
+      <div class="maker-shop-grid">
+        {{#products}}
+        <a class="maker-shop-card" href="{{link}}">
+          <div class="shop-image">
+            <img src="{{image}}" alt="{{name}}">
+          </div>
+          <div class="shop-info">
+            <div class="shop-name">{{name}}</div>
+            <div class="shop-price">{{price}}</div>
+            <div class="shop-cta">{{cta}}</div>
+          </div>
+        </a>
+        {{/products}}
+      </div>
+    </div>
+    {{/shop}}
+
+    <div class="projeto-diy-steps">
+      <h2>Passo a passo</h2>
+      {{#stepsDescription}}
+      <p class="steps-description">{{stepsDescription}}</p>
+      {{/stepsDescription}}
+      <div class="steps-grid">
+        {{#steps}}
+        <button
+          class="step-card"
+          type="button"
+          data-step-index="{{index}}"
+          data-step-title="{{title}}"
+          data-step-text="{{description}}"
+          data-step-image="{{image}}">
+          <div class="step-badge">Passo {{number}}</div>
+          <div class="step-card-image">
+            <img src="{{image}}" alt="{{title}}">
+          </div>
+          <div class="step-card-body">
+            <h3>{{title}}</h3>
+            <p>{{description}}</p>
+          </div>
+        </button>
+        {{/steps}}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    const stepCards = Array.from(document.querySelectorAll('.step-card'));
+    const stepTitle = document.getElementById('stepTitle');
+    const stepText = document.getElementById('stepText');
+    const stepImage = document.getElementById('stepImage');
+    const prevBtn = document.getElementById('prevStep');
+    const nextBtn = document.getElementById('nextStep');
+    const projectTitle = document.getElementById('projectTitle');
+
+    if (!stepCards.length) return;
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const projectId = urlParams.get('project');
+    if (projectId && projectTitle) {
+      projectTitle.textContent = `Projeto ${projectId} — ${projectTitle.textContent}`;
+    }
+
+    let currentIndex = 0;
+
+    function setActive(index) {
+      const card = stepCards[index];
+      if (!card) return;
+
+      stepCards.forEach((item) => item.classList.remove('active'));
+      card.classList.add('active');
+
+      stepTitle.textContent = card.dataset.stepTitle;
+      stepText.textContent = card.dataset.stepText;
+      stepImage.src = card.dataset.stepImage;
+      stepImage.alt = card.dataset.stepTitle;
+
+      currentIndex = index;
+    }
+
+    stepCards.forEach((card, index) => {
+      card.addEventListener('click', () => setActive(index));
+    });
+
+    prevBtn?.addEventListener('click', () => {
+      const nextIndex = currentIndex === 0 ? stepCards.length - 1 : currentIndex - 1;
+      setActive(nextIndex);
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      const nextIndex = currentIndex === stepCards.length - 1 ? 0 : currentIndex + 1;
+      setActive(nextIndex);
+    });
+
+    setActive(0);
+  })();
+</script>

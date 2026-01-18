@@ -1,0 +1,252 @@
+<section class="perfil-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    {{> breadcrumb}}
+    
+    <!-- Perfil Header -->
+    <div class="perfil-header">
+      <div class="perfil-avatar">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" fill="#F1352B"/>
+          <path d="M3 18c0-2.21 4.03-4 9-4s9 1.79 9 4v2H3v-2z" fill="#F1352B"/>
+        </svg>
+      </div>
+      <div class="perfil-info">
+        <h1 class="perfil-name">{{user.name}}</h1>
+        <p class="perfil-email">{{user.email}}</p>
+        <p class="perfil-member">Membro desde {{user.createdDate}}</p>
+      </div>
+      <button class="perfil-edit-btn">Editar Perfil</button>
+    </div>
+
+    <div class="perfil-content">
+      <!-- Sidebar -->
+      <aside class="perfil-sidebar">
+        <nav class="perfil-menu">
+          <button class="perfil-menu-item active" data-tab="dados">
+            <i class="fas fa-user"></i> Dados Pessoais
+          </button>
+          <button class="perfil-menu-item" data-tab="moradas">
+            <i class="fas fa-map-marker-alt"></i> Moradas
+          </button>
+          <button class="perfil-menu-item" data-tab="encomendas">
+            <i class="fas fa-box"></i> Encomendas
+          </button>
+          <button class="perfil-menu-item" data-tab="wishlist">
+            <i class="fas fa-heart"></i> Wishlist
+          </button>
+          <button class="perfil-menu-item" data-tab="seguranca">
+            <i class="fas fa-lock"></i> Segurança
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="perfil-main">
+        <!-- TAB: Dados Pessoais -->
+        <div class="perfil-tab active" data-tab="dados">
+          <h2>Dados Pessoais</h2>
+          <div class="dados-form">
+            <div class="form-group">
+              <label>Nome Completo</label>
+              <input type="text" value="{{user.name}}" readonly>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" value="{{user.email}}" readonly>
+              </div>
+              <div class="form-group">
+                <label>Telefone</label>
+                <input type="tel" value="{{user.phone}}" readonly>
+              </div>
+            </div>
+            <button class="btn-primary">Editar Dados</button>
+          </div>
+        </div>
+
+        <!-- TAB: Moradas -->
+        <div class="perfil-tab" data-tab="moradas">
+          <div class="moradas-header">
+            <h2>Minhas Moradas</h2>
+            <button class="btn-primary">+ Nova Morada</button>
+          </div>
+
+          <div class="moradas-grid">
+            {{#addresses}}
+            <div class="morada-card {{#isDefault}}default{{/isDefault}}">
+              {{#isDefault}}
+              <span class="morada-default-badge">Morada Principal</span>
+              {{/isDefault}}
+              <h3>{{type}}</h3>
+              <p class="morada-street">{{street}}</p>
+              <p class="morada-city">{{postalCode}} {{city}}</p>
+              <p class="morada-country">{{country}}</p>
+              <div class="morada-actions">
+                <button class="btn-link">Editar</button>
+                <button class="btn-link btn-danger">Eliminar</button>
+              </div>
+            </div>
+            {{/addresses}}
+          </div>
+        </div>
+
+        <!-- TAB: Encomendas -->
+        <div class="perfil-tab" data-tab="encomendas">
+          <h2>Minhas Encomendas</h2>
+
+          <div class="delivery-info">
+            <h3>Informações de entrega</h3>
+            <div class="delivery-grid">
+              {{#deliveryInfo}}
+              <div class="delivery-card status-{{statusClass}}">
+                <div class="delivery-header">
+                  <strong>Encomenda {{id}}</strong>
+                  <span class="delivery-status">{{status}}</span>
+                </div>
+                <div class="delivery-body">
+                  {{#image}}
+                  <div class="delivery-media">
+                    <img src="{{image}}" alt="{{summary}}">
+                  </div>
+                  {{/image}}
+                  <div class="delivery-content">
+                    <p class="delivery-summary">{{summary}}</p>
+                    <div class="delivery-meta">
+                      <span>{{etaLabel}} {{eta}}</span>
+                      <span>{{carrier}}</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              {{/deliveryInfo}}
+            </div>
+          </div>
+
+          <div class="encomendas-list">
+            {{#orders}}
+            <div class="encomenda-card">
+              <div class="encomenda-header">
+                <div class="encomenda-id-date">
+                  <strong>Encomenda {{id}}</strong>
+                  <span class="encomenda-date">{{date}}</span>
+                </div>
+                <span class="encomenda-status status-{{status}}">{{status}}</span>
+              </div>
+
+              <div class="encomenda-items">
+                {{#products}}
+                <div class="encomenda-item">
+                  <div class="item-info">
+                    {{#image}}
+                    <img class="item-thumb" src="{{image}}" alt="{{name}}">
+                    {{/image}}
+                    <span class="item-name">{{name}}</span>
+                  </div>
+                  <span class="item-qty">x{{qty}}</span>
+                  <span class="item-price">{{price}}</span>
+                </div>
+                {{/products}}
+              </div>
+
+              <div class="encomenda-footer">
+                <div class="encomenda-total">Total: <strong>{{total}}</strong></div>
+                <div class="encomenda-actions">
+                  <button class="btn-link">Ver Detalhes</button>
+                  <button class="btn-link">Rastreio</button>
+                </div>
+              </div>
+            </div>
+            {{/orders}}
+          </div>
+
+          <div class="order-history">
+            <h3>Histórico de encomendas</h3>
+            <div class="history-list">
+              {{#orderHistory}}
+              <div class="history-item">
+                <div class="history-main">
+                  <strong>Encomenda {{id}}</strong>
+                  <span class="history-date">{{date}}</span>
+                </div>
+                <div class="history-meta">
+                  <span class="history-status">{{status}}</span>
+                  <span class="history-total">{{total}}</span>
+                </div>
+              </div>
+              {{/orderHistory}}
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: Wishlist -->
+        <div class="perfil-tab" data-tab="wishlist">
+          <h2>Minha Wishlist</h2>
+          {{#wishlist}}
+          <div class="wishlist-grid">
+            {{#items}}
+            <div class="wishlist-card">
+              {{#image}}
+              <div class="wishlist-thumb">
+                <img src="{{image}}" alt="{{name}}">
+              </div>
+              {{/image}}
+              <div class="wishlist-info">
+                <h3>{{name}}</h3>
+                <p class="wishlist-price">{{price}}</p>
+              </div>
+              <div class="wishlist-actions">
+                <a class="btn-link" href="{{link}}">Ver produto</a>
+                <button class="btn-link">Adicionar ao carrinho</button>
+              </div>
+            </div>
+            {{/items}}
+          </div>
+          {{/wishlist}}
+          {{^wishlist}}
+          <p class="empty-state">Ainda não tem produtos na wishlist</p>
+          {{/wishlist}}
+        </div>
+
+        <!-- TAB: Segurança -->
+        <div class="perfil-tab" data-tab="seguranca">
+          <h2>Segurança</h2>
+          <div class="seguranca-options">
+            <div class="seguranca-item">
+              <h3>Alterar Palavra-Passe</h3>
+              <p>Altere a sua palavra-passe regularmente para manter a sua conta segura</p>
+              <button class="btn-primary">Alterar Palavra-Passe</button>
+            </div>
+            <div class="seguranca-item">
+              <h3>Autenticação de Dois Fatores</h3>
+              <p>Ative a autenticação de dois fatores para aumentar a segurança</p>
+              <button class="btn-outline">Ativar 2FA</button>
+            </div>
+            <div class="seguranca-item danger">
+              <h3>Eliminar Conta</h3>
+              <p>{{deleteAccount.warning}}</p>
+              <button class="btn-danger">Eliminar conta</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Tab switching
+  document.querySelectorAll('.perfil-menu-item').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const tabName = this.dataset.tab;
+      
+      // Remove active class from all buttons and tabs
+      document.querySelectorAll('.perfil-menu-item').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.perfil-tab').forEach(t => t.classList.remove('active'));
+      
+      // Add active class to clicked button and corresponding tab
+      this.classList.add('active');
+      document.querySelector(`.perfil-tab[data-tab="${tabName}"]`).classList.add('active');
+    });
+  });
+</script>

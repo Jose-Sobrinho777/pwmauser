@@ -1,0 +1,7 @@
+{
+  "title": "Produtos",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Produtos", "url": "", "active": true }
+  ]
+}

@@ -1,0 +1,223 @@
+<section class="produtos-lista-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    {{> breadcrumb}}
+    
+    <!-- ==================== BEST SELLERS SECTION ==================== -->
+    <section class="best-sellers">
+      <h2>Produtos mais vendidos</h2>
+      
+      <div class="carousel-wrapper">
+        <button class="carousel-nav-btn left" onclick="scrollCarousel(-1)" aria-label="Anterior">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M7.825 13L13.425 18.6L12 20L4 12L12 4L13.425 5.4L7.825 11H20V13H7.825Z" fill="#1D1B20"/>
+          </svg>
+        </button>
+
+        <div class="carousel-container">
+          <div class="carousel-track" id="carouselTrack">
+            {{#bestSellers}}
+            <div class="product-card">
+              <div class="product-image-wrapper">
+                <img src="{{image}}" alt="{{name}}" class="product-image">
+              </div>
+              <button class="favorite-btn" aria-label="Adicionar aos favoritos">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 20.9999L10.55 19.6999C8.86667 18.1832 7.475 16.8749 6.375 15.7749C5.275 14.6749 4.4 13.6916 3.75 12.8249C3.1 11.9416 2.64167 11.1332 2.375 10.3999C2.125 9.66657 2 8.91657 2 8.1499C2 6.58324 2.525 5.2749 3.575 4.2249C4.625 3.1749 5.93333 2.6499 7.5 2.6499C8.36667 2.6499 9.19167 2.83324 9.975 3.1999C10.7583 3.56657 11.4333 4.08324 12 4.7499C12.5667 4.08324 13.2417 3.56657 14.025 3.1999C14.8083 2.83324 15.6333 2.6499 16.5 2.6499C18.0667 2.6499 19.375 3.1749 20.425 4.2249C21.475 5.2749 22 6.58324 22 8.1499C22 8.91657 21.8667 9.66657 21.6 10.3999C21.35 11.1332 20.9 11.9416 20.25 12.8249C19.6 13.6916 18.725 14.6749 17.625 15.7749C16.525 16.8749 15.1333 18.1832 13.45 19.6999L12 20.9999Z" fill="#FEF7FF"/>
+                </svg>
+              </button>
+              <div class="product-info">
+                <h3 class="product-title">{{name}}</h3>
+                <p class="product-price">{{price}}</p>
+                <div class="free-shipping-badge">
+                  <span>{{badge}}</span>
+                </div>
+                <div class="stock-status">
+                  <span>{{stock}}</span>
+                </div>
+              </div>
+            </div>
+            {{/bestSellers}}
+          </div>
+        </div>
+
+        <button class="carousel-nav-btn right" onclick="scrollCarousel(1)" aria-label="Próximo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M16.175 13H4V11H16.175L10.575 5.4L12 4L20 12L12 20L10.575 18.6L16.175 13Z" fill="#1D1B20"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="divider-line"></div>
+    </section>
+
+    <!-- ==================== MAIN LAYOUT ==================== -->
+    <div class="main-wrapper">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <!-- Categories Box -->
+        <div class="sidebar-box">
+          <h3>Categorias</h3>
+          <div class="checkboxes-list">
+            {{#categories}}
+            <label class="checkbox-label">
+              <input type="checkbox">
+              <span>{{name}}</span>
+              <span class="checkbox-count">({{count}})</span>
+            </label>
+            {{/categories}}
+          </div>
+        </div>
+
+        <!-- Filter Box -->
+        <div class="sidebar-box">
+          <div class="filter-box-header">
+            <h3>Filtros</h3>
+            <button class="reset-filters-btn">Reiniciar filtros</button>
+          </div>
+
+          <!-- Filter by Brands -->
+          <div class="filter-group">
+            <h4>Por marcas</h4>
+            <input type="text" class="search-input" placeholder="Pesquisar...">
+            <div class="checkboxes-list">
+              {{#brands}}
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span>{{name}}</span>
+                <span class="checkbox-count">({{count}})</span>
+              </label>
+              {{/brands}}
+            </div>
+          </div>
+
+          <!-- Filter by Price -->
+          <div class="filter-group">
+            <h4>Por preço</h4>
+            <div class="price-slider"></div>
+            <div class="price-inputs">
+              <div class="price-field">0 €</div>
+              <div class="price-separator"></div>
+              <div class="price-field">10000 €</div>
+              <button class="filter-btn">Filtrar</button>
+            </div>
+          </div>
+
+          <!-- Filter by Rating -->
+          <div class="filter-group">
+            <h4>Por avaliação</h4>
+            {{#ratings}}
+            <div class="rating-option">
+              <input type="checkbox">
+              <div class="stars">
+                {{#stars}}<span class="star">★</span>{{/stars}}
+              </div>
+              <span class="rating-count">({{count}})</span>
+            </div>
+            {{/ratings}}
+          </div>
+        </div>
+
+        <!-- Advertisement Banner -->
+        <div class="ad-banner" style="background-image: url('{{adBanner.backgroundImage}}')">
+          <div class="ad-banner-content">
+            <h3>
+              <strong>{{adBanner.brand}} </strong><span>{{adBanner.product}}</span>
+            </h3>
+            <div class="ad-banner-price">
+              <p class="ad-banner-label">A partir de</p>
+              <p class="ad-banner-amount">{{adBanner.startingPrice}}</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <!-- Toolbar -->
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <span class="results-count"><strong>{{pagination.resultsStart}} - {{pagination.resultsEnd}} </strong>de {{pagination.totalResults}} resultados</span>
+          </div>
+          
+          <div class="toolbar-group">
+            <span>Mostrar itens</span>
+            <div class="items-per-page">
+              <button class="active" onclick="setItemsPerPage(24)">24</button>
+              <button onclick="setItemsPerPage(48)">48</button>
+              <button onclick="setItemsPerPage(72)">72</button>
+            </div>
+          </div>
+
+          <div class="toolbar-group">
+            <span>Ordenar por</span>
+            <div class="sort-wrapper">
+              <select class="sort-dropdown">
+                <option value="default">Padrão</option>
+                <option value="price-asc">Preço: Baixo → Alto</option>
+                <option value="price-desc">Preço: Alto → Baixo</option>
+                <option value="name-asc">Nome: A → Z</option>
+                <option value="name-desc">Nome: Z → A</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="products-grid">
+        </div>
+
+        <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/produtoslista.js"></script>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <button class="pagination-btn pagination-prev" onclick="previousPage()">Anterior</button>
+          <div class="pagination-pages">
+            {{#pagination.pages}}
+            <button class="pagination-btn pagination-page {{#active}}active{{/active}}" onclick="goToPage({{number}})">{{number}}</button>
+            {{/pagination.pages}}
+          </div>
+          <button class="pagination-btn pagination-next" onclick="nextPage()">Próximo</button>
+        </div>
+      </main>
+    </div>
+  </div>
+</section>
+
+<script>
+  let carouselIndex = 0;
+  let currentPage = 1;
+
+  function scrollCarousel(direction) {
+    const track = document.getElementById('carouselTrack');
+    const cards = track.querySelectorAll('.product-card').length;
+    const cardWidth = 224 + 24; // card width + gap
+
+    carouselIndex += direction;
+    if (carouselIndex < 0) carouselIndex = 0;
+    if (carouselIndex > cards - 3) carouselIndex = cards - 3;
+
+    track.style.transform = `translateX(-${carouselIndex * cardWidth}px)`;
+  }
+
+  function goToPage(page) {
+    currentPage = page;
+    document.querySelectorAll('.pagination-pages .pagination-btn').forEach((btn) => {
+      btn.classList.toggle('active', btn.textContent == page);
+    });
+  }
+
+  function previousPage() {
+    if (currentPage > 1) goToPage(currentPage - 1);
+  }
+
+  function nextPage() {
+    if (currentPage < 4) goToPage(currentPage + 1);
+  }
+
+  function setItemsPerPage(num) {
+    document.querySelectorAll('.items-per-page button').forEach(btn => {
+      btn.classList.toggle('active', btn.textContent == num);
+    });
+  }
+</script>

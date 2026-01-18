@@ -14,11 +14,9 @@
 		{
 			"name": "Moze",
 			"path": "../Moze"
-		},
-		{
-			"name": "pwmauser",
-			"path": "../pwmauser"
 		}
 	],
-	"settings": {}
+	"settings": {
+		"powershell.cwd": "pwmauser"
+	}
 }

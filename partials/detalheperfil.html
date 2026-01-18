@@ -1,0 +1,359 @@
+<section class="perfil-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    <nav class="page-breadcrumb" aria-label="Navegação">
+      <ol>
+        <li>
+          <a href="index.html">Início</a>
+        </li>
+        <li>
+          <span class="current">Minha Conta</span>
+        </li>
+      </ol>
+    </nav>
+    
+    <!-- Perfil Header -->
+    <div class="perfil-header">
+      <div class="perfil-avatar">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" fill="#F1352B"/>
+          <path d="M3 18c0-2.21 4.03-4 9-4s9 1.79 9 4v2H3v-2z" fill="#F1352B"/>
+        </svg>
+      </div>
+      <div class="perfil-info">
+        <h1 class="perfil-name">João Silva</h1>
+        <p class="perfil-email">joao@example.com</p>
+        <p class="perfil-member">Membro desde 15 de Janeiro de 2024</p>
+      </div>
+      <button class="perfil-edit-btn">Editar Perfil</button>
+    </div>
+
+    <div class="perfil-content">
+      <!-- Sidebar -->
+      <aside class="perfil-sidebar">
+        <nav class="perfil-menu">
+          <button class="perfil-menu-item active" data-tab="dados">
+            <i class="fas fa-user"></i> Dados Pessoais
+          </button>
+          <button class="perfil-menu-item" data-tab="moradas">
+            <i class="fas fa-map-marker-alt"></i> Moradas
+          </button>
+          <button class="perfil-menu-item" data-tab="encomendas">
+            <i class="fas fa-box"></i> Encomendas
+          </button>
+          <button class="perfil-menu-item" data-tab="wishlist">
+            <i class="fas fa-heart"></i> Wishlist
+          </button>
+          <button class="perfil-menu-item" data-tab="seguranca">
+            <i class="fas fa-lock"></i> Segurança
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="perfil-main">
+        <!-- TAB: Dados Pessoais -->
+        <div class="perfil-tab active" data-tab="dados">
+          <h2>Dados Pessoais</h2>
+          <div class="dados-form">
+            <div class="form-group">
+              <label>Nome Completo</label>
+              <input type="text" value="João Silva" readonly>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" value="joao@example.com" readonly>
+              </div>
+              <div class="form-group">
+                <label>Telefone</label>
+                <input type="tel" value="912345678" readonly>
+              </div>
+            </div>
+            <button class="btn-primary">Editar Dados</button>
+          </div>
+        </div>
+
+        <!-- TAB: Moradas -->
+        <div class="perfil-tab" data-tab="moradas">
+          <div class="moradas-header">
+            <h2>Minhas Moradas</h2>
+            <button class="btn-primary">+ Nova Morada</button>
+          </div>
+
+          <div class="moradas-grid">
+            <div class="morada-card default">
+              <span class="morada-default-badge">Morada Principal</span>
+              <h3>Residencial</h3>
+              <p class="morada-street">Rua A, 123</p>
+              <p class="morada-city">1000-001 Lisboa</p>
+              <p class="morada-country">Portugal</p>
+              <div class="morada-actions">
+                <button class="btn-link">Editar</button>
+                <button class="btn-link btn-danger">Eliminar</button>
+              </div>
+            </div>
+            <div class="morada-card ">
+              <h3>Comercial</h3>
+              <p class="morada-street">Av. B, 456</p>
+              <p class="morada-city">4000-001 Porto</p>
+              <p class="morada-country">Portugal</p>
+              <div class="morada-actions">
+                <button class="btn-link">Editar</button>
+                <button class="btn-link btn-danger">Eliminar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: Encomendas -->
+        <div class="perfil-tab" data-tab="encomendas">
+          <h2>Minhas Encomendas</h2>
+
+          <div class="delivery-info">
+            <h3>Informações de entrega</h3>
+            <div class="delivery-grid">
+              <div class="delivery-card status-entregue">
+                <div class="delivery-header">
+                  <strong>Encomenda PED-010</strong>
+                  <span class="delivery-status">Entregue</span>
+                </div>
+                <div class="delivery-body">
+                  <div class="delivery-media">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M3 7h13v9H3z'/><path d='M16 10h3l2 3v3h-5z'/><circle cx='7' cy='18' r='2'/><circle cx='18' cy='18' r='2'/></svg>" alt="Entrega concluída na morada principal.">
+                  </div>
+                  <div class="delivery-content">
+                    <p class="delivery-summary">Entrega concluída na morada principal.</p>
+                    <div class="delivery-meta">
+                      <span>Entregue em 10 de Janeiro de 2025</span>
+                      <span>CTT Expresso</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="delivery-card status-caminho">
+                <div class="delivery-header">
+                  <strong>Encomenda PED-011</strong>
+                  <span class="delivery-status">A caminho</span>
+                </div>
+                <div class="delivery-body">
+                  <div class="delivery-media">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M21 16V8l-9-4-9 4v8l9 4 9-4z'/><path d='M3 8l9 4 9-4'/><path d='M12 12v8'/></svg>" alt="A encomenda saiu do armazém e segue para distribuição.">
+                  </div>
+                  <div class="delivery-content">
+                    <p class="delivery-summary">A encomenda saiu do armazém e segue para distribuição.</p>
+                    <div class="delivery-meta">
+                      <span>Chega em 18 de Janeiro de 2025</span>
+                      <span>DPD</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="encomendas-list">
+            <div class="encomenda-card">
+              <div class="encomenda-header">
+                <div class="encomenda-id-date">
+                  <strong>Encomenda PED-001</strong>
+                  <span class="encomenda-date">10 de Janeiro de 2025</span>
+                </div>
+                <span class="encomenda-status status-Entregue">Entregue</span>
+              </div>
+
+              <div class="encomenda-items">
+                <div class="encomenda-item">
+                  <div class="item-info">
+                    <img class="item-thumb" src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/cabu%20usb-c%20blindado.webp" alt="Cabo USB-C">
+                    <span class="item-name">Cabo USB-C</span>
+                  </div>
+                  <span class="item-qty">x2</span>
+                  <span class="item-price">15,99€</span>
+                </div>
+                <div class="encomenda-item">
+                  <div class="item-info">
+                    <img class="item-thumb" src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/dispositivos.png" alt="Protetor de ecrã">
+                    <span class="item-name">Protetor de ecrã</span>
+                  </div>
+                  <span class="item-qty">x1</span>
+                  <span class="item-price">9,99€</span>
+                </div>
+              </div>
+
+              <div class="encomenda-footer">
+                <div class="encomenda-total">Total: <strong>89,99€</strong></div>
+                <div class="encomenda-actions">
+                  <button class="btn-link">Ver Detalhes</button>
+                  <button class="btn-link">Rastreio</button>
+                </div>
+              </div>
+            </div>
+            <div class="encomenda-card">
+              <div class="encomenda-header">
+                <div class="encomenda-id-date">
+                  <strong>Encomenda PED-002</strong>
+                  <span class="encomenda-date">05 de Janeiro de 2025</span>
+                </div>
+                <span class="encomenda-status status-Em Trânsito">Em Trânsito</span>
+              </div>
+
+              <div class="encomenda-items">
+                <div class="encomenda-item">
+                  <div class="item-info">
+                    <img class="item-thumb" src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp" alt="Carregador Rápido 65W">
+                    <span class="item-name">Carregador Rápido 65W</span>
+                  </div>
+                  <span class="item-qty">x1</span>
+                  <span class="item-price">245,50€</span>
+                </div>
+              </div>
+
+              <div class="encomenda-footer">
+                <div class="encomenda-total">Total: <strong>245,50€</strong></div>
+                <div class="encomenda-actions">
+                  <button class="btn-link">Ver Detalhes</button>
+                  <button class="btn-link">Rastreio</button>
+                </div>
+              </div>
+            </div>
+            <div class="encomenda-card">
+              <div class="encomenda-header">
+                <div class="encomenda-id-date">
+                  <strong>Encomenda PED-003</strong>
+                  <span class="encomenda-date">28 de Dezembro de 2024</span>
+                </div>
+                <span class="encomenda-status status-Entregue">Entregue</span>
+              </div>
+
+              <div class="encomenda-items">
+                <div class="encomenda-item">
+                  <div class="item-info">
+                    <img class="item-thumb" src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/HUB%20usb%207%20portas.webp" alt="Adaptador USB-A">
+                    <span class="item-name">Adaptador USB-A</span>
+                  </div>
+                  <span class="item-qty">x2</span>
+                  <span class="item-price">12,99€</span>
+                </div>
+                <div class="encomenda-item">
+                  <div class="item-info">
+                    <img class="item-thumb" src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/bateria%20portatil.webp" alt="Bateria Portátil">
+                    <span class="item-name">Bateria Portátil</span>
+                  </div>
+                  <span class="item-qty">x2</span>
+                  <span class="item-price">19,99€</span>
+                </div>
+              </div>
+
+              <div class="encomenda-footer">
+                <div class="encomenda-total">Total: <strong>52,47€</strong></div>
+                <div class="encomenda-actions">
+                  <button class="btn-link">Ver Detalhes</button>
+                  <button class="btn-link">Rastreio</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-history">
+            <h3>Histórico de encomendas</h3>
+            <div class="history-list">
+              <div class="history-item">
+                <div class="history-main">
+                  <strong>Encomenda PED-009</strong>
+                  <span class="history-date">20 de Dezembro de 2024</span>
+                </div>
+                <div class="history-meta">
+                  <span class="history-status">Entregue</span>
+                  <span class="history-total">34,90€</span>
+                </div>
+              </div>
+              <div class="history-item">
+                <div class="history-main">
+                  <strong>Encomenda PED-008</strong>
+                  <span class="history-date">12 de Dezembro de 2024</span>
+                </div>
+                <div class="history-meta">
+                  <span class="history-status">Entregue</span>
+                  <span class="history-total">119,00€</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: Wishlist -->
+        <div class="perfil-tab" data-tab="wishlist">
+          <h2>Minha Wishlist</h2>
+          <div class="wishlist-grid">
+            <div class="wishlist-card">
+              <div class="wishlist-thumb">
+                <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/dispositivos.png" alt="Lâmpada inteligente WiFi">
+              </div>
+              <div class="wishlist-info">
+                <h3>Lâmpada inteligente WiFi</h3>
+                <p class="wishlist-price">14,99€</p>
+              </div>
+              <div class="wishlist-actions">
+                <a class="btn-link" href="produtoslista.html">Ver produto</a>
+                <button class="btn-link">Adicionar ao carrinho</button>
+              </div>
+            </div>
+            <div class="wishlist-card">
+              <div class="wishlist-thumb">
+                <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/test1.png" alt="Kit sensor temperatura">
+              </div>
+              <div class="wishlist-info">
+                <h3>Kit sensor temperatura</h3>
+                <p class="wishlist-price">9,50€</p>
+              </div>
+              <div class="wishlist-actions">
+                <a class="btn-link" href="produtoslista.html">Ver produto</a>
+                <button class="btn-link">Adicionar ao carrinho</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: Segurança -->
+        <div class="perfil-tab" data-tab="seguranca">
+          <h2>Segurança</h2>
+          <div class="seguranca-options">
+            <div class="seguranca-item">
+              <h3>Alterar Palavra-Passe</h3>
+              <p>Altere a sua palavra-passe regularmente para manter a sua conta segura</p>
+              <button class="btn-primary">Alterar Palavra-Passe</button>
+            </div>
+            <div class="seguranca-item">
+              <h3>Autenticação de Dois Fatores</h3>
+              <p>Ative a autenticação de dois fatores para aumentar a segurança</p>
+              <button class="btn-outline">Ativar 2FA</button>
+            </div>
+            <div class="seguranca-item danger">
+              <h3>Eliminar Conta</h3>
+              <p>Ao eliminar a conta, perderá acesso ao histórico de encomendas e dados guardados.</p>
+              <button class="btn-danger">Eliminar conta</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Tab switching
+  document.querySelectorAll('.perfil-menu-item').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const tabName = this.dataset.tab;
+      
+      // Remove active class from all buttons and tabs
+      document.querySelectorAll('.perfil-menu-item').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.perfil-tab').forEach(t => t.classList.remove('active'));
+      
+      // Add active class to clicked button and corresponding tab
+      this.classList.add('active');
+      document.querySelector(`.perfil-tab[data-tab="${tabName}"]`).classList.add('active');
+    });
+  });
+</script>

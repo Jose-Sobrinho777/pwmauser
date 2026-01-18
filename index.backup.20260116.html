@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mauser - Tudo por Eletrônica</title>
+    <meta name="description" content="">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS relativo à raiz (htdocs) -->
+    <link rel="stylesheet" href="assets/css/styles.css?v=4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+      <div class="header-top">
+        <div class="header-container">
+          <div class="header-left">
+            <a href="https://pwmauserjoselauradiogo.infinityfree.me/" class="logo" aria-label="Mauser logo">
+              <svg width="124" height="78" viewBox="0 0 124 78" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#FA0000" d="M123.645 15.4948C123.832 13.4472 123.084 11.3533 121.411 9.89565L111.986 1.68195C109.191 -0.759019 104.922 -0.492943 102.466 2.27195L74.9027 33.2179V15.437L74.8559 15.4833C75.0431 13.4356 74.2946 11.3417 72.6223 9.88409L63.1967 1.67038C60.4014 -0.770587 56.1331 -0.504512 53.6771 2.26038L26.0785 33.241V33.1948L1.01741 61.3066C0.362526 62.0469 0 62.9953 0 63.9905V73.9277C0 76.1606 1.83602 77.9766 4.09305 77.9766H14.6882C16.1383 77.9766 17.5299 77.3753 18.5239 76.3223C20.0559 74.6797 21.1435 73.5228 21.1903 73.465L53.5722 37.3943C55.9927 34.6409 60.238 34.3863 62.9861 36.839C65.6991 39.2567 65.7809 43.4563 63.3835 46.1863L49.28 62.1855C49.0113 62.7411 48.8475 63.3424 48.8475 63.9671V73.9507C48.8475 76.1837 50.6837 78 52.9404 78H63.4537C64.8687 78 66.2255 77.41 67.1842 76.3804C68.7396 74.7261 69.8391 73.5345 69.8859 73.4881L102.268 37.4173C104.688 34.664 108.933 34.4095 111.681 36.8621C114.394 39.2797 114.488 43.4793 112.079 46.2093L99.578 60.3809C98.3381 61.7923 97.6482 63.5969 97.6482 65.4711V71.3363C97.6482 73.8469 99.0632 76.0099 101.133 77.1438C102.104 77.6759 103.203 78 104.384 78H116.944C120.675 78 123.692 75.0151 123.692 71.325V15.4486L123.645 15.4948Z" />
+              </svg>
+            </a>
+    
+            <nav class="site-nav">
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/" class="site-nav-item">Home</a>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/produtoslista.html" class="site-nav-item">Produtos</a>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/about" class="site-nav-item">Sobre nós</a>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/makers.html" class="site-nav-item">Makers</a>
+            </nav>
+          </div>
+    
+          <div class="header-right">
+            <div class="currency-selector">
+              <button class="selector-btn">EUR</button>
+            </div>
+    
+            <div class="language-selector">
+              <img src="" alt="">
+              <button class="selector-btn">PT</button>
+            </div>
+    
+            <button class="icon-btn" title="Wishlist" aria-label="Wishlist">
+              <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path fill="#1D1B20" d="M12 21L10.55 19.7C8.86667 18.1833 7.475 16.875 6.375 15.775C5.275 14.675 4.4 13.6917 3.75 12.825C3.1 11.9417 2.64167 11.1333 2.375 10.4C2.125 9.66666 2 8.91666 2 8.14999C2 6.58333 2.525 5.27499 3.575 4.22499C4.625 3.17499 5.93333 2.64999 7.5 2.64999C8.36667 2.64999 9.19167 2.83333 9.975 3.19999C10.7583 3.56666 11.4333 4.08333 12 4.74999C12.5667 4.08333 13.2417 3.56666 14.025 3.19999C14.8083 2.83333 15.6333 2.64999 16.5 2.64999C18.0667 2.64999 19.375 3.17499 20.425 4.22499C21.475 5.27499 22 6.58333 22 8.14999C22 8.91666 21.8667 9.66666 21.6 10.4C21.35 11.1333 20.9 11.9417 20.25 12.825C19.6 13.6917 18.725 14.675 17.625 15.775C16.525 16.875 15.1333 18.1833 13.45 19.7L12 21Z" />
+              </svg>
+            </button>
+    
+            <button class="icon-btn account-btn" title="Conta" aria-label="Conta">
+              <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path fill="#1D1B20" d="M5.85 17.1C6.7 16.45 7.65 15.9375 8.7 15.5625C9.75 15.1875 10.85 15 12 15C13.15 15 14.25 15.1875 15.3 15.5625C16.35 15.9375 17.3 16.45 18.15 17.1C18.7333 16.4167 19.1875 15.6417 19.5125 14.775C19.8375 13.9083 20 12.9833 20 12C20 9.78333 19.2208 7.89583 17.6625 6.3375C16.1042 4.77917 14.2167 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 12.9833 4.1625 13.9083 4.4875 14.775C4.8125 15.6417 5.26667 16.4167 5.85 17.1ZM12 13C11.0167 13 10.1875 12.6625 9.5125 11.9875C8.8375 11.3125 8.5 10.4833 8.5 9.5C8.5 8.51667 8.8375 7.6875 9.5125 7.0125C10.1875 6.3375 11.0167 6 12 6C12.9833 6 13.8125 6.3375 14.4875 7.0125C15.1625 7.6875 15.5 8.51667 15.5 9.5C15.5 10.4833 15.1625 11.3125 14.4875 11.9875C13.8125 12.6625 12.9833 13 12 13ZM12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C13.3833 2 14.6833 2.2625 15.9 2.7875C17.1167 3.3125 18.175 4.025 19.075 4.925C19.975 5.825 20.6875 6.88333 21.2125 8.1C21.7375 9.31667 22 10.6167 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22Z" />
+              </svg>
+            </button>
+    
+            <div class="login-text">
+              <div class="label">Bem-vindo</div>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/login" class="value">login / registo</a>
+            </div>
+    
+            <button class="icon-btn cart-btn" title="Carrinho" aria-label="Carrinho">
+              <svg width="26" height="26" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M1.083 1.083H5.417L8.32 15.589A2.167 2.167 0 0 0 10.487 17.333H21.017A2.167 2.167 0 0 0 23.183 15.589L24.917 6.5H6.5" />
+                <circle cx="9.75" cy="22.75" r="1.083" fill="none" stroke="#1E1E1E" stroke-width="2" />
+                <circle cx="21.667" cy="22.75" r="1.083" fill="none" stroke="#1E1E1E" stroke-width="2" />
+              </svg>
+              <span class="badge">5</span>
+            </button>
+    
+            <div class="cart-info">
+              <div class="label">Carrinho</div>
+              <div class="value">1000€</div>
+            </div>
+          </div>
+        </div>
+    
+        <div class="header-search">
+        <div class="search-container">
+          <div class="search-bar">
+            <div class="search-category">
+              <span>Categorias</span>
+            </div>
+            <input type="text" class="search-input" placeholder="Procure por alguma coisa...">
+            <button class="search-btn" aria-label="Pesquisar">
+              <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="2" fill="none" />
+                <path d="M14 14L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+    
+          <div class="header-features">
+            <div class="header-feature-item">
+              <span class="header-feature-icon">truck</span>
+              <span class="header-feature-text">Encomenda gratis a partir de 199€</span>
+            </div>
+            <div class="header-feature-item">
+              <span class="header-feature-icon">refund</span>
+              <span class="header-feature-text">Dinheiro de volta em 30 dias</span>
+            </div>
+            <div class="header-feature-item">
+              <span class="header-feature-icon">lock</span>
+              <span class="header-feature-text">Pagamento seguro a 100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    
+    <main>
+    
+
+<div class="hero-container">
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-heading">Tudo por eletrónica</h1>
+
+            <p class="hero-subheading">Registe-se para descontos diários</p>
+
+            <form class="email-form" onsubmit="handleSubscribe(event)">
+                <div class="email-input-wrapper">
+                    <div class="email-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21.0477 3.05293C18.8697 0.707361 2.48648 6.4532 2.50001 8.551C2.51535 10.9299 8.89809 11.6617 10.6672 12.1581C11.7311 12.4565 12.016 12.7625 12.2613 13.8781C13.3723 18.9305 13.9301 21.4435 15.2014 21.4996C17.2278 21.5892 23.1733 5.342 21.0477 3.05293Z" stroke="black" stroke-width="1.5"/>
+                            <path d="M11.5 12.5L15 9" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <input type="email" class="email-input" placeholder="O seu Email" required>
+                </div>
+                <button type="submit" class="subscribe-btn">Subscreva</button>
+            </form>
+
+            <div class="carousel-indicators">
+                <div class="indicator active"></div>
+                <div class="indicator"></div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div class="sections-grid">
+    <section class="categorias-section">
+        <div class="section-header">
+            <h2>Melhores categorias</h2>
+            <a href="#">Ver tudo</a>
+        </div>
+    
+        <div class="categories-grid">
+            <div class="category-item">
+                <div class="category-image">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/b9e2690bbfa8963f44da47e33b512011879479dd?width=192" alt="Componentes p/ Eletrodomésticos">
+                </div>
+                <p class="category-name">Componentes p/ Eletrodomésticos</p>
+            </div>
+            <div class="category-item">
+                <div class="category-image">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/53ae2a5ec6dff6b637a418a499a47420c3746f3e?width=208" alt="Eletrónica">
+                </div>
+                <p class="category-name">Eletrónica</p>
+            </div>
+            <div class="category-item">
+                <div class="category-image">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/ab960051d50eacd01f9434c39738cca5d3b09c45?width=164" alt="Desenvolvimento e Maker">
+                </div>
+                <p class="category-name">Desenvolvimento e Maker</p>
+            </div>
+            <div class="category-item">
+                <div class="category-image">
+                    <img src="https://api.builder.io/api/v1/image/assets/TEMP/9eb7fafd42b0f7ae885459273f1727fbb81d8aa4?width=154" alt="Domótica e Smart Home">
+                </div>
+                <p class="category-name">Domótica e Smart Home</p>
+            </div>
+        </div>
+    </section>
+    <section class="parceiros-section">
+        <div class="section-header">
+            <h2>Parceiros</h2>
+        </div>
+    
+        <div class="parceiros-grid">
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/b159bfc14209e2f33d39b85d888ae3cba942c744?width=86" alt="Arduino">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/a7167fbe11385c3580e180dd7400e2e2b6237fd2?width=220" alt="Raspberry Pi">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/ba381efa650c317aa0fa65d487995a6053cb30fa?width=200" alt="Shelly">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/75b2ada94371a7dc3d8bb080706a20d0cfa8347d?width=268" alt="Roborock">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/9068685ecf9733cbc16dc9d2c5e6f78b64426404?width=178" alt="Wago">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/0f23f49eb7810e6f34be1993ef53b6131e45d1b5?width=202" alt="Reolink">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/00b861b090a6ef3eb08639cafd832122229f609d?width=180" alt="EZVIZ">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/e87bc8ba6bd66b9e9034f61312640ccdb6b03b39?width=146" alt="Sonoff">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/e07c2a6f161bc4cffd2d4f749b32e23a7c30257b?width=166" alt="TP-Link">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/f83b1599b3ffd595264b297a2433b7ac2d9397c6?width=202" alt="Govee">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/2baf658cb9b4c6285f257e6a1fe1f7c0e49e3d3b?width=202" alt="everActive">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/2135f48237a1747a32aab3ad883e4fe0d856a4c0?width=256" alt="FM">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/61ed7ada56efb79e80da7d5f15b9ed3a8f69861f?width=264" alt="Anker">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/fc2c17488fe59ae5123bcd86212b7d205474168d?width=298" alt="LED+POL">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/1076ba8f858042f2ab724f5e815fc91f1cd1cff6?width=248" alt="Fluke">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/6a00f5a2f192e10a866b74bac6950e075565e842?width=142" alt="Ajax">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/f2ebf0b3ea01b5391da01f995b693c733342dec3?width=234" alt="Varta">
+            </div>
+            <div class="partner-item">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/1d4b7d47157c3ef9ce33345e8040e1329f503354?width=426" alt="Ecoflow">
+            </div>
+        </div>
+    </section>
+</div>
+
+<section class="deals-section">
+  <div class="deals-main">
+    <div class="deals-header">
+      Negócios do dia
+    </div>
+
+    <div class="deals-content">
+    <!-- Left: Product Images -->
+    <div class="product-images">
+      <div class="save-badge">
+        <div class="save-badge-label">Poupe</div>
+        <div class="save-badge-value">30€</div>
+      </div>
+
+      <div class="images-wrapper">
+        <div class="thumbnails">
+          <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp" alt="Carregador Rápido 65W USB-C" class="thumbnail">
+          <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/cabu%20usb-c%20blindado.webp" alt="Cabo USB-C Blindado" class="thumbnail small">
+          <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/bateria%20portatil.webp" alt="Bateria Portátil Compatível" class="thumbnail small">
+        </div>
+
+        <div class="main-image-container">
+          <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp" alt="Carregador Rápido 65W USB-C - Compatível com Laptops, Tablets e Smartphones" class="main-image">
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Product Details -->
+    <div class="product-details">
+      <div class="rating">★★★★★ (247 avaliações)</div>
+
+      <h2 class="product-title">Carregador Rápido 65W USB-C - Compatível com Laptops, Tablets e Smartphones</h2>
+
+      <div class="price-section">
+        <span class="current-price">39,99€</span>
+        <span class="original-price">69,99€</span>
+      </div>
+
+      <ul class="features">
+        <li class="feature-item">
+          <span class="feature-bullet"></span>
+          <span>Carregamento rápido Power Delivery 3.0</span>
+        </li>
+        <li class="feature-item">
+          <span class="feature-bullet"></span>
+          <span>Compatível com MacBook, Dell, HP, Lenovo, Samsung</span>
+        </li>
+        <li class="feature-item">
+          <span class="feature-bullet"></span>
+          <span>Proteção contra sobrecarga e sobreaquecimento</span>
+        </li>
+        <li class="feature-item">
+          <span class="feature-bullet"></span>
+          <span>Design compacto e portátil</span>
+        </li>
+        <li class="feature-item">
+          <span class="feature-bullet"></span>
+          <span>Cabo USB-C de 2m incluído</span>
+        </li>
+      </ul>
+
+      <div class="badges">
+        <div class="badge">PORTES GRÁTIS</div>
+        <div class="badge">Garantia 2 anos</div>
+      </div>
+
+      <div class="countdown-title">
+        Oferta termina em:
+      </div>
+
+      <div class="countdown-container">
+        <div class="countdown-tile">
+          <div class="countdown-value">12</div>
+          <div class="countdown-unit">Horas</div>
+        </div>
+        <div class="countdown-tile">
+          <div class="countdown-value">34</div>
+          <div class="countdown-unit">Minutos</div>
+        </div>
+        <div class="countdown-tile">
+          <div class="countdown-value">56</div>
+          <div class="countdown-unit">Segundos</div>
+        </div>
+      </div>
+
+      <div class="progress-section">
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 73%"></div>
+        </div>
+        <div class="sold-info">
+          <span class="sold-label">Vendidos: </span><span class="sold-count">183/250 unidades</span>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <!-- Side Boxes - Imagens de Produtos -->
+  <div class="deals-side-boxes">
+    <div class="side-box">
+      <img src="/assets/images/anuncio_1.jpg" alt="Anúncio 1">
+    </div>
+    <div class="side-box">
+      <img src="/assets/images/anuncio_2.jpg" alt="Anúncio 2">
+    </div>
+    <div class="side-box">
+      <img src="/assets/images/anuncio_3.jpg" alt="Anúncio 3">
+    </div>
+  </div>
+</section>
+<section class="products-section">
+  <div class="section-header">
+    <div class="tabs">
+      <button class="tab active">Destaques</button>
+      <button class="tab">Novos</button>
+      <button class="tab">Populares</button>
+    </div>
+    <a href="https://pwmauserjoselauradiogo.infinityfree.me/products" class="view-all">
+      Ver tudo
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16.175 13H4V11H16.175L10.575 5.4L12 4L20 12L12 20L10.575 18.6L16.175 13Z" fill="#666"/>
+      </svg>
+    </a>
+  </div>
+  <div class="products-container">
+    <div class="scroll-container">
+      <div class="products-grid">
+        <!-- Products loaded dynamically from database via products.js -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/products.js"></script>
+<section class="chargers-section">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+            <h1 class="chargers-section-title">Melhores Carregadores e Acessórios</h1>
+            <button class="chargers-view-all-btn">
+                Ver Tudo
+                <span class="view-all-icon">›</span>
+            </button>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="chargers-hero-section">
+            <div class="chargers-hero-grid">
+                <!-- Featured Product -->
+                <div class="chargers-featured-product">
+                    <div class="chargers-featured-content">
+                        <h2 class="chargers-featured-title">
+                            Carregador Rápido 65W
+                        </h2>
+                        <p class="chargers-featured-subtitle">USB-C Power Delivery 3.0</p>
+                        <button class="chargers-featured-btn">SHOP NOW</button>
+                    </div>
+                    <div class="chargers-featured-image">
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp" alt="Carregador Rápido 65W">
+                    </div>
+                </div>
+
+                <!-- Categories Grid -->
+                <div class="chargers-categories-grid">
+                    <div class="chargers-category-card">
+                        <h3 class="chargers-category-title">Baterias Auto</h3>
+                        <p class="chargers-category-count">24</p>
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/Bateria-Auto.png" alt="Baterias Auto" class="chargers-category-image">
+                    </div>
+                    <div class="chargers-category-card">
+                        <h3 class="chargers-category-title">Câmaras</h3>
+                        <p class="chargers-category-count">18</p>
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/Camaras.webp" alt="Câmaras" class="chargers-category-image">
+                    </div>
+                    <div class="chargers-category-card">
+                        <h3 class="chargers-category-title">Ferramentas</h3>
+                        <p class="chargers-category-count">32</p>
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/ferramentas.png" alt="Ferramentas" class="chargers-category-image">
+                    </div>
+                    <div class="chargers-category-card">
+                        <h3 class="chargers-category-title">Dispositivos</h3>
+                        <p class="chargers-category-count">45</p>
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/dispositivos.png" alt="Dispositivos" class="chargers-category-image">
+                    </div>
+                    <div class="chargers-category-card">
+                        <h3 class="chargers-category-title">Power Station</h3>
+                        <p class="chargers-category-count">12</p>
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/power%20station.png" alt="Power Station" class="chargers-category-image">
+                    </div>
+                    <div class="chargers-category-card">
+                        <h3 class="chargers-category-title">Packs</h3>
+                        <p class="chargers-category-count">8</p>
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/packs.webp" alt="Packs" class="chargers-category-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Section -->
+        <div class="chargers-products-section">
+            <!-- Navigation Buttons -->
+            <button class="chargers-nav-button prev" disabled aria-label="Previous slide">
+                <svg class="chargers-nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M7.825 13L13.425 18.6L12 20L4 12L12 4L13.425 5.4L7.825 11H20V13H7.825Z" fill="#1D1B20"/>
+                </svg>
+            </button>
+
+            <button class="chargers-nav-button next" aria-label="Next slide">
+                <svg class="chargers-nav-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.175 13H4V11H16.175L10.575 5.4L12 4L20 12L12 20L10.575 18.6L16.175 13Z" fill="#1D1B20"/>
+                </svg>
+            </button>
+
+            <!-- Products Grid -->
+            <div class="chargers-products-container">
+                <div class="chargers-products-grid">
+                    <div class="product-card">
+                      <div class="product-image-wrapper">
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp" alt="Carregador Rápido 65W USB-C" class="product-image">
+                        <button class="favorite-btn" aria-label="Adicionar aos favoritos">
+                          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 20.9999L10.55 19.6999C8.86667 18.1832 7.475 16.8749 6.375 15.7749C5.275 14.6749 4.4 13.6916 3.75 12.8249C3.1 11.9416 2.64167 11.1332 2.375 10.3999C2.125 9.66657 2 8.91657 2 8.1499C2 6.58324 2.525 5.2749 3.575 4.2249C4.625 3.1749 5.93333 2.6499 7.5 2.6499C8.36667 2.6499 9.19167 2.83324 9.975 3.1999C10.7583 3.56657 11.4333 4.08324 12 4.7499C12.5667 4.08324 13.2417 3.56657 14.025 3.1999C14.8083 2.83324 15.6333 2.6499 16.5 2.6499C18.0667 2.6499 19.375 3.1749 20.425 4.2249C21.475 5.2749 22 6.58324 22 8.1499C22 8.91657 21.8667 9.66657 21.6 10.3999C21.35 11.1332 20.9 11.9416 20.25 12.8249C19.6 13.6916 18.725 14.6749 17.625 15.7749C16.525 16.8749 15.1333 18.1832 13.45 19.6999L12 20.9999ZM12 18.2999C13.6 16.8666 14.9167 15.6416 15.95 14.6249C16.9833 13.5916 17.8 12.6999 18.4 11.9499C19 11.1832 19.4167 10.5082 19.65 9.9249C19.8833 9.3249 20 8.73324 20 8.1499C20 7.1499 19.6667 6.31657 19 5.6499C18.3333 4.98324 17.5 4.6499 16.5 4.6499C15.7167 4.6499 14.9917 4.8749 14.325 5.3249C13.6583 5.75824 13.2 6.31657 12.95 6.9999H11.05C10.8 6.31657 10.3417 5.75824 9.675 5.3249C9.00833 4.8749 8.28333 4.6499 7.5 4.6499C6.5 4.6499 5.66667 4.98324 5 5.6499C4.33333 6.31657 4 7.1499 4 8.1499C4 8.73324 4.11667 9.3249 4.35 9.9249C4.58333 10.5082 5 11.1832 5.6 11.9499C6.2 12.6999 7.01667 13.5916 8.05 14.6249C9.08333 15.6416 10.4 16.8666 12 18.2999Z" fill="white"/>
+                          </svg>
+                        </button>
+                      </div>
+                      <div class="product-info">
+                        <h3 class="product-name">Carregador Rápido 65W USB-C</h3>
+                        <div class="product-price">39,99€</div>
+                        <div class="shipping-badge"><span>Portes grátis</span></div>
+                        <div class="stock-status">
+                          <span class="stock-text">Em stock</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="product-card">
+                      <div class="product-image-wrapper">
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/bateria%20portatil.webp" alt="Bateria Portátil 20000mAh" class="product-image">
+                        <button class="favorite-btn" aria-label="Adicionar aos favoritos">
+                          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 20.9999L10.55 19.6999C8.86667 18.1832 7.475 16.8749 6.375 15.7749C5.275 14.6749 4.4 13.6916 3.75 12.8249C3.1 11.9416 2.64167 11.1332 2.375 10.3999C2.125 9.66657 2 8.91657 2 8.1499C2 6.58324 2.525 5.2749 3.575 4.2249C4.625 3.1749 5.93333 2.6499 7.5 2.6499C8.36667 2.6499 9.19167 2.83324 9.975 3.1999C10.7583 3.56657 11.4333 4.08324 12 4.7499C12.5667 4.08324 13.2417 3.56657 14.025 3.1999C14.8083 2.83324 15.6333 2.6499 16.5 2.6499C18.0667 2.6499 19.375 3.1749 20.425 4.2249C21.475 5.2749 22 6.58324 22 8.1499C22 8.91657 21.8667 9.66657 21.6 10.3999C21.35 11.1332 20.9 11.9416 20.25 12.8249C19.6 13.6916 18.725 14.6749 17.625 15.7749C16.525 16.8749 15.1333 18.1832 13.45 19.6999L12 20.9999ZM12 18.2999C13.6 16.8666 14.9167 15.6416 15.95 14.6249C16.9833 13.5916 17.8 12.6999 18.4 11.9499C19 11.1832 19.4167 10.5082 19.65 9.9249C19.8833 9.3249 20 8.73324 20 8.1499C20 7.1499 19.6667 6.31657 19 5.6499C18.3333 4.98324 17.5 4.6499 16.5 4.6499C15.7167 4.6499 14.9917 4.8749 14.325 5.3249C13.6583 5.75824 13.2 6.31657 12.95 6.9999H11.05C10.8 6.31657 10.3417 5.75824 9.675 5.3249C9.00833 4.8749 8.28333 4.6499 7.5 4.6499C6.5 4.6499 5.66667 4.98324 5 5.6499C4.33333 6.31657 4 7.1499 4 8.1499C4 8.73324 4.11667 9.3249 4.35 9.9249C4.58333 10.5082 5 11.1832 5.6 11.9499C6.2 12.6999 7.01667 13.5916 8.05 14.6249C9.08333 15.6416 10.4 16.8666 12 18.2999Z" fill="white"/>
+                          </svg>
+                        </button>
+                      </div>
+                      <div class="product-info">
+                        <h3 class="product-name">Bateria Portátil 20000mAh</h3>
+                        <div class="product-price">29,99€</div>
+                        <div class="shipping-badge"><span>Portes grátis</span></div>
+                        <div class="stock-status">
+                          <span class="stock-text">Em stock</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="product-card">
+                      <div class="product-image-wrapper">
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/cabu%20usb-c%20blindado.webp" alt="Cabo USB-C Blindado 2m" class="product-image">
+                        <button class="favorite-btn" aria-label="Adicionar aos favoritos">
+                          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 20.9999L10.55 19.6999C8.86667 18.1832 7.475 16.8749 6.375 15.7749C5.275 14.6749 4.4 13.6916 3.75 12.8249C3.1 11.9416 2.64167 11.1332 2.375 10.3999C2.125 9.66657 2 8.91657 2 8.1499C2 6.58324 2.525 5.2749 3.575 4.2249C4.625 3.1749 5.93333 2.6499 7.5 2.6499C8.36667 2.6499 9.19167 2.83324 9.975 3.1999C10.7583 3.56657 11.4333 4.08324 12 4.7499C12.5667 4.08324 13.2417 3.56657 14.025 3.1999C14.8083 2.83324 15.6333 2.6499 16.5 2.6499C18.0667 2.6499 19.375 3.1749 20.425 4.2249C21.475 5.2749 22 6.58324 22 8.1499C22 8.91657 21.8667 9.66657 21.6 10.3999C21.35 11.1332 20.9 11.9416 20.25 12.8249C19.6 13.6916 18.725 14.6749 17.625 15.7749C16.525 16.8749 15.1333 18.1832 13.45 19.6999L12 20.9999ZM12 18.2999C13.6 16.8666 14.9167 15.6416 15.95 14.6249C16.9833 13.5916 17.8 12.6999 18.4 11.9499C19 11.1832 19.4167 10.5082 19.65 9.9249C19.8833 9.3249 20 8.73324 20 8.1499C20 7.1499 19.6667 6.31657 19 5.6499C18.3333 4.98324 17.5 4.6499 16.5 4.6499C15.7167 4.6499 14.9917 4.8749 14.325 5.3249C13.6583 5.75824 13.2 6.31657 12.95 6.9999H11.05C10.8 6.31657 10.3417 5.75824 9.675 5.3249C9.00833 4.8749 8.28333 4.6499 7.5 4.6499C6.5 4.6499 5.66667 4.98324 5 5.6499C4.33333 6.31657 4 7.1499 4 8.1499C4 8.73324 4.11667 9.3249 4.35 9.9249C4.58333 10.5082 5 11.1832 5.6 11.9499C6.2 12.6999 7.01667 13.5916 8.05 14.6249C9.08333 15.6416 10.4 16.8666 12 18.2999Z" fill="white"/>
+                          </svg>
+                        </button>
+                      </div>
+                      <div class="product-info">
+                        <h3 class="product-name">Cabo USB-C Blindado 2m</h3>
+                        <div class="product-price">15,99€</div>
+                        <div class="shipping-badge"><span>DESCONTO</span></div>
+                        <div class="stock-status">
+                          <span class="stock-text">Em stock</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="product-card">
+                      <div class="product-image-wrapper">
+                        <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/HUB%20usb%207%20portas.webp" alt="Hub USB 7 Portas com Fonte" class="product-image">
+                        <button class="favorite-btn" aria-label="Adicionar aos favoritos">
+                          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 20.9999L10.55 19.6999C8.86667 18.1832 7.475 16.8749 6.375 15.7749C5.275 14.6749 4.4 13.6916 3.75 12.8249C3.1 11.9416 2.64167 11.1332 2.375 10.3999C2.125 9.66657 2 8.91657 2 8.1499C2 6.58324 2.525 5.2749 3.575 4.2249C4.625 3.1749 5.93333 2.6499 7.5 2.6499C8.36667 2.6499 9.19167 2.83324 9.975 3.1999C10.7583 3.56657 11.4333 4.08324 12 4.7499C12.5667 4.08324 13.2417 3.56657 14.025 3.1999C14.8083 2.83324 15.6333 2.6499 16.5 2.6499C18.0667 2.6499 19.375 3.1749 20.425 4.2249C21.475 5.2749 22 6.58324 22 8.1499C22 8.91657 21.8667 9.66657 21.6 10.3999C21.35 11.1332 20.9 11.9416 20.25 12.8249C19.6 13.6916 18.725 14.6749 17.625 15.7749C16.525 16.8749 15.1333 18.1832 13.45 19.6999L12 20.9999ZM12 18.2999C13.6 16.8666 14.9167 15.6416 15.95 14.6249C16.9833 13.5916 17.8 12.6999 18.4 11.9499C19 11.1832 19.4167 10.5082 19.65 9.9249C19.8833 9.3249 20 8.73324 20 8.1499C20 7.1499 19.6667 6.31657 19 5.6499C18.3333 4.98324 17.5 4.6499 16.5 4.6499C15.7167 4.6499 14.9917 4.8749 14.325 5.3249C13.6583 5.75824 13.2 6.31657 12.95 6.9999H11.05C10.8 6.31657 10.3417 5.75824 9.675 5.3249C9.00833 4.8749 8.28333 4.6499 7.5 4.6499C6.5 4.6499 5.66667 4.98324 5 5.6499C4.33333 6.31657 4 7.1499 4 8.1499C4 8.73324 4.11667 9.3249 4.35 9.9249C4.58333 10.5082 5 11.1832 5.6 11.9499C6.2 12.6999 7.01667 13.5916 8.05 14.6249C9.08333 15.6416 10.4 16.8666 12 18.2999Z" fill="white"/>
+                          </svg>
+                        </button>
+                      </div>
+                      <div class="product-info">
+                        <h3 class="product-name">Hub USB 7 Portas com Fonte</h3>
+                        <div class="product-price">39,99€</div>
+                        <div class="shipping-badge"><span>PORTES GRATIS</span></div>
+                        <div class="stock-status">
+                          <span class="stock-text">Em stock</span>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    // Favorite button functionality
+    document.querySelectorAll('.chargers-section .favorite-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            this.classList.toggle('active');
+        });
+    });
+
+    // Category card click handlers
+    document.querySelectorAll('.chargers-category-card').forEach(card => {
+        card.addEventListener('click', function() {
+            console.log('Category clicked');
+        });
+    });
+
+    // Featured button click handler
+    document.querySelector('.chargers-featured-btn').addEventListener('click', function() {
+        console.log('Shop now clicked');
+    });
+
+    // View All button click handler
+    document.querySelector('.chargers-view-all-btn').addEventListener('click', function() {
+        console.log('View all clicked');
+    });
+</script>
+<div class="newsletter-container">
+    <div class="newsletter-content">
+        <div class="newsletter-header">
+            <h2>Inscreve-te na nossa newsletter!</h2>
+            <p>Subscreve a newsletter e fica a par dos melhores produtos e promoções especiais.</p>
+            <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+                <input 
+                    type="email" 
+                    placeholder="exemplo@gmail.com" 
+                    required
+                />
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+        <img 
+            class="newsletter-image"
+            src="https://api.builder.io/api/v1/image/assets/TEMP/082d7b01799921b613797212986c83d74f631f5b?width=388" 
+            alt="Newsletter"
+        />
+    </div>
+</div>
+
+
+    </main>
+
+    <footer>
+      <div class="container">
+        <!-- Top Yellow Bar -->
+        <div class="footer-top-bar">
+          <div class="footer-contact-buttons">
+            <a href="mailto:info@mauser.pt" class="footer-contact-btn">info@mauser.pt</a>
+            <a href="tel:218435990" class="footer-contact-btn underline">218 435 990</a>
+          </div>
+          <div class="footer-logos">
+            <img src="https://api.builder.io/api/v1/image/assets/TEMP/027de388926f1ece5948d3826afb81332e3501fc?width=202" alt="Nacex" style="height: 28px;">
+            <img src="https://api.builder.io/api/v1/image/assets/TEMP/34885ce25a1baf0f945b5469c427e6fecb0b8aa4?width=123" alt="DPD" style="height: 26px;">
+            <img src="https://api.builder.io/api/v1/image/assets/TEMP/410cd789f9e470b3c541426c2fbd89fb935fb164?width=247" alt="MB Way" style="height: 40px;">
+            <img src="https://api.builder.io/api/v1/image/assets/TEMP/5e989076d76cbce522c8ef50d9cff62ba2f833b3?width=75" alt="Payment" style="height: 14px;">
+            <img src="https://api.builder.io/api/v1/image/assets/TEMP/2d5a82adff9d507f691322d3a67636e5b08be949?width=48" alt="Payment" style="height: 14px;">
+            <img src="https://api.builder.io/api/v1/image/assets/TEMP/58d4c33617085ef8a100148736c187abf654e1cb?width=132" alt="Klarna" style="height: 14px;">
+          </div>
+        </div>
+        <!-- Main Footer Content -->
+        <div class="footer-content">
+          <!-- Left Column -->
+          <div class="footer-left">
+            <!-- Logo -->
+            <svg class="footer-logo" viewBox="0 0 115 73" xmlns="http://www.w3.org/2000/svg" style="fill: #F1352B;">
+              <path d="M114.432 14.3403C114.605 12.4453 113.913 10.5074 112.365 9.15832L103.642 1.55663C101.055 -0.702464 97.1043 -0.456214 94.8317 2.10267L69.3217 30.7429V14.2868L69.2784 14.3296C69.4516 12.4346 68.759 10.4967 67.2112 9.14763L58.4879 1.54592C55.9009 -0.713171 51.9506 -0.466921 49.6777 2.09196L24.1354 30.7643V30.7214L0.941607 56.7386C0.335515 57.4238 0 58.3015 0 59.2226V68.4193C0 70.4859 1.69922 72.1666 3.78808 72.1666H13.5938C14.9358 72.1666 16.2237 71.6101 17.1437 70.6355C18.5615 69.1153 19.5681 68.0446 19.6114 67.9911L49.5805 34.608C51.8207 32.0598 55.7497 31.8242 58.293 34.0942C60.8038 36.3317 60.8796 40.2184 58.6608 42.745L45.6082 57.5521C45.3595 58.0662 45.2079 58.6228 45.2079 59.2009V68.4407C45.2079 70.5072 46.9073 72.1882 48.9958 72.1882H58.7258C60.0353 72.1882 61.2911 71.6422 62.1784 70.6893C63.6179 69.1583 64.6354 68.0555 64.6787 68.0125L94.6476 34.6294C96.8881 32.0812 100.817 31.8456 103.36 34.1155C105.871 36.353 105.958 40.2397 103.728 42.7663L92.1585 55.8819C91.011 57.1882 90.3725 58.8583 90.3725 60.5928V66.0211C90.3725 68.3445 91.682 70.3465 93.5976 71.3958C94.496 71.8883 95.5136 72.1882 96.6066 72.1882H108.231C111.683 72.1882 114.475 69.4257 114.475 66.0106V14.2975L114.432 14.3403Z" />
+            </svg>
+            <!-- Company Name -->
+            <div class="footer-company-name">Robert Mauser, LDA</div>
+            <!-- Social Icons -->
+            <div class="footer-social">
+              <a href="#" class="social-icon" title="Twitter">𝕏</a>
+              <a href="#" class="social-icon" title="Facebook">f</a>
+              <a href="#" class="social-icon" title="Instagram">📷</a>
+              <a href="#" class="social-icon" title="YouTube">▶</a>
+              <a href="#" class="social-icon" title="Pinterest">P</a>
+            </div>
+            <!-- Copyright -->
+            <div class="footer-copyright">
+              NIF PT505993058 | Lousa, Portugal 2025 © Todos os direitos reservados
+            </div>
+            <!-- Legal Text -->
+            <div class="footer-legal">
+              As imagens podem não corresponder exatamente ao produto, mas as suas características essenciais mantêm-se; Os preços e as especificações poderão ser alterados sem aviso prévio; A Robert Mauser, Lda. não se responsabiliza por eventuais erros no site, incluindo preços e dados de produtos; As encomendas só são válidas após confirmação; As marcas mencionadas são propriedade dos respetivos titulares e não estão relacionadas com a Robert Mauser, Lda; Qualquer reprodução de conteúdos exige autorização prévia e por escrito da Robert Mauser, Lda.
+            </div>
+            <!-- Certifications -->
+            <img src="https://api.builder.io/api/v1/image/assets/TEMP/5131dd27f613ef5c7c46a2fcc063e94724fcee5c?width=661" alt="Certifications" class="footer-certifications">
+          </div>
+          <!-- Right Columns - Links -->
+          <div class="footer-links-grid">
+            <!-- SERVIÇOS Column -->
+            <div class="footer-column">
+              <h4>Serviços</h4>
+              <ul>
+                <li><a href="#impressao-3d">Imprimir em 3D</a></li>
+              </ul>
+              <h4 style="margin-top: 2rem;">Internacional</h4>
+              <button class="language-selector">
+                <img src="https://api.builder.io/api/v1/image/assets/TEMP/13c50e8d0f400d5c2f8dc76a01c4408a574ab63a?width=43" alt="Portugal">
+                <span>PT</span>
+                <span>▼</span>
+              </button>
+            </div>
+            <!-- LOJAS MAUSER Column -->
+            <div class="footer-column">
+              <h4>Lojas Mauser</h4>
+              <ul>
+                <li><a href="#lojas-freixeira">Freixeira</a></li>
+                <li><a href="#lojas-lisboa">Lisboa</a></li>
+                <li><a href="#lojas-portela">Portela</a></li>
+                <li><a href="#lojas-corroios">Corroios</a></li>
+                <li><a href="#lojas-porto">Porto</a></li>
+                <li><a href="#lojas-funchal">Funchal</a></li>
+                <li><a href="#lojas-leiria">Leiria</a></li>
+              </ul>
+            </div>
+            <!-- ENCOMENDAS Column -->
+            <div class="footer-column">
+              <h4>Encomendas</h4>
+              <ul>
+                <li><a href="#custos-transporte">Custos de Transporte</a></li>
+                <li><a href="#metodos-pagamento">Métodos de Pagamento</a></li>
+                <li><a href="#termos-condicoes">Termos e Condições</a></li>
+              </ul>
+            </div>
+            <!-- INFORMAÇÕES Column -->
+            <div class="footer-column">
+              <h4>Informações</h4>
+              <ul>
+                <li><a href="#sobre">Sobre a Mauser</a></li>
+                <li><a href="#lojas-fisicas">Lojas Físicas</a></li>
+                <li><a href="#recrutamento">Recrutamento</a></li>
+                <li><a href="#revenda">Revenda</a></li>
+                <li><a href="#contactos">Contactos</a></li>
+                <li><a href="#reclamacoes">Livro de Reclamações</a></li>
+                <li><a href="#privacidade">Política de Privacidade</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/hero.js"></script>
+    <script src="assets/js/newsletter.js"></script>
+    <script>
+      // Account button click to navigate to profile page
+      document.querySelector('.account-btn').addEventListener('click', function() {
+        window.location.href = 'detalheperfil.html';
+      });
+    </script>
+</body>
+</html>

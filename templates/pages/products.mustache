@@ -1,11 +1,17 @@
 {{< layout}}
 {{$main}}
-  <p>Ver <a href="/products/product1.html">Produto 1</a> baseada em uma sub parent layout</p>
 
+<section class="products-page">
+  <div class="container" style="max-width: 1400px; margin: 60px auto; padding: 0 20px;">
+    {{> breadcrumb}}
+    <div class="page-header" style="margin-bottom: 40px;">
+      <h1 style="font-size: 2.5rem; font-weight: 700; color: #333; margin-bottom: 10px;">Produtos</h1>
+      <p style="font-size: 1.1rem; color: #666;">Descubra a nossa seleção de produtos de eletrónica</p>
+    </div>
 
+    {{> products-section}}
+  </div>
+</section>
 
-    {{$product}}
-        <h1>Get In Touch</h1>
-        <p>Let's discuss your next project or collaboration opportunity</p>
-    {{/product}}    
 {{/main}}
+{{/layout}}

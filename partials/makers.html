@@ -1,0 +1,680 @@
+<section class="makers-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    <nav class="page-breadcrumb" aria-label="Navegação">
+      <ol>
+        <li>
+          <a href="index.html">Início</a>
+        </li>
+        <li>
+          <span class="current">Makers Hub</span>
+        </li>
+      </ol>
+    </nav>
+    
+    <!-- Page Header -->
+    <div class="makers-header">
+      <h1 class="makers-title">DIY Makers Hub</h1>
+      <p class="makers-subtitle">Explore projetos DIY inovadores e tutoriais de instalação de produtos eletrônicos</p>
+    </div>
+
+    <div class="makers-toolbar">
+      <div class="makers-search">
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <input id="makersSearch" type="search" placeholder="Pesquisar por nome, ferramenta ou componente" aria-label="Pesquisar projetos">
+      </div>
+
+      <div class="makers-filters">
+        <label class="makers-filter">
+          <span>Categoria</span>
+          <select id="makersCategory">
+            <option value="all">Todas</option>
+            <option value="Iluminação">Iluminação</option>
+            <option value="Energia">Energia</option>
+            <option value="IoT">IoT</option>
+            <option value="Carregamento">Carregamento</option>
+          </select>
+        </label>
+        <label class="makers-filter">
+          <span>Dificuldade</span>
+          <select id="makersDifficulty">
+            <option value="all">Todas</option>
+            <option value="Fácil">Fácil</option>
+            <option value="Médio">Médio</option>
+            <option value="Avançado">Avançado</option>
+          </select>
+        </label>
+        <label class="makers-filter">
+          <span>Duração</span>
+          <select id="makersDuration">
+            <option value="any">Qualquer duração</option>
+            <option value="short">Até 45 min</option>
+            <option value="medium">45-90 min</option>
+            <option value="long">Mais de 90 min</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="makers-actions">
+        <button class="btn-link" id="makersClear" type="button">Limpar filtros</button>
+        <span class="makers-count" id="makersCount"></span>
+      </div>
+    </div>
+
+    <!-- Makers Grid -->
+    <div class="makers-grid">
+      <div class="maker-card" data-title="Smart Home Lighting System" data-category="Iluminação" data-difficulty="Médio" data-duration="45 minutos" data-description="Crie um sistema de iluminação inteligente para sua casa com controlo remoto via smartphone" data-tools="Chave de fendas, Multímetro, Alicate, " data-components="Lâmpada Inteligente, Controlador WiFi, Cabos de Conexão, ">
+        <!-- Project Header -->
+        <div class="maker-card-header">
+          <h2 class="maker-project-title">Smart Home Lighting System</h2>
+          <div class="maker-meta">
+            <span class="maker-category badge">Iluminação</span>
+            <span class="maker-difficulty badge difficulty-2">Médio</span>
+            <span class="maker-duration">
+              <i class="fas fa-clock"></i> 45 minutos
+            </span>
+          </div>
+          <p class="maker-video-caption">Tutorial: Smart Home Lighting System</p>
+        </div>
+
+        <!-- Installation Steps -->
+        <div class="maker-installation">
+          <h3>Instruções de Instalação</h3>
+          <div class="installation-steps">
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">1</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Reunir Materiais</h4>
+                <p class="step-description">Certifique-se de que tem todos os componentes: lâmpada inteligente, controlador WiFi, fonte de alimentação e cabos</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">2</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Instalação da Lâmpada</h4>
+                <p class="step-description">Remova a lâmpada antiga e insira a lâmpada inteligente. Não é necessário fio neutro em muitos casos</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">3</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Conectar o Controlador</h4>
+                <p class="step-description">Ligue o controlador WiFi à sua rede. Use a app móvel para configurar a conexão</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">4</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Testar Funcionalidades</h4>
+                <p class="step-description">Teste o controlo de brilho, cor e agendamento através da app</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">5</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Integração com Assistentes</h4>
+                <p class="step-description">Integre com Alexa ou Google Home para controlo por voz</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Components & Tools -->
+        <div class="maker-requirements">
+          <div class="requirements-column">
+            <h4>Ferramentas Necessárias</h4>
+            <ul class="maker-tools-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Chave de fendas
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Multímetro
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Alicate
+              </li>
+            </ul>
+            <p class="requirements-note">Estas ferramentas ajudam na montagem e na verificação elétrica. Use a chave de fendas para fixar a lâmpada e o multímetro para confirmar ligações seguras.</p>
+          </div>
+          <div class="requirements-column">
+            <h4>Componentes</h4>
+            <ul class="maker-components-list">
+              <li>
+                <i class="fas fa-microchip"></i> Lâmpada Inteligente
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Controlador WiFi
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Cabos de Conexão
+              </li>
+            </ul>
+            <p class="requirements-note">Os componentes garantem a ligação inteligente. A lâmpada e o controlador WiFi trabalham em conjunto com os cabos de conexão.</p>
+          </div>
+        </div>
+
+        <div class="maker-shop">
+          <h4>Se não tiveres o material, compra por aqui</h4>
+          <div class="maker-shop-grid">
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/chave-fendas/400/300" alt="Chave de fendas isolada">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">Chave de fendas isolada</div>
+                <div class="shop-price">6,90€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/lampada-wifi/400/300" alt="Lâmpada inteligente WiFi">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">Lâmpada inteligente WiFi</div>
+                <div class="shop-price">14,99€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Price and CTA -->
+        <div class="maker-cta">
+          <div class="maker-price">Custo Aproximado: <strong>45,99€</strong></div>
+          <button class="btn-primary maker-btn" data-project="1">Começar Projeto</button>
+        </div>
+      </div>
+      <div class="maker-card" data-title="Carregador Solar Portátil" data-category="Energia" data-difficulty="Fácil" data-duration="30 minutos" data-description="Construa um carregador solar portátil para carregar seus dispositivos em qualquer lugar" data-tools="Soldador, Fio de Solda, Termoretrátil, " data-components="Painel Solar, Bateria Portátil, Regulador PWM, Conectores USB, ">
+        <!-- Project Header -->
+        <div class="maker-card-header">
+          <h2 class="maker-project-title">Carregador Solar Portátil</h2>
+          <div class="maker-meta">
+            <span class="maker-category badge">Energia</span>
+            <span class="maker-difficulty badge difficulty-1">Fácil</span>
+            <span class="maker-duration">
+              <i class="fas fa-clock"></i> 30 minutos
+            </span>
+          </div>
+          <p class="maker-video-caption">DIY Solar Charger - Passo a Passo</p>
+        </div>
+
+        <!-- Installation Steps -->
+        <div class="maker-installation">
+          <h3>Instruções de Instalação</h3>
+          <div class="installation-steps">
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">1</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Preparar o Painel Solar</h4>
+                <p class="step-description">Escolha um painel solar de 10W-20W compatível com sua bateria portátil</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">2</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Conectar Regulator de Carga</h4>
+                <p class="step-description">Instale um regulador de carga PWM para proteger a bateria de sobrecarga</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">3</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Montar Bateria</h4>
+                <p class="step-description">Integre a bateria portátil 10000mAh-20000mAh no carregador</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">4</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Teste de Funcionamento</h4>
+                <p class="step-description">Exponha ao sol e teste a carga com seu smartphone</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Components & Tools -->
+        <div class="maker-requirements">
+          <div class="requirements-column">
+            <h4>Ferramentas Necessárias</h4>
+            <ul class="maker-tools-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Soldador
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Fio de Solda
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Termoretrátil
+              </li>
+            </ul>
+            <p class="requirements-note">O soldador e o fio de solda garantem ligações firmes. O termoretrátil protege as emendas.</p>
+          </div>
+          <div class="requirements-column">
+            <h4>Componentes</h4>
+            <ul class="maker-components-list">
+              <li>
+                <i class="fas fa-microchip"></i> Painel Solar
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Bateria Portátil
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Regulador PWM
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Conectores USB
+              </li>
+            </ul>
+            <p class="requirements-note">O painel solar alimenta a bateria e o regulador PWM protege a carga. Use conectores USB para saída.</p>
+          </div>
+        </div>
+
+        <div class="maker-shop">
+          <h4>Se não tiveres o material, compra por aqui</h4>
+          <div class="maker-shop-grid">
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/soldador/400/300" alt="Kit soldador básico">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">Kit soldador básico</div>
+                <div class="shop-price">19,90€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/painel-solar/400/300" alt="Painel solar 20W">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">Painel solar 20W</div>
+                <div class="shop-price">29,90€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Price and CTA -->
+        <div class="maker-cta">
+          <div class="maker-price">Custo Aproximado: <strong>78,50€</strong></div>
+          <button class="btn-primary maker-btn" data-project="2">Começar Projeto</button>
+        </div>
+      </div>
+      <div class="maker-card" data-title="Sistema de Monitoramento de Temperatura" data-category="IoT" data-difficulty="Avançado" data-duration="2 horas" data-description="Implemente um sistema IoT para monitorar temperatura e humidade em tempo real" data-tools="Soldador, Multímetro, Testador de Continuidade, " data-components="Microcontrolador ESP32, Sensor DHT22, Módulo WiFi, Resistores, ">
+        <!-- Project Header -->
+        <div class="maker-card-header">
+          <h2 class="maker-project-title">Sistema de Monitoramento de Temperatura</h2>
+          <div class="maker-meta">
+            <span class="maker-category badge">IoT</span>
+            <span class="maker-difficulty badge difficulty-3">Avançado</span>
+            <span class="maker-duration">
+              <i class="fas fa-clock"></i> 2 horas
+            </span>
+          </div>
+          <p class="maker-video-caption">IoT Temperature Monitor - Tutorial Completo</p>
+        </div>
+
+        <!-- Installation Steps -->
+        <div class="maker-installation">
+          <h3>Instruções de Instalação</h3>
+          <div class="installation-steps">
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">1</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Configurar Microcontrolador</h4>
+                <p class="step-description">Prepare o Arduino ou ESP32 com drivers necessários</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">2</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Conectar Sensores</h4>
+                <p class="step-description">Integre DHT22 ou BME280 para temperatura e humidade</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">3</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Programar o Firmware</h4>
+                <p class="step-description">Upload do código para transmitir dados via WiFi/Bluetooth</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">4</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Configurar Dashboard</h4>
+                <p class="step-description">Acesse web dashboard para visualizar dados em tempo real</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">5</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Configurar Alertas</h4>
+                <p class="step-description">Configure notificações quando temperatura ultrapassar limites</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Components & Tools -->
+        <div class="maker-requirements">
+          <div class="requirements-column">
+            <h4>Ferramentas Necessárias</h4>
+            <ul class="maker-tools-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Soldador
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Multímetro
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Testador de Continuidade
+              </li>
+            </ul>
+            <p class="requirements-note">O multímetro e o testador ajudam a validar as ligações. O soldador fixa os pinos dos sensores.</p>
+          </div>
+          <div class="requirements-column">
+            <h4>Componentes</h4>
+            <ul class="maker-components-list">
+              <li>
+                <i class="fas fa-microchip"></i> Microcontrolador ESP32
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Sensor DHT22
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Módulo WiFi
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Resistores
+              </li>
+            </ul>
+            <p class="requirements-note">O ESP32 recolhe dados do sensor e envia via WiFi. Use resistores para garantir leituras estáveis.</p>
+          </div>
+        </div>
+
+        <div class="maker-shop">
+          <h4>Se não tiveres o material, compra por aqui</h4>
+          <div class="maker-shop-grid">
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/esp32/400/300" alt="ESP32 Dev Kit">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">ESP32 Dev Kit</div>
+                <div class="shop-price">12,50€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/dht22/400/300" alt="Sensor DHT22">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">Sensor DHT22</div>
+                <div class="shop-price">5,40€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Price and CTA -->
+        <div class="maker-cta">
+          <div class="maker-price">Custo Aproximado: <strong>125,00€</strong></div>
+          <button class="btn-primary maker-btn" data-project="3">Começar Projeto</button>
+        </div>
+      </div>
+      <div class="maker-card" data-title="Carregador USB Rápido Custom" data-category="Carregamento" data-difficulty="Médio" data-duration="1 hora" data-description="Crie seu próprio carregador rápido de 65W com proteção inteligente" data-tools="Soldador, Fio de Solda, Multímetro, " data-components="Módulo de Alimentação 65W, Controlador PD, Cabo USB-C, ">
+        <!-- Project Header -->
+        <div class="maker-card-header">
+          <h2 class="maker-project-title">Carregador USB Rápido Custom</h2>
+          <div class="maker-meta">
+            <span class="maker-category badge">Carregamento</span>
+            <span class="maker-difficulty badge difficulty-2">Médio</span>
+            <span class="maker-duration">
+              <i class="fas fa-clock"></i> 1 hora
+            </span>
+          </div>
+          <p class="maker-video-caption">Custom 65W USB Charger Build</p>
+        </div>
+
+        <!-- Installation Steps -->
+        <div class="maker-installation">
+          <h3>Instruções de Instalação</h3>
+          <div class="installation-steps">
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">1</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Selecionar Componentes</h4>
+                <p class="step-description">Escolha módulo de alimentação 65W e controlador de carga inteligente</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">2</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Montagem PCB</h4>
+                <p class="step-description">Solde os componentes seguindo o diagrama esquemático</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">3</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Teste Elétrico</h4>
+                <p class="step-description">Verifique tensão e corrente com multímetro antes de usar</p>
+              </div>
+            </div>
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">4</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">Encapsulamento</h4>
+                <p class="step-description">Coloque em caixa de proteção com dissipador de calor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Components & Tools -->
+        <div class="maker-requirements">
+          <div class="requirements-column">
+            <h4>Ferramentas Necessárias</h4>
+            <ul class="maker-tools-list">
+              <li>
+                <i class="fas fa-check-circle"></i> Soldador
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Fio de Solda
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Multímetro
+              </li>
+            </ul>
+            <p class="requirements-note">Use o soldador para montar o PCB e o multímetro para validar tensão e corrente.</p>
+          </div>
+          <div class="requirements-column">
+            <h4>Componentes</h4>
+            <ul class="maker-components-list">
+              <li>
+                <i class="fas fa-microchip"></i> Módulo de Alimentação 65W
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Controlador PD
+              </li>
+              <li>
+                <i class="fas fa-microchip"></i> Cabo USB-C
+              </li>
+            </ul>
+            <p class="requirements-note">O módulo de alimentação fornece potência e o controlador PD garante carregamento seguro via USB-C.</p>
+          </div>
+        </div>
+
+        <div class="maker-shop">
+          <h4>Se não tiveres o material, compra por aqui</h4>
+          <div class="maker-shop-grid">
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/modulo-65w/400/300" alt="Módulo 65W USB-C">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">Módulo 65W USB-C</div>
+                <div class="shop-price">24,90€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+            <a class="maker-shop-card" href="produtoslista.html">
+              <div class="shop-image">
+                <img src="https://picsum.photos/seed/cabo-usbc/400/300" alt="Cabo USB-C 2m">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">Cabo USB-C 2m</div>
+                <div class="shop-price">6,50€</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Price and CTA -->
+        <div class="maker-cta">
+          <div class="maker-price">Custo Aproximado: <strong>89,99€</strong></div>
+          <button class="btn-primary maker-btn" data-project="4">Começar Projeto</button>
+        </div>
+      </div>
+    </div>
+    <div class="makers-empty" id="makersEmpty">Nenhum projeto encontrado com estes filtros.</div>
+  </div>
+</section>
+
+
+<script>
+  document.querySelectorAll('.maker-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const projectId = this.dataset.project;
+      window.location.href = `projetoDIY.html?project=${encodeURIComponent(projectId)}`;
+    });
+  });
+
+  const makerCards = Array.from(document.querySelectorAll('.maker-card'));
+  const searchInput = document.getElementById('makersSearch');
+  const categorySelect = document.getElementById('makersCategory');
+  const difficultySelect = document.getElementById('makersDifficulty');
+  const durationSelect = document.getElementById('makersDuration');
+  const clearBtn = document.getElementById('makersClear');
+  const countEl = document.getElementById('makersCount');
+  const emptyEl = document.getElementById('makersEmpty');
+
+  function normalize(value) {
+    return (value || '').toString().toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+  }
+
+  function durationToMinutes(text) {
+    const normalized = normalize(text);
+    const numberMatch = normalized.match(/(\d+(?:[.,]\d+)?)/);
+    const value = numberMatch ? parseFloat(numberMatch[1].replace(',', '.')) : null;
+    if (!value) return null;
+    if (normalized.includes('hora')) return Math.round(value * 60);
+    if (normalized.includes('min')) return Math.round(value);
+    return null;
+  }
+
+  function matchesDuration(minutes, filter) {
+    if (filter === 'any') return true;
+    if (!minutes) return false;
+    if (filter === 'short') return minutes <= 45;
+    if (filter === 'medium') return minutes > 45 && minutes <= 90;
+    if (filter === 'long') return minutes > 90;
+    return true;
+  }
+
+  function applyFilters() {
+    const searchValue = normalize(searchInput?.value);
+    const categoryValue = categorySelect?.value || 'all';
+    const difficultyValue = difficultySelect?.value || 'all';
+    const durationValue = durationSelect?.value || 'any';
+    let visibleCount = 0;
+
+    makerCards.forEach(card => {
+      const title = card.dataset.title || '';
+      const description = card.dataset.description || '';
+      const category = card.dataset.category || '';
+      const difficulty = card.dataset.difficulty || '';
+      const tools = card.dataset.tools || '';
+      const components = card.dataset.components || '';
+      const durationText = card.dataset.duration || '';
+
+      const haystack = normalize([title, description, category, difficulty, tools, components].join(' '));
+      const matchesSearch = !searchValue || haystack.includes(searchValue);
+      const matchesCategory = categoryValue === 'all' || category === categoryValue;
+      const matchesDifficulty = difficultyValue === 'all' || difficulty === difficultyValue;
+      const durationMinutes = durationToMinutes(durationText);
+      const matchesTime = matchesDuration(durationMinutes, durationValue);
+
+      const isVisible = matchesSearch && matchesCategory && matchesDifficulty && matchesTime;
+      card.style.display = isVisible ? '' : 'none';
+      if (isVisible) visibleCount += 1;
+    });
+
+    if (countEl) {
+      countEl.textContent = `${visibleCount} projeto${visibleCount === 1 ? '' : 's'}`;
+    }
+
+    if (emptyEl) {
+      emptyEl.style.display = visibleCount ? 'none' : 'block';
+    }
+  }
+
+  [searchInput, categorySelect, difficultySelect, durationSelect].forEach(element => {
+    if (!element) return;
+    element.addEventListener('input', applyFilters);
+    element.addEventListener('change', applyFilters);
+  });
+
+  clearBtn?.addEventListener('click', () => {
+    if (searchInput) searchInput.value = '';
+    if (categorySelect) categorySelect.value = 'all';
+    if (difficultySelect) difficultySelect.value = 'all';
+    if (durationSelect) durationSelect.value = 'any';
+    applyFilters();
+  });
+
+  applyFilters();
+</script>

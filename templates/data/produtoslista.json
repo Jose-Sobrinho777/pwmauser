@@ -1,0 +1,236 @@
+{
+  "title": "Produtos - Mauser",
+  "description": "Catálogo completo de produtos eletrónicos e acessórios",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Produtos", "url": "", "active": true }
+  ],
+  "bestSellers": [
+    {
+      "id": 1,
+      "name": "Dreame Hair Glory Mix Black - Secador de cabelo 1600W",
+      "price": "89,00€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/34cf4e1d650a23e660007eed1ec3a2e21c82271b?width=306",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 2,
+      "name": "Dreame H14 Pro - Aspirador Vertical Wet & Dry 400W",
+      "price": "399,59€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/863aed929c87cfe5e1fd1580e6f5bbee9a4f60ac?width=306",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 3,
+      "name": "Dreame D20 PRO PLUS - Aspirador Robô 13000pa",
+      "price": "299,49€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/23b31e3d51dd867f87577554f8dfd15ec858583c?width=306",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 4,
+      "name": "Roborock Saros Z70 - Aspirador Robô 22000Pa",
+      "price": "1199,49€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/123577849537366176169ea6b95d4d96c8b351b0?width=306",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 5,
+      "name": "Carregador Rápido 65W USB-C",
+      "price": "39,99€",
+      "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 6,
+      "name": "Bateria Portátil 20000mAh",
+      "price": "29,99€",
+      "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/bateria%20portatil.webp",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 7,
+      "name": "Cabo USB-C Blindado 2m",
+      "price": "15,99€",
+      "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/cabu%20usb-c%20blindado.webp",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 8,
+      "name": "Hub USB 7 Portas com Fonte",
+      "price": "39,99€",
+      "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/HUB%20usb%207%20portas.webp",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 9,
+      "name": "Multímetro Digital Profissional",
+      "price": "24,99€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/34cf4e1d650a23e660007eed1ec3a2e21c82271b?width=306",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 10,
+      "name": "Kit Soldadura 60W com Acessórios",
+      "price": "34,99€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/863aed929c87cfe5e1fd1580e6f5bbee9a4f60ac?width=306",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 11,
+      "name": "Raspberry Pi 5 8GB",
+      "price": "89,99€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/23b31e3d51dd867f87577554f8dfd15ec858583c?width=306",
+      "badge": "Novidade",
+      "stock": "Em stock"
+    },
+    {
+      "id": 12,
+      "name": "Arduino Mega 2560 R3",
+      "price": "42,99€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/123577849537366176169ea6b95d4d96c8b351b0?width=306",
+      "badge": "Portes grátis",
+      "stock": "Em stock"
+    },
+    {
+      "id": 13,
+      "name": "Fonte de Alimentação Ajustável 30V 10A",
+      "price": "149,99€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/34cf4e1d650a23e660007eed1ec3a2e21c82271b?width=306",
+      "badge": "Portes grátis",
+      "stock": "Últimas unidades"
+    },
+    {
+      "id": 14,
+      "name": "Osciloscópio Digital 100MHz",
+      "price": "279,99€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/863aed929c87cfe5e1fd1580e6f5bbee9a4f60ac?width=306",
+      "badge": "Profissional",
+      "stock": "Em stock"
+    }
+  ],
+  "categories": [
+    { "name": "Automóvel e 2 Rodas", "count": 145 },
+    { "name": "Audiovisual", "count": 234 },
+    { "name": "Baterias e Pilhas", "count": 89 },
+    { "name": "Carregadores", "count": 167 },
+    { "name": "Componentes p/ Eletrodomésticos", "count": 92 },
+    { "name": "Componentes TV e Áudio", "count": 156 },
+    { "name": "Desenvolvimento e Maker", "count": 203 },
+    { "name": "Domótica e Smart Home", "count": 178 },
+    { "name": "Electrónica", "count": 412 },
+    { "name": "Energia Solar e Eólica", "count": 67 },
+    { "name": "Ferramentas", "count": 134 },
+    { "name": "Fichas e Cabos", "count": 189 },
+    { "name": "Fontes de Alimentação", "count": 98 },
+    { "name": "Fotografia e Vídeo", "count": 145 },
+    { "name": "Iluminação", "count": 256 },
+    { "name": "Impressão 3D", "count": 87 },
+    { "name": "Informática e telecomunicação", "count": 324 },
+    { "name": "Lanternas", "count": 56 },
+    { "name": "Material eléctrico", "count": 201 },
+    { "name": "Casa e Bem-Estar", "count": 178 },
+    { "name": "Segurança e Vigilância", "count": 112 },
+    { "name": "TV Satélite e Terrestre", "count": 73 }
+  ],
+  "brands": [
+    { "name": "Shelly", "count": "14" },
+    { "name": "Varta", "count": "6" },
+    { "name": "TP-Link", "count": "7" },
+    { "name": "Maxell", "count": "18" },
+    { "name": "TELTONIKA", "count": "1" }
+  ],
+  "ratings": [
+    { "stars": [1, 1, 1, 1, 1], "count": "52" },
+    { "stars": [1, 1, 1, 1], "count": "24" },
+    { "stars": [1, 1, 1], "count": "5" },
+    { "stars": [1, 1], "count": "1" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Shelly 2PM Gen3",
+      "price": "25,99€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    },
+    {
+      "id": 2,
+      "name": "Shelly 1 Gen3",
+      "price": "16,99€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    },
+    {
+      "id": 3,
+      "name": "Shelly 1 Mini Gen3",
+      "price": "12,90€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    },
+    {
+      "id": 4,
+      "name": "Varta 2032",
+      "price": "1,06€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    },
+    {
+      "id": 5,
+      "name": "TP-Link TC72",
+      "price": "40,60€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    },
+    {
+      "id": 6,
+      "name": "TP-Link TC82KIT",
+      "price": "73,99€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    },
+    {
+      "id": 7,
+      "name": "Shelly Plug S MTR",
+      "price": "19,90€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    },
+    {
+      "id": 8,
+      "name": "Wago 221-413",
+      "price": "0,52€",
+      "stock": "Em stock",
+      "badge": "Portes grátis"
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 4,
+    "pages": [
+      { "number": 1, "active": true },
+      { "number": 2 },
+      { "number": 3 },
+      { "number": 4 }
+    ],
+    "resultsStart": 1,
+    "resultsEnd": 40,
+    "totalResults": 120
+  },
+  "adBanner": {
+    "brand": "OKODo",
+    "product": "hero 11+ 5K wireless",
+    "startingPrice": "169€",
+    "backgroundImage": "https://api.builder.io/api/v1/image/assets/TEMP/cee2d6a46fb03167d9bcf64ad25955c5b93d305d?width=677"
+  }
+}

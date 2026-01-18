@@ -1,0 +1,21 @@
+<div class="newsletter-container">
+    <div class="newsletter-content">
+        <div class="newsletter-header">
+            <h2>{{newsletterSection.title}}</h2>
+            <p>{{newsletterSection.description}}</p>
+            <form class="newsletter-form" onsubmit="handleNewsletterSubmit(event)">
+                <input 
+                    type="email" 
+                    placeholder="{{newsletterSection.placeholder}}" 
+                    required
+                />
+                <button type="submit">{{newsletterSection.buttonText}}</button>
+            </form>
+        </div>
+        <img 
+            class="newsletter-image"
+            src="{{newsletterSection.image}}" 
+            alt="{{newsletterSection.imageAlt}}"
+        />
+    </div>
+</div>

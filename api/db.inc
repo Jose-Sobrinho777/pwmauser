@@ -1,9 +1,9 @@
 <?php
 // Database connection details
-$host = 'localhost';
-$username = 'root';
-$password = ''; // Update with your MySQL password
-$database = 'mustache'; // Update with your database name
+$host = 'sql201.infinityfree.com';
+$username = 'if0_40774061';
+$password = 'bttSU1VcwSU';
+$database = 'if0_40774061_mauserpw';
 
 // Create a connection
 $conn = new mysqli($host, $username, $password, $database);

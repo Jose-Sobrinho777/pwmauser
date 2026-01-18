@@ -1,42 +1,119 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{title}}</title>
     <meta name="description" content="">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- CSS relativo à raiz (htdocs) -->
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css?v=4">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="/">{{siteName}}</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="/projects">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="/gallery">Gallery</a></li>
-                        <li class="nav-item"><a class="nav-link" href="/products">Products</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
+    {{> header}}
     
     <main>
-        {{{content}}}
+        {{$main}}{{/main}}
     </main>
 
     {{> footer}}
 
+    <!-- Core Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Mauser Core Library (load first) -->
+    <script src="assets/js/main.js"></script>
+    
+    <!-- Mobile Menu (load early for responsiveness) -->
+    <script src="assets/js/mobile-menu.js"></script>
+    
+    <!-- Feature Scripts -->
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/wishlist.js"></script>
+    <script src="assets/js/search.js"></script>
+    <script src="assets/js/countdown.js"></script>
+    <script src="assets/js/forms.js"></script>
+    <script src="assets/js/carousel.js"></script>
+    <script src="assets/js/performance.js"></script>
+    
+    <!-- UI Enhancement Scripts -->
+    <script src="assets/js/ui-enhancements.js"></script>
+    <script src="assets/js/gallery.js"></script>
+    <script src="assets/js/quick-view.js"></script>
+    <script src="assets/js/mega-menu.js"></script>
+    <script src="assets/js/notifications.js"></script>
+    
+    <!-- Page Scripts -->
+    <script src="assets/js/hero.js"></script>
+    <script src="assets/js/newsletter.js"></script>
+    
+    <!-- Page-Specific Scripts -->
+    {{$scripts}}{{/scripts}}
+    
+    <script>
+      // Smooth scroll to anchor on page load (for links from other pages)
+      document.addEventListener('DOMContentLoaded', function() {
+        if (window.location.hash) {
+          setTimeout(function() {
+            const target = document.querySelector(window.location.hash);
+            if (target) {
+              const headerOffset = 100;
+              const elementPosition = target.getBoundingClientRect().top;
+              const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+              window.scrollTo({
+                top: offsetPosition,
+                behavior: 'smooth'
+              });
+            }
+          }, 100);
+        }
+      });
+
+      // Smooth scroll for anchor links on same page
+      document.querySelectorAll('a[href*="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          // Check if it's a same-page anchor
+          if (href.startsWith('#') || (href.includes('#') && href.split('#')[0] === '' || href.split('#')[0] === window.location.pathname.split('/').pop())) {
+            const targetId = href.includes('#') ? href.split('#')[1] : '';
+            const target = document.getElementById(targetId);
+            if (target) {
+              e.preventDefault();
+              const headerOffset = 100;
+              const elementPosition = target.getBoundingClientRect().top;
+              const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+              window.scrollTo({
+                top: offsetPosition,
+                behavior: 'smooth'
+              });
+              // Update URL without reload
+              history.pushState(null, null, '#' + targetId);
+            }
+          }
+        });
+      });
+
+      // Account button click to navigate to profile page
+      const accountBtn = document.querySelector('.account-btn');
+      if (accountBtn) {
+        accountBtn.addEventListener('click', function() {
+          window.location.href = 'detalheperfil.html';
+        });
+      }
+
+      // Initialize cart button click
+      const cartBtn = document.querySelector('.cart-btn');
+      if (cartBtn) {
+        cartBtn.addEventListener('click', function() {
+          // Show cart preview modal
+          const content = document.createElement('div');
+          content.id = 'cart-preview';
+          MauserCart.renderCartPreview(content);
+          Mauser.modal.open(content.innerHTML, { title: 'O Meu Carrinho', size: 'medium' });
+        });
+      }
+    </script>
 </body>
 </html>

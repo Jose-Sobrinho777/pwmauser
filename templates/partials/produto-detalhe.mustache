@@ -1,0 +1,1389 @@
+<section class="produto-detalhe-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    <nav class="produto-breadcrumb" aria-label="Navegação">
+      <ol>
+        {{#breadcrumb}}
+        <li>
+          {{#active}}
+          <span class="current">{{name}}</span>
+          {{/active}}
+          {{^active}}
+          <a href="{{url}}">{{name}}</a>
+          {{/active}}
+        </li>
+        {{/breadcrumb}}
+      </ol>
+    </nav>
+
+    <!-- Main Product Content -->
+    <div class="produto-main">
+      <!-- Gallery -->
+      <div class="produto-gallery">
+        <div class="produto-main-image" id="mainImageContainer">
+          <div class="produto-badges">
+            {{#product.discount}}
+            <span class="badge-discount">{{product.discount}}</span>
+            {{/product.discount}}
+            {{#product.shipping.free}}
+            <span class="badge-shipping">Envio Grátis</span>
+            {{/product.shipping.free}}
+          </div>
+          <img src="{{product.mainImage}}" alt="{{product.name}}" id="mainProductImage" class="zoomable">
+          <button class="gallery-zoom-btn" id="openGallery" aria-label="Ampliar imagem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.35-4.35"/>
+              <path d="M11 8v6M8 11h6"/>
+            </svg>
+          </button>
+        </div>
+        <div class="produto-thumbnails">
+          <button class="thumb-item active" data-src="{{product.mainImage}}">
+            <img src="{{product.mainImage}}" alt="Imagem principal">
+          </button>
+          {{#product.images}}
+          <button class="thumb-item" data-src="{{src}}">
+            <img src="{{src}}" alt="{{alt}}">
+          </button>
+          {{/product.images}}
+        </div>
+      </div>
+
+      <!-- Product Info -->
+      <div class="produto-info">
+        <div class="produto-header">
+          <span class="produto-brand">{{product.brand}}</span>
+          <a href="{{product.categoryUrl}}" class="produto-category">{{product.category}}</a>
+        </div>
+
+        <h1 class="produto-title">{{product.name}}</h1>
+
+        <div class="produto-meta">
+          <div class="produto-rating">
+            <div class="stars" data-rating="{{product.rating}}">
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star filled">★</span>
+              <span class="star half">★</span>
+            </div>
+            <span class="rating-value">{{product.rating}}</span>
+            <a href="#reviews" class="review-count">({{product.reviewCount}} avaliações)</a>
+          </div>
+          <span class="produto-sku">SKU: {{product.sku}}</span>
+        </div>
+
+        <p class="produto-short-desc">{{product.shortDescription}}</p>
+
+        <div class="produto-price-box">
+          <div class="price-main">
+            <span class="current-price">{{product.price}}</span>
+            {{#product.originalPrice}}
+            <span class="original-price">{{product.originalPrice}}</span>
+            {{/product.originalPrice}}
+            {{#product.discount}}
+            <span class="discount-tag">{{product.discount}}</span>
+            {{/product.discount}}
+          </div>
+          <div class="price-info">
+            <span class="tax-info">IVA incluído</span>
+          </div>
+        </div>
+
+        <div class="produto-stock {{#product.stock}}in-stock{{/product.stock}}">
+          <span class="stock-indicator"></span>
+          <span class="stock-text">{{product.stock}}</span>
+          {{#product.stockCount}}
+          <span class="stock-count">({{product.stockCount}} unidades disponíveis)</span>
+          {{/product.stockCount}}
+        </div>
+
+        <!-- Variants -->
+        {{#product.variants}}
+        {{/product.variants}}
+        <div class="produto-variants">
+          <label>Cor:</label>
+          <div class="variant-options">
+            {{#product.variants}}
+            <button class="variant-btn {{#active}}active{{/active}}" 
+                    data-variant="{{id}}" 
+                    style="background-color: {{color}}"
+                    title="{{name}}">
+              <span class="sr-only">{{name}}</span>
+            </button>
+            {{/product.variants}}
+          </div>
+        </div>
+
+        <!-- Quantity & Add to Cart -->
+        <div class="produto-actions">
+          <div class="quantity-wrapper">
+            <label>Quantidade:</label>
+            <div class="quantity-selector">
+              <button type="button" class="quantity-btn minus" aria-label="Diminuir quantidade">−</button>
+              <input type="number" class="quantity-input" value="1" min="1" max="99" id="productQuantity">
+              <button type="button" class="quantity-btn plus" aria-label="Aumentar quantidade">+</button>
+            </div>
+          </div>
+
+          <div class="action-buttons">
+            <button class="btn-add-cart" id="addToCartBtn" data-product-id="{{product.id}}">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+              </svg>
+              Adicionar ao Carrinho
+            </button>
+            <button class="btn-buy-now" id="buyNowBtn">
+              Comprar Agora
+            </button>
+          </div>
+
+          <div class="secondary-actions">
+            <button class="btn-wishlist" id="addToWishlistBtn" data-product-id="{{product.id}}">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              Adicionar aos Favoritos
+            </button>
+            <button class="btn-compare" id="addToCompareBtn" data-compare data-product-id="{{product.id}}">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20">
+                <path d="M9 9V4.5M9 9H4.5M9 9L3.5 3.5M15 9V4.5M15 9h4.5M15 9l5.5-5.5M9 15v4.5M9 15H4.5M9 15l-5.5 5.5M15 15h4.5M15 15v4.5m0-4.5l5.5 5.5"/>
+              </svg>
+              Comparar
+            </button>
+          </div>
+        </div>
+
+        <!-- Shipping & Warranty Info -->
+        <div class="produto-info-cards">
+          <div class="info-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+              <path d="M3 7h13v9H3z"/><path d="M16 10h3l2 3v3h-5z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/>
+            </svg>
+            <div>
+              <strong>{{product.shipping.estimatedDelivery}}</strong>
+              <span>{{#product.shipping.free}}Envio grátis{{/product.shipping.free}}{{^product.shipping.free}}A partir de {{product.shipping.freeThreshold}} envio grátis{{/product.shipping.free}}</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <div>
+              <strong>{{product.warranty}}</strong>
+              <span>Garantia oficial</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24">
+              <polyline points="23,4 23,10 17,10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+            </svg>
+            <div>
+              <strong>{{product.returnPolicy}}</strong>
+              <span>Sem complicações</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Details Tabs -->
+    <div class="produto-tabs">
+      <div class="tabs-header">
+        <button class="tab-btn active" data-tab="description">Descrição</button>
+        <button class="tab-btn" data-tab="specifications">Especificações</button>
+        <button class="tab-btn" data-tab="features">Características</button>
+        <button class="tab-btn" data-tab="reviews">Avaliações ({{product.reviewCount}})</button>
+      </div>
+
+      <div class="tabs-content">
+        <!-- Description Tab -->
+        <div class="tab-pane active" data-tab="description">
+          <div class="description-content">
+            <p>{{product.description}}</p>
+          </div>
+        </div>
+
+        <!-- Specifications Tab -->
+        <div class="tab-pane" data-tab="specifications">
+          <table class="specs-table">
+            <tbody>
+              {{#product.specifications}}
+              <tr>
+                <th>{{label}}</th>
+                <td>{{value}}</td>
+              </tr>
+              {{/product.specifications}}
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Features Tab -->
+        <div class="tab-pane" data-tab="features">
+          <ul class="features-list">
+            {{#product.features}}
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+              </svg>
+              {{.}}
+            </li>
+            {{/product.features}}
+          </ul>
+        </div>
+
+        <!-- Reviews Tab -->
+        <div class="tab-pane" data-tab="reviews" id="reviews">
+          <div class="reviews-summary">
+            <div class="rating-overview">
+              <div class="rating-big">{{product.rating}}</div>
+              <div class="stars-big">★★★★★</div>
+              <div class="total-reviews">{{product.reviewCount}} avaliações</div>
+            </div>
+            <button class="btn-write-review">Escrever Avaliação</button>
+          </div>
+
+          <div class="reviews-list">
+            {{#reviews}}
+            <div class="review-item">
+              <div class="review-header">
+                <div class="review-author">
+                  <span class="author-name">{{author}}</span>
+                  {{#verified}}
+                  <span class="verified-badge">✓ Compra verificada</span>
+                  {{/verified}}
+                </div>
+                <div class="review-date">{{date}}</div>
+              </div>
+              <div class="review-rating">
+                {{#rating}}★{{/rating}}
+              </div>
+              <h4 class="review-title">{{title}}</h4>
+              <p class="review-content">{{content}}</p>
+            </div>
+            {{/reviews}}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div class="related-products">
+      <h2 class="section-title">Produtos Relacionados</h2>
+      <div class="related-grid">
+        {{#relatedProducts}}
+        <a href="{{url}}" class="related-product-card">
+          <div class="related-product-image">
+            <img src="{{image}}" alt="{{name}}" loading="lazy">
+          </div>
+          <div class="related-product-info">
+            <h3 class="related-product-name">{{name}}</h3>
+            <span class="related-product-price">{{price}}</span>
+          </div>
+        </a>
+        {{/relatedProducts}}
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* =============================================
+   PRODUTO DETALHE STYLES
+   ============================================= */
+
+.produto-detalhe-section {
+  padding: 20px 0 60px;
+  background: #f9f9f9;
+}
+
+.produto-detalhe-section .container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Breadcrumb */
+.produto-breadcrumb {
+  margin-bottom: 20px;
+}
+
+.produto-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 13px;
+}
+
+.produto-breadcrumb li {
+  display: flex;
+  align-items: center;
+}
+
+.produto-breadcrumb li:not(:last-child)::after {
+  content: '›';
+  margin-left: 8px;
+  color: #999;
+}
+
+.produto-breadcrumb a {
+  color: #666;
+  text-decoration: none;
+}
+
+.produto-breadcrumb a:hover {
+  color: #F1352B;
+}
+
+.produto-breadcrumb .current {
+  color: #333;
+  font-weight: 500;
+}
+
+/* Main Layout */
+.produto-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+@media (max-width: 992px) {
+  .produto-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+/* Gallery */
+.produto-gallery {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+}
+
+.produto-main-image {
+  position: relative;
+  background: #f5f5f5;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.produto-main-image img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.produto-main-image:hover img {
+  transform: scale(1.05);
+}
+
+.produto-badges {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 2;
+}
+
+.badge-discount {
+  background: #F1352B;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.badge-shipping {
+  background: #28a745;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.gallery-zoom-btn {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  width: 44px;
+  height: 44px;
+  background: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.gallery-zoom-btn:hover {
+  background: #F1352B;
+  color: white;
+}
+
+.gallery-zoom-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.produto-thumbnails {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 5px;
+}
+
+.thumb-item {
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #f5f5f5;
+  padding: 5px;
+  transition: all 0.2s;
+}
+
+.thumb-item:hover {
+  border-color: #ccc;
+}
+
+.thumb-item.active {
+  border-color: #F1352B;
+}
+
+.thumb-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Product Info */
+.produto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.produto-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.produto-brand {
+  font-size: 14px;
+  font-weight: 600;
+  color: #F1352B;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.produto-category {
+  font-size: 13px;
+  color: #666;
+  text-decoration: none;
+  padding: 4px 12px;
+  background: #f5f5f5;
+  border-radius: 20px;
+}
+
+.produto-category:hover {
+  background: #eee;
+  color: #333;
+}
+
+.produto-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #222;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.produto-meta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.produto-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.produto-rating .stars {
+  color: #ffc107;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.rating-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.review-count {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.review-count:hover {
+  color: #F1352B;
+}
+
+.produto-sku {
+  font-size: 13px;
+  color: #999;
+}
+
+.produto-short-desc {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Price Box */
+.produto-price-box {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.price-main {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.current-price {
+  font-size: 32px;
+  font-weight: 700;
+  color: #F1352B;
+}
+
+.original-price {
+  font-size: 18px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.discount-tag {
+  background: #F1352B;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.price-info {
+  margin-top: 8px;
+}
+
+.tax-info {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Stock */
+.produto-stock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.stock-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #28a745;
+}
+
+.produto-stock.out-of-stock .stock-indicator {
+  background: #dc3545;
+}
+
+.stock-text {
+  font-weight: 600;
+  color: #28a745;
+}
+
+.produto-stock.out-of-stock .stock-text {
+  color: #dc3545;
+}
+
+.stock-count {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Variants */
+.produto-variants {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.produto-variants label {
+  font-weight: 600;
+  color: #333;
+}
+
+.variant-options {
+  display: flex;
+  gap: 10px;
+}
+
+.variant-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid #ddd;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.variant-btn:hover {
+  transform: scale(1.1);
+}
+
+.variant-btn.active {
+  border-color: #F1352B;
+  box-shadow: 0 0 0 2px #F1352B;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* Actions */
+.produto-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.quantity-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.quantity-wrapper label {
+  font-weight: 600;
+  color: #333;
+}
+
+.quantity-selector {
+  display: inline-flex;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.quantity-btn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: #f5f5f5;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quantity-btn:hover {
+  background: #eee;
+}
+
+.quantity-input {
+  width: 60px;
+  height: 44px;
+  border: none;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.quantity-input::-webkit-inner-spin-button,
+.quantity-input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-add-cart,
+.btn-buy-now {
+  flex: 1;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s;
+}
+
+.btn-add-cart {
+  background: #F1352B;
+  color: white;
+}
+
+.btn-add-cart:hover {
+  background: #d42d26;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(241,53,43,0.3);
+}
+
+.btn-buy-now {
+  background: #333;
+  color: white;
+}
+
+.btn-buy-now:hover {
+  background: #222;
+  transform: translateY(-2px);
+}
+
+.secondary-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-wishlist,
+.btn-compare {
+  flex: 1;
+  padding: 12px 20px;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s;
+  color: #666;
+}
+
+.btn-wishlist:hover,
+.btn-compare:hover {
+  border-color: #F1352B;
+  color: #F1352B;
+}
+
+.btn-wishlist.active {
+  background: #F1352B;
+  border-color: #F1352B;
+  color: white;
+}
+
+.btn-wishlist.active svg {
+  fill: currentColor;
+}
+
+/* Info Cards */
+.produto-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #f8f8f8;
+  border-radius: 10px;
+}
+
+.info-card svg {
+  color: #F1352B;
+  flex-shrink: 0;
+}
+
+.info-card div {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-card strong {
+  font-size: 14px;
+  color: #333;
+}
+
+.info-card span {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Tabs */
+.produto-tabs {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.tabs-header {
+  display: flex;
+  gap: 5px;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 25px;
+  overflow-x: auto;
+}
+
+.tab-btn {
+  padding: 15px 25px;
+  border: none;
+  background: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.tab-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #F1352B;
+  transform: scaleX(0);
+  transition: transform 0.2s;
+}
+
+.tab-btn:hover {
+  color: #333;
+}
+
+.tab-btn.active {
+  color: #F1352B;
+}
+
+.tab-btn.active::after {
+  transform: scaleX(1);
+}
+
+.tab-pane {
+  display: none;
+}
+
+.tab-pane.active {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Description Tab */
+.description-content {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* Specifications Tab */
+.specs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.specs-table tr {
+  border-bottom: 1px solid #eee;
+}
+
+.specs-table tr:last-child {
+  border-bottom: none;
+}
+
+.specs-table th,
+.specs-table td {
+  padding: 15px;
+  text-align: left;
+}
+
+.specs-table th {
+  width: 200px;
+  font-weight: 600;
+  color: #666;
+  background: #f9f9f9;
+}
+
+.specs-table td {
+  color: #333;
+}
+
+/* Features Tab */
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 15px;
+}
+
+.features-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  background: #f8f8f8;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+.features-list li svg {
+  color: #28a745;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Reviews Tab */
+.reviews-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+  background: #f8f8f8;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.rating-overview {
+  text-align: center;
+}
+
+.rating-big {
+  font-size: 48px;
+  font-weight: 700;
+  color: #333;
+}
+
+.stars-big {
+  font-size: 24px;
+  color: #ffc107;
+  letter-spacing: 4px;
+}
+
+.total-reviews {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.btn-write-review {
+  padding: 14px 28px;
+  background: #F1352B;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-write-review:hover {
+  background: #d42d26;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.review-item {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.author-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.verified-badge {
+  font-size: 12px;
+  color: #28a745;
+  background: #d4edda;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.review-date {
+  font-size: 13px;
+  color: #999;
+}
+
+.review-rating {
+  color: #ffc107;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.review-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 8px 0;
+}
+
+.review-content {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Related Products */
+.related-products {
+  margin-top: 30px;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #222;
+  margin: 0 0 25px 0;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 992px) {
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.related-product-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+
+.related-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.related-product-image {
+  background: #f5f5f5;
+  padding: 20px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.related-product-image img {
+  max-width: 80%;
+  max-height: 80%;
+  object-fit: contain;
+}
+
+.related-product-info {
+  padding: 15px;
+}
+
+.related-product-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.related-product-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #F1352B;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .produto-main {
+    padding: 20px;
+  }
+  
+  .produto-title {
+    font-size: 22px;
+  }
+  
+  .current-price {
+    font-size: 26px;
+  }
+  
+  .action-buttons {
+    flex-direction: column;
+  }
+  
+  .secondary-actions {
+    flex-direction: column;
+  }
+  
+  .tabs-header {
+    gap: 0;
+  }
+  
+  .tab-btn {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+}
+</style>
+
+<script>
+(function() {
+  'use strict';
+
+  // Tab switching
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  const tabPanes = document.querySelectorAll('.tab-pane');
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const tab = btn.dataset.tab;
+      
+      tabBtns.forEach(b => b.classList.remove('active'));
+      tabPanes.forEach(p => p.classList.remove('active'));
+      
+      btn.classList.add('active');
+      document.querySelector(`.tab-pane[data-tab="${tab}"]`).classList.add('active');
+    });
+  });
+
+  // Thumbnail gallery
+  const thumbs = document.querySelectorAll('.thumb-item');
+  const mainImage = document.getElementById('mainProductImage');
+
+  thumbs.forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      thumbs.forEach(t => t.classList.remove('active'));
+      thumb.classList.add('active');
+      mainImage.src = thumb.dataset.src;
+    });
+  });
+
+  // Quantity controls
+  const minusBtn = document.querySelector('.quantity-btn.minus');
+  const plusBtn = document.querySelector('.quantity-btn.plus');
+  const quantityInput = document.getElementById('productQuantity');
+
+  if (minusBtn && plusBtn && quantityInput) {
+    minusBtn.addEventListener('click', () => {
+      quantityInput.value = Math.max(1, parseInt(quantityInput.value) - 1);
+    });
+    
+    plusBtn.addEventListener('click', () => {
+      quantityInput.value = Math.min(99, parseInt(quantityInput.value) + 1);
+    });
+  }
+
+  // Variant selection
+  const variantBtns = document.querySelectorAll('.variant-btn');
+  variantBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      variantBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
+  // Add to cart
+  const addToCartBtn = document.getElementById('addToCartBtn');
+  if (addToCartBtn) {
+    addToCartBtn.addEventListener('click', () => {
+      const productId = addToCartBtn.dataset.productId;
+      const quantity = parseInt(quantityInput?.value || 1);
+      
+      // Get product data from page
+      const product = {
+        id: productId,
+        name: document.querySelector('.produto-title')?.textContent || '',
+        price: document.querySelector('.current-price')?.textContent || '',
+        image: mainImage?.src || ''
+      };
+
+      if (window.MauserCart) {
+        MauserCart.addItem(product, quantity);
+      }
+
+      if (window.MauserNotifications) {
+        MauserNotifications.productAdded(product, 'carrinho');
+      } else if (window.Mauser) {
+        Mauser.toast.success('Produto adicionado ao carrinho!');
+      }
+    });
+  }
+
+  // Add to wishlist
+  const wishlistBtn = document.getElementById('addToWishlistBtn');
+  if (wishlistBtn) {
+    wishlistBtn.addEventListener('click', () => {
+      const productId = wishlistBtn.dataset.productId;
+      const product = {
+        id: productId,
+        name: document.querySelector('.produto-title')?.textContent || '',
+        price: document.querySelector('.current-price')?.textContent || '',
+        image: mainImage?.src || ''
+      };
+
+      if (window.MauserWishlist) {
+        const added = MauserWishlist.toggleItem(product);
+        wishlistBtn.classList.toggle('active', added);
+        
+        if (window.Mauser) {
+          Mauser.toast.success(added ? 'Adicionado aos favoritos!' : 'Removido dos favoritos');
+        }
+      }
+    });
+
+    // Check initial wishlist state
+    if (window.MauserWishlist) {
+      const productId = wishlistBtn.dataset.productId;
+      wishlistBtn.classList.toggle('active', MauserWishlist.hasItem(productId));
+    }
+  }
+
+  // Buy now button
+  const buyNowBtn = document.getElementById('buyNowBtn');
+  if (buyNowBtn) {
+    buyNowBtn.addEventListener('click', () => {
+      const productId = addToCartBtn?.dataset.productId;
+      const quantity = parseInt(quantityInput?.value || 1);
+      
+      const product = {
+        id: productId,
+        name: document.querySelector('.produto-title')?.textContent || '',
+        price: document.querySelector('.current-price')?.textContent || '',
+        image: mainImage?.src || ''
+      };
+
+      if (window.MauserCart) {
+        MauserCart.addItem(product, quantity);
+      }
+
+      // Redirect to checkout
+      window.location.href = 'checkout.html';
+    });
+  }
+
+  // Open gallery lightbox
+  const openGalleryBtn = document.getElementById('openGallery');
+  if (openGalleryBtn && window.MauserGallery) {
+    openGalleryBtn.addEventListener('click', () => {
+      const images = [];
+      thumbs.forEach(thumb => {
+        images.push(thumb.dataset.src);
+      });
+      MauserGallery.open(images, 0);
+    });
+  }
+
+  // Smooth scroll to reviews
+  const reviewLink = document.querySelector('.review-count');
+  if (reviewLink) {
+    reviewLink.addEventListener('click', (e) => {
+      e.preventDefault();
+      
+      // Activate reviews tab
+      const reviewsTab = document.querySelector('.tab-btn[data-tab="reviews"]');
+      if (reviewsTab) reviewsTab.click();
+      
+      // Scroll to reviews
+      document.getElementById('reviews')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+})();
+</script>

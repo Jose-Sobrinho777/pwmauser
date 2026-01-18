@@ -1,104 +1,17 @@
-<!DOCTYPE html>
-<html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{title}}</title>
-    <meta name="description" content="">
-    <meta name="keywords" content="">
-    <meta name="author" content="">
-    <meta name="robots" content="">
-    <link rel="canonical" href="">
-    <meta property="og:title" content="">
-    <meta property="og:description" content="">
-    <meta property="og:image" content="">
-    <meta property="og:url" content="">
-    <meta property="og:type" content="">
-    <meta name="twitter:card" content="">
-    <meta name="twitter:title" content="">
-    <meta name="twitter:description" content="">
-    <meta name="twitter:image" content="">
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">    
-    <!-- Custom CSS - relativo à raiz (htdocs) -->
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-</head>
-<body>
-    <header class="header">
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="/">Mauser</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="/">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/projects">Projects</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/about">About</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/gallery">Gallery</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="/products">Products</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
-         
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <div>
-                    <h1 class="hero-title">{{hero.title}}</h1>
-                    <p class="hero-subtitle">{{hero.subtitle}}</p>
-                    <div class="hero-buttons">
-                        <a href="/projects" class="btn btn-primary">{{hero.buttons.projects}}</a>
-                        <a href="/contact" class="btn btn-secondary">{{hero.buttons.contact}}</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+{{<layout}}
+{{$main}}
 
-        <section class="features">
-            <div class="container">
-                <h2 class="section-title">What I Do</h2>
-                <div class="features-grid">
-                    {{#features}}
-                    <div class="feature-card">
-                        <div class="feature-icon">
-                            <i class="{{icon}}"></i>
-                        </div>
-                        <h3 class="feature-title">{{title}}</h3>
-                        <p class="feature-description">{{description}}</p>
-                    </div>
-                    {{/features}}
-                </div>
-            </div>
-        </section>
+{{> hero-section}}
 
-        <section class="cta">
-            <div class="container">
-                <h2>{{cta.title}}</h2>
-                <p>{{cta.description}}</p>
-                <a href="/contact" class="btn btn-primary">{{cta.button}}</a>
-            </div>
-        </section>
-    </main>
+<div class="sections-grid">
+    {{> categories-section}}
+    {{> partners-section}}
+</div>
 
-    {{> footer}}
+{{> deals-section}}
+{{> products-section}}
+{{> chargers-section}}
+{{> newsletter-section}}
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-</body>
-</html>
+{{/main}}
+{{/layout}}

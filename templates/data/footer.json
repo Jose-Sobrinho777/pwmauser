@@ -30,7 +30,7 @@
   "columns": {
     "services": {
       "title": "Serviços",
-      "links": [{ "link": "#impressao-3d", "name": "Imprimir em 3D" }]
+      "links": [{ "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Imprimir em 3D" }]
     },
     "international": {
       "title": "Internacional"
@@ -38,33 +38,33 @@
     "stores": {
       "title": "Lojas Mauser",
       "links": [
-        { "link": "#lojas-freixeira", "name": "Freixeira" },
-        { "link": "#lojas-lisboa", "name": "Lisboa" },
-        { "link": "#lojas-portela", "name": "Portela" },
-        { "link": "#lojas-corroios", "name": "Corroios" },
-        { "link": "#lojas-porto", "name": "Porto" },
-        { "link": "#lojas-funchal", "name": "Funchal" },
-        { "link": "#lojas-leiria", "name": "Leiria" }
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Freixeira" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Lisboa" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Portela" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Corroios" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Porto" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Funchal" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Leiria" }
       ]
     },
     "orders": {
       "title": "Encomendas",
       "links": [
-        { "link": "#custos-transporte", "name": "Custos de Transporte" },
-        { "link": "#metodos-pagamento", "name": "Métodos de Pagamento" },
-        { "link": "#termos-condicoes", "name": "Termos e Condições" }
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Custos de Transporte" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Métodos de Pagamento" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Termos e Condições" }
       ]
     },
     "info": {
       "title": "Informações",
       "links": [
-        { "link": "#sobre", "name": "Sobre a Mauser" },
-        { "link": "#lojas-fisicas", "name": "Lojas Físicas" },
-        { "link": "#recrutamento", "name": "Recrutamento" },
-        { "link": "#revenda", "name": "Revenda" },
-        { "link": "#contactos", "name": "Contactos" },
-        { "link": "#reclamacoes", "name": "Livro de Reclamações" },
-        { "link": "#privacidade", "name": "Política de Privacidade" }
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Sobre a Mauser" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Lojas Físicas" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Recrutamento" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Revenda" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Contactos" },
+        { "link": "https://www.livroreclamacoes.pt/", "name": "Livro de Reclamações" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Política de Privacidade" }
       ]
     }
   },

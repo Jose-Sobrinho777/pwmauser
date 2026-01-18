@@ -1,0 +1,201 @@
+<section class="projeto-diy-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    <nav class="page-breadcrumb" aria-label="Navegação">
+      <ol>
+        <li>
+          <a href="index.html">Início</a>
+        </li>
+        <li>
+          <a href="makers.html">Makers Hub</a>
+        </li>
+        <li>
+          <span class="current">Projeto DIY</span>
+        </li>
+      </ol>
+    </nav>
+    
+    <div class="projeto-diy-header">
+      <a class="back-link" href="makers.html">← Voltar aos projetos</a>
+      <h1 id="projectTitle">Tutorial DIY Interativo</h1>
+      <p>Siga o passo a passo com imagens e um vídeo demonstrativo para concluir o projeto com segurança.</p>
+    </div>
+
+    <div class="projeto-diy-hero">
+      <div class="projeto-diy-video">
+        <iframe
+          src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+          title="Big Buck Bunny"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="projeto-diy-preview">
+        <div class="preview-card">
+          <div class="preview-label">Passo atual</div>
+          <div class="preview-title" id="stepTitle">Preparar materiais</div>
+          <p class="preview-text" id="stepText">Reúna componentes, ferramentas e confirme a lista antes de iniciar a montagem.</p>
+          <div class="preview-image">
+            <img id="stepImage" src="https://picsum.photos/seed/projeto-diy-1/900/600" alt="Preparar materiais">
+          </div>
+        </div>
+        <div class="preview-actions">
+          <button class="preview-btn" id="prevStep" type="button">Anterior</button>
+          <button class="preview-btn primary" id="nextStep" type="button">Próximo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="maker-shop">
+      <h4>Se não tiveres o material, compra por aqui</h4>
+      <div class="maker-shop-grid">
+        <a class="maker-shop-card" href="produtoslista.html">
+          <div class="shop-image">
+            <img src="https://picsum.photos/seed/chave-fendas/400/300" alt="Chave de fendas isolada">
+          </div>
+          <div class="shop-info">
+            <div class="shop-name">Chave de fendas isolada</div>
+            <div class="shop-price">6,90€</div>
+            <div class="shop-cta">Comprar agora</div>
+          </div>
+        </a>
+        <a class="maker-shop-card" href="produtoslista.html">
+          <div class="shop-image">
+            <img src="https://picsum.photos/seed/lampada-wifi/400/300" alt="Lâmpada inteligente WiFi">
+          </div>
+          <div class="shop-info">
+            <div class="shop-name">Lâmpada inteligente WiFi</div>
+            <div class="shop-price">14,99€</div>
+            <div class="shop-cta">Comprar agora</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="projeto-diy-steps">
+      <h2>Passo a passo</h2>
+      <p class="steps-description">Resumo dos materiais e ferramentas: prepara uma chave de fendas isolada, componentes compatíveis e verifica as ligações antes de começar o passo a passo.</p>
+      <div class="steps-grid">
+        <button
+          class="step-card"
+          type="button"
+          data-step-index="0"
+          data-step-title="Preparar materiais"
+          data-step-text="Reúna componentes, ferramentas e confirme a lista antes de iniciar a montagem."
+          data-step-image="https://picsum.photos/seed/projeto-diy-1/900/600">
+          <div class="step-badge">Passo 1</div>
+          <div class="step-card-image">
+            <img src="https://picsum.photos/seed/projeto-diy-1/900/600" alt="Preparar materiais">
+          </div>
+          <div class="step-card-body">
+            <h3>Preparar materiais</h3>
+            <p>Reúna componentes, ferramentas e confirme a lista antes de iniciar a montagem.</p>
+          </div>
+        </button>
+        <button
+          class="step-card"
+          type="button"
+          data-step-index="1"
+          data-step-title="Montagem da base"
+          data-step-text="Monte a base principal e fixe as peças seguindo o esquema do projeto."
+          data-step-image="https://picsum.photos/seed/projeto-diy-2/900/600">
+          <div class="step-badge">Passo 2</div>
+          <div class="step-card-image">
+            <img src="https://picsum.photos/seed/projeto-diy-2/900/600" alt="Montagem da base">
+          </div>
+          <div class="step-card-body">
+            <h3>Montagem da base</h3>
+            <p>Monte a base principal e fixe as peças seguindo o esquema do projeto.</p>
+          </div>
+        </button>
+        <button
+          class="step-card"
+          type="button"
+          data-step-index="2"
+          data-step-title="Ligação dos cabos"
+          data-step-text="Organize a cablagem e verifique as conexões antes de alimentar o circuito."
+          data-step-image="https://picsum.photos/seed/projeto-diy-3/900/600">
+          <div class="step-badge">Passo 3</div>
+          <div class="step-card-image">
+            <img src="https://picsum.photos/seed/projeto-diy-3/900/600" alt="Ligação dos cabos">
+          </div>
+          <div class="step-card-body">
+            <h3>Ligação dos cabos</h3>
+            <p>Organize a cablagem e verifique as conexões antes de alimentar o circuito.</p>
+          </div>
+        </button>
+        <button
+          class="step-card"
+          type="button"
+          data-step-index="3"
+          data-step-title="Teste e calibração"
+          data-step-text="Ligue o sistema, execute o teste e ajuste os parâmetros conforme necessário."
+          data-step-image="https://picsum.photos/seed/projeto-diy-4/900/600">
+          <div class="step-badge">Passo 4</div>
+          <div class="step-card-image">
+            <img src="https://picsum.photos/seed/projeto-diy-4/900/600" alt="Teste e calibração">
+          </div>
+          <div class="step-card-body">
+            <h3>Teste e calibração</h3>
+            <p>Ligue o sistema, execute o teste e ajuste os parâmetros conforme necessário.</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    const stepCards = Array.from(document.querySelectorAll('.step-card'));
+    const stepTitle = document.getElementById('stepTitle');
+    const stepText = document.getElementById('stepText');
+    const stepImage = document.getElementById('stepImage');
+    const prevBtn = document.getElementById('prevStep');
+    const nextBtn = document.getElementById('nextStep');
+    const projectTitle = document.getElementById('projectTitle');
+
+    if (!stepCards.length) return;
+
+    const urlParams = new URLSearchParams(window.location.search);
+    const projectId = urlParams.get('project');
+    if (projectId && projectTitle) {
+      projectTitle.textContent = `Projeto ${projectId} — ${projectTitle.textContent}`;
+    }
+
+    let currentIndex = 0;
+
+    function setActive(index) {
+      const card = stepCards[index];
+      if (!card) return;
+
+      stepCards.forEach((item) => item.classList.remove('active'));
+      card.classList.add('active');
+
+      stepTitle.textContent = card.dataset.stepTitle;
+      stepText.textContent = card.dataset.stepText;
+      stepImage.src = card.dataset.stepImage;
+      stepImage.alt = card.dataset.stepTitle;
+
+      currentIndex = index;
+    }
+
+    stepCards.forEach((card, index) => {
+      card.addEventListener('click', () => setActive(index));
+    });
+
+    prevBtn?.addEventListener('click', () => {
+      const nextIndex = currentIndex === 0 ? stepCards.length - 1 : currentIndex - 1;
+      setActive(nextIndex);
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      const nextIndex = currentIndex === stepCards.length - 1 ? 0 : currentIndex + 1;
+      setActive(nextIndex);
+    });
+
+    setActive(0);
+  })();
+</script>

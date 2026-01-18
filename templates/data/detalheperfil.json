@@ -1,0 +1,147 @@
+{
+  "title": "Mauser - Meu Perfil",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Minha Conta", "url": "", "active": true }
+  ],
+  "user": {
+    "name": "João Silva",
+    "email": "joao@example.com",
+    "phone": "912345678",
+    "createdDate": "15 de Janeiro de 2024"
+  },
+  "addresses": [
+    {
+      "id": 1,
+      "type": "Residencial",
+      "street": "Rua A, 123",
+      "city": "Lisboa",
+      "postalCode": "1000-001",
+      "country": "Portugal",
+      "isDefault": true
+    },
+    {
+      "id": 2,
+      "type": "Comercial",
+      "street": "Av. B, 456",
+      "city": "Porto",
+      "postalCode": "4000-001",
+      "country": "Portugal",
+      "isDefault": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "PED-001",
+      "date": "10 de Janeiro de 2025",
+      "total": "89,99€",
+      "status": "Entregue",
+      "items": 3,
+      "products": [
+        {
+          "name": "Cabo USB-C",
+          "qty": 2,
+          "price": "15,99€",
+          "image": "assets/images/cabu%20usb-c%20blindado.webp"
+        },
+        {
+          "name": "Protetor de ecrã",
+          "qty": 1,
+          "price": "9,99€",
+          "image": "assets/images/dispositivos.png"
+        }
+      ]
+    },
+    {
+      "id": "PED-002",
+      "date": "05 de Janeiro de 2025",
+      "total": "245,50€",
+      "status": "Em Trânsito",
+      "items": 1,
+      "products": [
+        {
+          "name": "Carregador Rápido 65W",
+          "qty": 1,
+          "price": "245,50€",
+          "image": "assets/images/carregador%20rapido%2065W-%20usb-c.webp"
+        }
+      ]
+    },
+    {
+      "id": "PED-003",
+      "date": "28 de Dezembro de 2024",
+      "total": "52,47€",
+      "status": "Entregue",
+      "items": 4,
+      "products": [
+        {
+          "name": "Adaptador USB-A",
+          "qty": 2,
+          "price": "12,99€",
+          "image": "assets/images/HUB%20usb%207%20portas.webp"
+        },
+        {
+          "name": "Bateria Portátil",
+          "qty": 2,
+          "price": "19,99€",
+          "image": "assets/images/bateria%20portatil.webp"
+        }
+      ]
+    }
+  ],
+  "deliveryInfo": [
+    {
+      "id": "PED-010",
+      "status": "Entregue",
+      "statusClass": "entregue",
+      "summary": "Entrega concluída na morada principal.",
+      "etaLabel": "Entregue em",
+      "eta": "10 de Janeiro de 2025",
+      "carrier": "CTT Expresso",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M3 7h13v9H3z'/><path d='M16 10h3l2 3v3h-5z'/><circle cx='7' cy='18' r='2'/><circle cx='18' cy='18' r='2'/></svg>"
+    },
+    {
+      "id": "PED-011",
+      "status": "A caminho",
+      "statusClass": "caminho",
+      "summary": "A encomenda saiu do armazém e segue para distribuição.",
+      "etaLabel": "Chega em",
+      "eta": "18 de Janeiro de 2025",
+      "carrier": "DPD",
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M21 16V8l-9-4-9 4v8l9 4 9-4z'/><path d='M3 8l9 4 9-4'/><path d='M12 12v8'/></svg>"
+    }
+  ],
+  "orderHistory": [
+    {
+      "id": "PED-009",
+      "date": "20 de Dezembro de 2024",
+      "status": "Entregue",
+      "total": "34,90€"
+    },
+    {
+      "id": "PED-008",
+      "date": "12 de Dezembro de 2024",
+      "status": "Entregue",
+      "total": "119,00€"
+    }
+  ],
+  "wishlist": {
+    "items": [
+      {
+        "name": "Lâmpada inteligente WiFi",
+        "price": "14,99€",
+        "link": "produtoslista.html",
+        "image": "assets/images/dispositivos.png"
+      },
+      {
+        "name": "Kit sensor temperatura",
+        "price": "9,50€",
+        "link": "produtoslista.html",
+        "image": "assets/images/test1.png"
+      }
+    ]
+  },
+  "deleteAccount": {
+    "warning": "Ao eliminar a conta, perderá acesso ao histórico de encomendas e dados guardados."
+  }
+}

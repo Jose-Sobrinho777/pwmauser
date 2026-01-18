@@ -1,48 +1,46 @@
 {
-  "title": "About Me",
-  "subtitle": "Get to know more about my journey and skills",
-  "story": [
-    "I'm a passionate developer with a love for creating innovative solutions and beautiful user experiences. My journey in technology started several years ago, and I've been constantly learning and growing ever since.",
-    "I specialize in full-stack development, with expertise in both frontend and backend technologies. I believe in writing clean, maintainable code and following industry best practices."
+  "title": "Sobre Nós - Mauser",
+  "description": "Conheça a história da Mauser e a nossa missão",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Sobre Nós", "url": "", "active": true }
   ],
-  "skills": {
-    "frontend": [
-      "HTML5 & CSS3",
-      "JavaScript (ES6+)",
-      "React.js",
-      "Vue.js"
+  "about": {
+    "heroTitle": "Sobre a Mauser",
+    "heroSubtitle": "A sua loja de eletrónica de confiança desde 1985",
+    "heroImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200",
+    "sections": [
+      {
+        "title": "A Nossa História",
+        "content": "A Robert Mauser, Lda. nasceu em 1985, na pequena vila da Lousa, com uma visão simples mas ambiciosa: tornar a eletrónica acessível a todos os portugueses. O que começou como uma pequena loja familiar, rapidamente se transformou num dos maiores distribuidores de componentes eletrónicos do país.",
+        "content2": "Ao longo de quase quatro décadas, acompanhámos a evolução tecnológica mundial, desde os primeiros computadores pessoais até à era do IoT e da automação residencial. Esta jornada permitiu-nos construir uma experiência ímpar no setor, sempre com o foco na satisfação do cliente."
+      },
+      {
+        "title": "A Nossa Missão",
+        "content": "Acreditamos que a tecnologia deve estar ao alcance de todos. Por isso, trabalhamos diariamente para oferecer os melhores produtos aos melhores preços, sem nunca comprometer a qualidade do serviço. A nossa missão é ser o parceiro de confiança de makers, entusiastas e profissionais da eletrónica em Portugal.",
+        "content2": "Desde o hobbyista que constrói o seu primeiro projeto Arduino, até ao engenheiro que desenvolve soluções industriais complexas, todos encontram na Mauser o apoio e os produtos que precisam."
+      },
+      {
+        "title": "Os Nossos Valores",
+        "content": "Transparência, qualidade e inovação são os pilares que sustentam a nossa empresa. Acreditamos numa relação honesta com os nossos clientes, oferecendo sempre produtos genuínos e um serviço pós-venda exemplar.",
+        "content2": "A nossa equipa é composta por verdadeiros entusiastas da tecnologia, sempre prontos para ajudar e partilhar conhecimento. Porque sabemos que, muitas vezes, o sucesso de um projeto depende de um bom conselho."
+      }
     ],
-    "backend": [
-      "Node.js",
-      "Express.js",
-      "Python",
-      "Database Design"
+    "stats": [
+      { "number": "39+", "label": "Anos de Experiência" },
+      { "number": "50.000+", "label": "Produtos Disponíveis" },
+      { "number": "7", "label": "Lojas em Portugal" },
+      { "number": "100.000+", "label": "Clientes Satisfeitos" }
     ],
-    "tools": [
-      "Git & GitHub",
-      "Docker",
-      "AWS",
-      "Agile Methodology"
-    ]
-  },
-  "experience": [
-    {
-      "position": "Senior Full Stack Developer",
-      "company": "Tech Company Inc.",
-      "period": "2022 - Present",
-      "description": "Led development of multiple web applications, mentored junior developers, and implemented best practices for code quality and deployment processes."
+    "team": {
+      "title": "A Nossa Equipa",
+      "description": "Uma equipa dedicada de especialistas em eletrónica, sempre prontos para ajudar."
     },
-    {
-      "position": "Frontend Developer",
-      "company": "Digital Agency Ltd.",
-      "period": "2020 - 2022",
-      "description": "Developed responsive websites and web applications using modern frameworks, collaborated with design teams, and optimized user experiences."
-    },
-    {
-      "position": "Computer Science Degree",
-      "company": "University of Technology",
-      "period": "2016 - 2020",
-      "description": "Bachelor's degree in Computer Science with focus on software engineering, data structures, algorithms, and web technologies."
+    "cta": {
+      "title": "Pronto para Começar?",
+      "description": "Explore a nossa vasta gama de produtos ou visite uma das nossas lojas.",
+      "buttonText": "Ver Produtos",
+      "buttonLink": "produtoslista.html"
     }
-  ]
+  }
 }

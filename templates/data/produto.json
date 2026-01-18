@@ -1,0 +1,139 @@
+{
+  "title": "Detalhes do Produto - Mauser",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Produtos", "url": "produtoslista.html" },
+    { "name": "Detalhe do Produto", "url": "", "active": true }
+  ],
+  "product": {
+    "id": "prod-001",
+    "name": "Carregador USB-C 65W Fast Charge",
+    "brand": "Anker",
+    "category": "Carregadores",
+    "categoryUrl": "produtoslista.html?categoria=carregadores",
+    "sku": "ANK-65W-USB-C",
+    "price": "34,90€",
+    "originalPrice": "49,90€",
+    "discount": "-30%",
+    "rating": 4.5,
+    "reviewCount": 127,
+    "stock": "Em stock",
+    "stockCount": 23,
+    "description": "Carregador USB-C de 65W com tecnologia de carregamento rápido. Compatível com laptops, tablets e smartphones. Design compacto e portátil, ideal para viagens.",
+    "shortDescription": "Carregador rápido USB-C 65W para todos os seus dispositivos",
+    "mainImage": "https://api.builder.io/api/v1/image/assets/TEMP/charger-main.jpg",
+    "images": [
+      {
+        "src": "https://api.builder.io/api/v1/image/assets/TEMP/charger-1.jpg",
+        "alt": "Carregador USB-C - Vista Frontal"
+      },
+      {
+        "src": "https://api.builder.io/api/v1/image/assets/TEMP/charger-2.jpg",
+        "alt": "Carregador USB-C - Vista Lateral"
+      },
+      {
+        "src": "https://api.builder.io/api/v1/image/assets/TEMP/charger-3.jpg",
+        "alt": "Carregador USB-C - Em uso"
+      },
+      {
+        "src": "https://api.builder.io/api/v1/image/assets/TEMP/charger-4.jpg",
+        "alt": "Carregador USB-C - Comparação tamanho"
+      }
+    ],
+    "features": [
+      "Potência de 65W para carregamento ultrarrápido",
+      "Compatível com USB Power Delivery 3.0",
+      "Proteção contra sobrecarga e sobreaquecimento",
+      "Design compacto e leve (120g)",
+      "Entrada: 100-240V AC",
+      "Certificação CE, FCC, RoHS"
+    ],
+    "specifications": [
+      { "label": "Potência", "value": "65W" },
+      { "label": "Entrada", "value": "100-240V AC, 50/60Hz" },
+      { "label": "Saída USB-C", "value": "5V/3A, 9V/3A, 12V/3A, 15V/3A, 20V/3.25A" },
+      { "label": "Peso", "value": "120g" },
+      { "label": "Dimensões", "value": "55 x 55 x 32 mm" },
+      { "label": "Cor", "value": "Preto" },
+      { "label": "Garantia", "value": "2 anos" }
+    ],
+    "variants": [
+      { "id": "var-1", "name": "Preto", "color": "#000000", "active": true },
+      { "id": "var-2", "name": "Branco", "color": "#FFFFFF", "active": false },
+      { "id": "var-3", "name": "Cinzento", "color": "#808080", "active": false }
+    ],
+    "shipping": {
+      "free": true,
+      "freeThreshold": "25€",
+      "estimatedDelivery": "2-3 dias úteis",
+      "express": "Entrega no dia seguinte (+3,90€)"
+    },
+    "warranty": "2 anos de garantia do fabricante",
+    "returnPolicy": "30 dias para devolução gratuita"
+  },
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "João M.",
+      "date": "15 de Janeiro de 2026",
+      "rating": 5,
+      "title": "Excelente carregador!",
+      "content": "Carrega o meu MacBook Pro muito rápido. Super compacto e fácil de transportar. Recomendo!",
+      "verified": true
+    },
+    {
+      "id": "rev-2",
+      "author": "Ana S.",
+      "date": "10 de Janeiro de 2026",
+      "rating": 4,
+      "title": "Muito bom, mas aquece um pouco",
+      "content": "Funciona muito bem e carrega rápido. Só noto que aquece um pouco quando usado em máxima potência, mas nada preocupante.",
+      "verified": true
+    },
+    {
+      "id": "rev-3",
+      "author": "Pedro L.",
+      "date": "5 de Janeiro de 2026",
+      "rating": 5,
+      "title": "Perfeito para viagens",
+      "content": "Substituí 3 carregadores por este. Carrega laptop, tablet e telemóvel. Muito prático!",
+      "verified": true
+    }
+  ],
+  "relatedProducts": [
+    {
+      "id": "rel-1",
+      "name": "Cabo USB-C para USB-C 2m",
+      "price": "12,90€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/cable-usbc.jpg",
+      "url": "produto.html?id=cable-usbc-2m"
+    },
+    {
+      "id": "rel-2",
+      "name": "Carregador Wireless 15W",
+      "price": "24,90€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/wireless-charger.jpg",
+      "url": "produto.html?id=wireless-15w"
+    },
+    {
+      "id": "rel-3",
+      "name": "Power Bank 20000mAh",
+      "price": "39,90€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/powerbank.jpg",
+      "url": "produto.html?id=powerbank-20k"
+    },
+    {
+      "id": "rel-4",
+      "name": "Hub USB-C 7 em 1",
+      "price": "45,90€",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/usb-hub.jpg",
+      "url": "produto.html?id=usb-hub-7in1"
+    }
+  ],
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Produtos", "url": "produtoslista.html" },
+    { "name": "Carregadores", "url": "produtoslista.html?categoria=carregadores" },
+    { "name": "Carregador USB-C 65W", "url": "", "active": true }
+  ]
+}

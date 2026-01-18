@@ -1,0 +1,14 @@
+<nav class="page-breadcrumb" aria-label="Navegação">
+  <ol>
+    {{#breadcrumb}}
+    <li>
+      {{#active}}
+      <span class="current">{{name}}</span>
+      {{/active}}
+      {{^active}}
+      <a href="{{url}}">{{name}}</a>
+      {{/active}}
+    </li>
+    {{/breadcrumb}}
+  </ol>
+</nav>

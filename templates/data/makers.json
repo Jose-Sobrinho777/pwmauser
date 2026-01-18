@@ -1,0 +1,276 @@
+{
+  "title": "Mauser - DIY Makers Hub",
+  "pageTitle": "Projetos DIY - Makers Hub",
+  "pageDescription": "Explore projetos DIY inovadores e tutoriais de instalação de produtos eletrônicos",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Makers Hub", "url": "", "active": true }
+  ],
+  "filters": {
+    "searchPlaceholder": "Pesquisar por nome, ferramenta ou componente",
+    "categoryLabel": "Categoria",
+    "difficultyLabel": "Dificuldade",
+    "durationLabel": "Duração",
+    "clearLabel": "Limpar filtros",
+    "emptyLabel": "Nenhum projeto encontrado com estes filtros.",
+    "categories": [
+      { "label": "Todas", "value": "all" },
+      { "label": "Iluminação", "value": "Iluminação" },
+      { "label": "Energia", "value": "Energia" },
+      { "label": "IoT", "value": "IoT" },
+      { "label": "Carregamento", "value": "Carregamento" }
+    ],
+    "difficulties": [
+      { "label": "Todas", "value": "all" },
+      { "label": "Fácil", "value": "Fácil" },
+      { "label": "Médio", "value": "Médio" },
+      { "label": "Avançado", "value": "Avançado" }
+    ],
+    "durations": [
+      { "label": "Qualquer duração", "value": "any" },
+      { "label": "Até 45 min", "value": "short" },
+      { "label": "45-90 min", "value": "medium" },
+      { "label": "Mais de 90 min", "value": "long" }
+    ]
+  },
+  "makers": [
+    {
+      "id": 1,
+      "title": "Smart Home Lighting System",
+      "description": "Crie um sistema de iluminação inteligente para sua casa com controlo remoto via smartphone",
+      "shortDescription": "Sistema de iluminação inteligente controlável por app",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/smart-light.jpg",
+      "category": "Iluminação",
+      "difficulty": "Médio",
+      "duration": "45 minutos",
+      "videoId": "dQw4w9WgXcQ",
+      "videoTitle": "Tutorial: Smart Home Lighting System",
+      "installation": [
+        {
+          "step": 1,
+          "title": "Reunir Materiais",
+          "description": "Certifique-se de que tem todos os componentes: lâmpada inteligente, controlador WiFi, fonte de alimentação e cabos"
+        },
+        {
+          "step": 2,
+          "title": "Instalação da Lâmpada",
+          "description": "Remova a lâmpada antiga e insira a lâmpada inteligente. Não é necessário fio neutro em muitos casos"
+        },
+        {
+          "step": 3,
+          "title": "Conectar o Controlador",
+          "description": "Ligue o controlador WiFi à sua rede. Use a app móvel para configurar a conexão"
+        },
+        {
+          "step": 4,
+          "title": "Testar Funcionalidades",
+          "description": "Teste o controlo de brilho, cor e agendamento através da app"
+        },
+        {
+          "step": 5,
+          "title": "Integração com Assistentes",
+          "description": "Integre com Alexa ou Google Home para controlo por voz"
+        }
+      ],
+      "tools": ["Chave de fendas", "Multímetro", "Alicate"],
+      "components": ["Lâmpada Inteligente", "Controlador WiFi", "Cabos de Conexão"],
+      "toolsDescription": "Estas ferramentas ajudam na montagem e na verificação elétrica. Use a chave de fendas para fixar a lâmpada e o multímetro para confirmar ligações seguras.",
+      "componentsDescription": "Os componentes garantem a ligação inteligente. A lâmpada e o controlador WiFi trabalham em conjunto com os cabos de conexão.",
+      "shop": {
+        "title": "Se não tiveres o material, compra por aqui",
+        "products": [
+          {
+            "name": "Chave de fendas isolada",
+            "price": "6,90€",
+            "image": "https://picsum.photos/seed/chave-fendas/400/300",
+            "link": "produtoslista.html"
+          },
+          {
+            "name": "Lâmpada inteligente WiFi",
+            "price": "14,99€",
+            "image": "https://picsum.photos/seed/lampada-wifi/400/300",
+            "link": "produtoslista.html"
+          }
+        ]
+      },
+      "price": "45,99€",
+      "difficulty_level": 2
+    },
+    {
+      "id": 2,
+      "title": "Carregador Solar Portátil",
+      "description": "Construa um carregador solar portátil para carregar seus dispositivos em qualquer lugar",
+      "shortDescription": "Carregador portátil com painel solar para dispositivos móveis",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/solar-charger.jpg",
+      "category": "Energia",
+      "difficulty": "Fácil",
+      "duration": "30 minutos",
+      "videoId": "9bZkp7q19f0",
+      "videoTitle": "DIY Solar Charger - Passo a Passo",
+      "installation": [
+        {
+          "step": 1,
+          "title": "Preparar o Painel Solar",
+          "description": "Escolha um painel solar de 10W-20W compatível com sua bateria portátil"
+        },
+        {
+          "step": 2,
+          "title": "Conectar Regulator de Carga",
+          "description": "Instale um regulador de carga PWM para proteger a bateria de sobrecarga"
+        },
+        {
+          "step": 3,
+          "title": "Montar Bateria",
+          "description": "Integre a bateria portátil 10000mAh-20000mAh no carregador"
+        },
+        {
+          "step": 4,
+          "title": "Teste de Funcionamento",
+          "description": "Exponha ao sol e teste a carga com seu smartphone"
+        }
+      ],
+      "tools": ["Soldador", "Fio de Solda", "Termoretrátil"],
+      "components": ["Painel Solar", "Bateria Portátil", "Regulador PWM", "Conectores USB"],
+      "toolsDescription": "O soldador e o fio de solda garantem ligações firmes. O termoretrátil protege as emendas.",
+      "componentsDescription": "O painel solar alimenta a bateria e o regulador PWM protege a carga. Use conectores USB para saída.",
+      "shop": {
+        "title": "Se não tiveres o material, compra por aqui",
+        "products": [
+          {
+            "name": "Kit soldador básico",
+            "price": "19,90€",
+            "image": "https://picsum.photos/seed/soldador/400/300",
+            "link": "produtoslista.html"
+          },
+          {
+            "name": "Painel solar 20W",
+            "price": "29,90€",
+            "image": "https://picsum.photos/seed/painel-solar/400/300",
+            "link": "produtoslista.html"
+          }
+        ]
+      },
+      "price": "78,50€",
+      "difficulty_level": 1
+    },
+    {
+      "id": 3,
+      "title": "Sistema de Monitoramento de Temperatura",
+      "description": "Implemente um sistema IoT para monitorar temperatura e humidade em tempo real",
+      "shortDescription": "Monitor IoT de temperatura e humidade com app",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/temp-monitor.jpg",
+      "category": "IoT",
+      "difficulty": "Avançado",
+      "duration": "2 horas",
+      "videoId": "lAXZhUXe4FA",
+      "videoTitle": "IoT Temperature Monitor - Tutorial Completo",
+      "installation": [
+        {
+          "step": 1,
+          "title": "Configurar Microcontrolador",
+          "description": "Prepare o Arduino ou ESP32 com drivers necessários"
+        },
+        {
+          "step": 2,
+          "title": "Conectar Sensores",
+          "description": "Integre DHT22 ou BME280 para temperatura e humidade"
+        },
+        {
+          "step": 3,
+          "title": "Programar o Firmware",
+          "description": "Upload do código para transmitir dados via WiFi/Bluetooth"
+        },
+        {
+          "step": 4,
+          "title": "Configurar Dashboard",
+          "description": "Acesse web dashboard para visualizar dados em tempo real"
+        },
+        {
+          "step": 5,
+          "title": "Configurar Alertas",
+          "description": "Configure notificações quando temperatura ultrapassar limites"
+        }
+      ],
+      "tools": ["Soldador", "Multímetro", "Testador de Continuidade"],
+      "components": ["Microcontrolador ESP32", "Sensor DHT22", "Módulo WiFi", "Resistores"],
+      "toolsDescription": "O multímetro e o testador ajudam a validar as ligações. O soldador fixa os pinos dos sensores.",
+      "componentsDescription": "O ESP32 recolhe dados do sensor e envia via WiFi. Use resistores para garantir leituras estáveis.",
+      "shop": {
+        "title": "Se não tiveres o material, compra por aqui",
+        "products": [
+          {
+            "name": "ESP32 Dev Kit",
+            "price": "12,50€",
+            "image": "https://picsum.photos/seed/esp32/400/300",
+            "link": "produtoslista.html"
+          },
+          {
+            "name": "Sensor DHT22",
+            "price": "5,40€",
+            "image": "https://picsum.photos/seed/dht22/400/300",
+            "link": "produtoslista.html"
+          }
+        ]
+      },
+      "price": "125,00€",
+      "difficulty_level": 3
+    },
+    {
+      "id": 4,
+      "title": "Carregador USB Rápido Custom",
+      "description": "Crie seu próprio carregador rápido de 65W com proteção inteligente",
+      "shortDescription": "Carregador personalizado com proteção térmica e sobrecarga",
+      "image": "https://api.builder.io/api/v1/image/assets/TEMP/usb-charger.jpg",
+      "category": "Carregamento",
+      "difficulty": "Médio",
+      "duration": "1 hora",
+      "videoId": "PL1BWqBxT_NYRjqxJm5Ks5hxQGHg",
+      "videoTitle": "Custom 65W USB Charger Build",
+      "installation": [
+        {
+          "step": 1,
+          "title": "Selecionar Componentes",
+          "description": "Escolha módulo de alimentação 65W e controlador de carga inteligente"
+        },
+        {
+          "step": 2,
+          "title": "Montagem PCB",
+          "description": "Solde os componentes seguindo o diagrama esquemático"
+        },
+        {
+          "step": 3,
+          "title": "Teste Elétrico",
+          "description": "Verifique tensão e corrente com multímetro antes de usar"
+        },
+        {
+          "step": 4,
+          "title": "Encapsulamento",
+          "description": "Coloque em caixa de proteção com dissipador de calor"
+        }
+      ],
+      "tools": ["Soldador", "Fio de Solda", "Multímetro"],
+      "components": ["Módulo de Alimentação 65W", "Controlador PD", "Cabo USB-C"],
+      "toolsDescription": "Use o soldador para montar o PCB e o multímetro para validar tensão e corrente.",
+      "componentsDescription": "O módulo de alimentação fornece potência e o controlador PD garante carregamento seguro via USB-C.",
+      "shop": {
+        "title": "Se não tiveres o material, compra por aqui",
+        "products": [
+          {
+            "name": "Módulo 65W USB-C",
+            "price": "24,90€",
+            "image": "https://picsum.photos/seed/modulo-65w/400/300",
+            "link": "produtoslista.html"
+          },
+          {
+            "name": "Cabo USB-C 2m",
+            "price": "6,50€",
+            "image": "https://picsum.photos/seed/cabo-usbc/400/300",
+            "link": "produtoslista.html"
+          }
+        ]
+      },
+      "price": "89,99€",
+      "difficulty_level": 2
+    }
+  ]
+}

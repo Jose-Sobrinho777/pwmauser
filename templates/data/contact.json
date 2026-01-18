@@ -1,5 +1,9 @@
 {
   "title": "Contact",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Contacto", "url": "", "active": true }
+  ],
   "contact": {
     "title": "Get In Touch",
     "subtitle": "Let's discuss your next project or collaboration opportunity",

@@ -1,5 +1,5 @@
 {
-  "ftp://if0_40774061@ftpupload.net:21": {
+  "ftp://if0_40774061@ftpupload.net": {
     ".htaccess": {
       "type": "-",
       "size": 534,
@@ -35,10 +35,16 @@
       "about": {
         "index.html": {
           "type": "-",
-          "size": 9507,
-          "lmtime": 1767628216093.5457,
+          "size": 25399,
+          "lmtime": 1768687530098.845,
           "modified": false
         }
+      },
+      "about.html": {
+        "type": "-",
+        "size": 32667,
+        "lmtime": 1768687530109.8142,
+        "modified": false
       },
       "api": {
         "config.php": {
@@ -49,14 +55,20 @@
         },
         "db.inc": {
           "type": "-",
-          "size": 408,
-          "lmtime": 1767628216094.542,
+          "size": 385,
+          "lmtime": 1768153869337.947,
           "modified": false
         },
         "gallery.php": {
           "type": "-",
           "size": 1090,
           "lmtime": 1767628216095.539,
+          "modified": false
+        },
+        "get-product.php": {
+          "type": "-",
+          "size": 4386,
+          "lmtime": 1768617009897.535,
           "modified": false
         },
         "insert_client.php": {
@@ -70,6 +82,12 @@
           "size": 1362,
           "lmtime": 1767628216096.5366,
           "modified": false
+        },
+        "list-products.php": {
+          "type": "-",
+          "size": 1510,
+          "lmtime": 1768501932693.5806,
+          "modified": false
         }
       },
       "assets": {
@@ -82,12 +100,120 @@
           },
           "styles.css": {
             "type": "-",
-            "size": 7309,
-            "lmtime": 1767834866934.0166,
+            "size": 94179,
+            "lmtime": 1768687395961.1892,
             "modified": false
           }
         },
         "images": {
+          "Bateria-Auto.png": {
+            "type": "-",
+            "size": 97621,
+            "lmtime": 1768501933643.5144,
+            "modified": false
+          },
+          "Caixa ATX NOX Infinity neon.jpeg": {
+            "type": "-",
+            "size": 83882,
+            "lmtime": 1768501934119.2454,
+            "modified": false
+          },
+          "Camaras.webp": {
+            "type": "-",
+            "size": 276998,
+            "lmtime": 1768501934774.9995,
+            "modified": false
+          },
+          "Fonte de alimentação Nox 600W.jpeg": {
+            "type": "-",
+            "size": 182418,
+            "lmtime": 1768501935326.4392,
+            "modified": false
+          },
+          "HUB usb 7 portas.webp": {
+            "type": "-",
+            "size": 30674,
+            "lmtime": 1768501935695.4797,
+            "modified": false
+          },
+          "Monitor Samsung 24 full hd.jpeg": {
+            "type": "-",
+            "size": 8298,
+            "lmtime": 1768501936020.6182,
+            "modified": false
+          },
+          "anuncio_1.jpg": {
+            "type": "-",
+            "size": 90143,
+            "lmtime": 1768587899595.912,
+            "modified": false
+          },
+          "anuncio_1.webp": {
+            "type": "-",
+            "size": 89454,
+            "lmtime": 1768587900372.803,
+            "modified": false
+          },
+          "anuncio_2.jpg": {
+            "type": "-",
+            "size": 74452,
+            "lmtime": 1768587900924.5476,
+            "modified": false
+          },
+          "anuncio_2.webp": {
+            "type": "-",
+            "size": 66458,
+            "lmtime": 1768587901395.288,
+            "modified": false
+          },
+          "anuncio_3.jpg": {
+            "type": "-",
+            "size": 99684,
+            "lmtime": 1768587901878.4824,
+            "modified": false
+          },
+          "anuncio_3.webp": {
+            "type": "-",
+            "size": 124128,
+            "lmtime": 1768587902417.7979,
+            "modified": false
+          },
+          "bateria portatil.webp": {
+            "type": "-",
+            "size": 48382,
+            "lmtime": 1768501936492.8972,
+            "modified": false
+          },
+          "cabu usb-c blindado.webp": {
+            "type": "-",
+            "size": 40390,
+            "lmtime": 1768501936899.5618,
+            "modified": false
+          },
+          "carregador rapido 65W- usb-c.webp": {
+            "type": "-",
+            "size": 34480,
+            "lmtime": 1768501937296.8901,
+            "modified": false
+          },
+          "disco ssd kingston a400 480gb.jpeg": {
+            "type": "-",
+            "size": 60505,
+            "lmtime": 1768501937773.7722,
+            "modified": false
+          },
+          "dispositivos.png": {
+            "type": "-",
+            "size": 157148,
+            "lmtime": 1768501938412.984,
+            "modified": false
+          },
+          "ferramentas.png": {
+            "type": "-",
+            "size": 955977,
+            "lmtime": 1768501940013.789,
+            "modified": false
+          },
           "gallery": {
             "image (1).png": {
               "type": "-",
@@ -113,6 +239,24 @@
               "lmtime": 1767628216119.4753,
               "modified": false
             }
+          },
+          "memoria ram kingston ddr4 8gb 3200mhz.jpeg": {
+            "type": "-",
+            "size": 437329,
+            "lmtime": 1768501942497.0007,
+            "modified": false
+          },
+          "packs.webp": {
+            "type": "-",
+            "size": 74166,
+            "lmtime": 1768501943001.5945,
+            "modified": false
+          },
+          "power station.png": {
+            "type": "-",
+            "size": 41356,
+            "lmtime": 1768501943394.2852,
+            "modified": false
           },
           "project1.svg": {
             "type": "-",
@@ -150,14 +294,80 @@
             "lmtime": 1767628216123.4646,
             "modified": false
           },
+          "rato óptico logitech M185 Wireless.jpeg": {
+            "type": "-",
+            "size": 17376,
+            "lmtime": 1768501943771.546,
+            "modified": false
+          },
+          "router tp link archer c6 ac1200.jpeg": {
+            "type": "-",
+            "size": 39082,
+            "lmtime": 1768501944177.1453,
+            "modified": false
+          },
+          "switch tp-link 8 portas gigabit.jpeg": {
+            "type": "-",
+            "size": 33616,
+            "lmtime": 1768501944576.8074,
+            "modified": false
+          },
+          "teclado logitech k120 usb.jpeg": {
+            "type": "-",
+            "size": 72227,
+            "lmtime": 1768501945058.1533,
+            "modified": false
+          },
           "test1.png": {
             "type": "-",
             "size": 313870,
             "lmtime": 1767628216126.4565,
             "modified": false
+          },
+          "webcam logitech c270 HD.jpeg": {
+            "type": "-",
+            "size": 1010440,
+            "lmtime": 1768501946000.9675,
+            "modified": false
           }
         },
         "js": {
+          "carousel.js": {
+            "type": "-",
+            "size": 12098,
+            "lmtime": 1768609742371.5813,
+            "modified": false
+          },
+          "cart.js": {
+            "type": "-",
+            "size": 10585,
+            "lmtime": 1768609742365.5977,
+            "modified": false
+          },
+          "compare.js": {
+            "type": "-",
+            "size": 18932,
+            "lmtime": 1768687285028.7625,
+            "modified": false
+          },
+          "countdown.js": {
+            "type": "-",
+            "size": 5159,
+            "lmtime": 1768609742368.5896,
+            "modified": false
+          },
+          "filters.js": {
+            "type": "-",
+            "size": 13962,
+            "lmtime": 1768609742368.5896,
+            "modified": false
+          },
+          "forms.js": {
+            "type": "-",
+            "size": 9963,
+            "lmtime": 1768609742369.5867,
+            "modified": false
+          },
           "gallery-api-1.js": {
             "type": "-",
             "size": 1539,
@@ -176,6 +386,18 @@
             "lmtime": 1767628216128.4512,
             "modified": false
           },
+          "gallery.js": {
+            "type": "-",
+            "size": 12556,
+            "lmtime": 1768615755792.7168,
+            "modified": false
+          },
+          "hero.js": {
+            "type": "-",
+            "size": 307,
+            "lmtime": 1768231967326.2825,
+            "modified": false
+          },
           "insert-client.js": {
             "type": "-",
             "size": 1301,
@@ -184,8 +406,80 @@
           },
           "main.js": {
             "type": "-",
-            "size": 0,
-            "lmtime": 1767628216129.4485,
+            "size": 14328,
+            "lmtime": 1768609742365.5977,
+            "modified": false
+          },
+          "mega-menu.js": {
+            "type": "-",
+            "size": 13983,
+            "lmtime": 1768615754479.209,
+            "modified": false
+          },
+          "mobile-menu.js": {
+            "type": "-",
+            "size": 3837,
+            "lmtime": 1768621079268.0664,
+            "modified": false
+          },
+          "newsletter.js": {
+            "type": "-",
+            "size": 377,
+            "lmtime": 1768314524360.7449,
+            "modified": false
+          },
+          "notifications.js": {
+            "type": "-",
+            "size": 17263,
+            "lmtime": 1768615755794.7112,
+            "modified": false
+          },
+          "performance.js": {
+            "type": "-",
+            "size": 12481,
+            "lmtime": 1768609742371.5813,
+            "modified": false
+          },
+          "products.js": {
+            "type": "-",
+            "size": 3915,
+            "lmtime": 1768618643243.7986,
+            "modified": false
+          },
+          "produto-detalhe.js": {
+            "type": "-",
+            "size": 7517,
+            "lmtime": 1768617009897.535,
+            "modified": false
+          },
+          "produtoslista.js": {
+            "type": "-",
+            "size": 3068,
+            "lmtime": 1768519121182.6758,
+            "modified": false
+          },
+          "quick-view.js": {
+            "type": "-",
+            "size": 19922,
+            "lmtime": 1768615755792.7168,
+            "modified": false
+          },
+          "search.js": {
+            "type": "-",
+            "size": 12314,
+            "lmtime": 1768609742366.5947,
+            "modified": false
+          },
+          "ui-enhancements.js": {
+            "type": "-",
+            "size": 23900,
+            "lmtime": 1768683109046.829,
+            "modified": false
+          },
+          "wishlist.js": {
+            "type": "-",
+            "size": 9606,
+            "lmtime": 1768609742365.5977,
             "modified": false
           }
         },
@@ -220,14 +514,14 @@
         "1": {
           "1.html": {
             "type": "-",
-            "size": 5748,
-            "lmtime": 1767628216133.4377,
+            "size": 24110,
+            "lmtime": 1768687530134.7476,
             "modified": false
           },
           "2.html": {
             "type": "-",
-            "size": 1049,
-            "lmtime": 1767628216134.4358,
+            "size": 58,
+            "lmtime": 1768687530158.6836,
             "modified": false
           }
         },
@@ -235,35 +529,35 @@
           "articles": {
             "sample.html": {
               "type": "-",
-              "size": 5747,
-              "lmtime": 1767628216136.4302,
+              "size": 24110,
+              "lmtime": 1768687530177.633,
               "modified": false
             }
           },
           "test.html": {
             "type": "-",
-            "size": 5732,
-            "lmtime": 1767628216137.4272,
+            "size": 24088,
+            "lmtime": 1768687530211.5425,
             "modified": false
           }
         },
         "article.html": {
           "type": "-",
-          "size": 5629,
-          "lmtime": 1767628216137.4272,
+          "size": 24001,
+          "lmtime": 1768687530237.3425,
           "modified": false
         },
         "index.html": {
           "type": "-",
-          "size": 6030,
-          "lmtime": 1767628216138.4246,
+          "size": 24446,
+          "lmtime": 1768687530252.302,
           "modified": false
         }
       },
       "child.html": {
         "type": "-",
-        "size": 1333,
-        "lmtime": 1767628216139.4243,
+        "size": 58,
+        "lmtime": 1768687530273.2463,
         "modified": false
       },
       "clients": {
@@ -275,8 +569,8 @@
         },
         "insert.html": {
           "type": "-",
-          "size": 6169,
-          "lmtime": 1767628216141.4165,
+          "size": 23961,
+          "lmtime": 1768687530294.1902,
           "modified": false
         },
         "insert_client.html": {
@@ -306,14 +600,14 @@
       },
       "compile.js": {
         "type": "-",
-        "size": 42870,
-        "lmtime": 1767833826894.3503,
+        "size": 43403,
+        "lmtime": 1768619807884.4744,
         "modified": false
       },
       "contact.html": {
         "type": "-",
-        "size": 8366,
-        "lmtime": 1767628216145.4058,
+        "size": 27047,
+        "lmtime": 1768687530301.171,
         "modified": false
       },
       "cv.html": {
@@ -322,55 +616,79 @@
         "lmtime": 1767628216145.4058,
         "modified": false
       },
+      "detalheperfil.html": {
+        "type": "-",
+        "size": 39719,
+        "lmtime": 1768687530308.153,
+        "modified": false
+      },
       "gallery-api-1.html": {
         "type": "-",
-        "size": 6131,
-        "lmtime": 1767628216146.403,
+        "size": 24198,
+        "lmtime": 1768687530319.1228,
         "modified": false
       },
       "gallery-api.html": {
         "type": "-",
-        "size": 6129,
-        "lmtime": 1767628216148.398,
+        "size": 24198,
+        "lmtime": 1768687530326.1052,
         "modified": false
       },
       "gallery.html": {
         "type": "-",
-        "size": 7195,
-        "lmtime": 1767628216148.398,
+        "size": 25292,
+        "lmtime": 1768687530336.2783,
+        "modified": false
+      },
+      "index.backup.20260116.html": {
+        "type": "-",
+        "size": 44627,
+        "lmtime": 1768599227334.3413,
         "modified": false
       },
       "index.html": {
         "type": "-",
-        "size": 13117,
-        "lmtime": 1767835063184.5774,
+        "size": 50563,
+        "lmtime": 1768687530353.58,
+        "modified": false
+      },
+      "index.html.bak": {
+        "type": "-",
+        "size": 44636,
+        "lmtime": 1768587898420.583,
         "modified": false
       },
       "layouts": {
         "layout.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835063225.468,
+          "size": 23633,
+          "lmtime": 1768687530058.9502,
           "modified": false
         },
         "parent.html": {
           "type": "-",
-          "size": 710,
-          "lmtime": 1767835063575.4634,
+          "size": 58,
+          "lmtime": 1768687530078.8962,
           "modified": false
         },
         "products.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835063732.1511,
+          "size": 23789,
+          "lmtime": 1768687530087.8728,
           "modified": false
         }
+      },
+      "makers.html": {
+        "type": "-",
+        "size": 53780,
+        "lmtime": 1768687530368.5398,
+        "modified": false
       },
       "mustache-website": {},
       "mustache-website.code-workspace": {
         "type": "-",
-        "size": 309,
-        "lmtime": 1767628216151.3909,
+        "size": 283,
+        "lmtime": 1768348705540.047,
         "modified": false
       },
       "node_modules": {
@@ -413,6 +731,12 @@
             "lmtime": 1767628216157.3752,
             "modified": false
           },
+          "README.md": {
+            "type": "-",
+            "size": 17447,
+            "lmtime": 1767628216158.371,
+            "modified": false
+          },
           "bin": {
             "mustache": {
               "type": "-",
@@ -443,12 +767,6 @@
             "type": "-",
             "size": 2120,
             "lmtime": 1767628216163.358,
-            "modified": false
-          },
-          "README.md": {
-            "type": "-",
-            "size": 17447,
-            "lmtime": 1767628216158.371,
             "modified": false
           },
           "wrappers": {
@@ -541,8 +859,8 @@
         "about": {
           "index.html": {
             "type": "-",
-            "size": 9168,
-            "lmtime": 1767835063765.3293,
+            "size": 21646,
+            "lmtime": 1768619320273.6616,
             "modified": false
           }
         },
@@ -550,14 +868,14 @@
           "1": {
             "1.html": {
               "type": "-",
-              "size": 9168,
-              "lmtime": 1767835063799.226,
+              "size": 20357,
+              "lmtime": 1768619320289.6196,
               "modified": false
             },
             "2.html": {
               "type": "-",
-              "size": 1049,
-              "lmtime": 1767835063862.4558,
+              "size": 58,
+              "lmtime": 1768619320303.5818,
               "modified": false
             }
           },
@@ -565,200 +883,356 @@
             "articles": {
               "sample.html": {
                 "type": "-",
-                "size": 9168,
-                "lmtime": 1767835063902.4546,
+                "size": 20357,
+                "lmtime": 1768619320331.5078,
                 "modified": false
               }
             },
             "test.html": {
               "type": "-",
-              "size": 9168,
-              "lmtime": 1767835063963.293,
+              "size": 20335,
+              "lmtime": 1768619320364.419,
               "modified": false
             }
           },
           "article.html": {
             "type": "-",
-            "size": 9168,
-            "lmtime": 1767835064001.7263,
+            "size": 20248,
+            "lmtime": 1768619320400.3228,
             "modified": false
           },
           "index.html": {
             "type": "-",
-            "size": 9168,
-            "lmtime": 1767835064038.6274,
+            "size": 20693,
+            "lmtime": 1768619320425.2566,
             "modified": false
           }
         },
         "child.html": {
           "type": "-",
-          "size": 1372,
-          "lmtime": 1767835064082.5872,
+          "size": 58,
+          "lmtime": 1768619320445.2036,
           "modified": false
         },
         "clients": {
           "insert.html": {
             "type": "-",
-            "size": 9168,
-            "lmtime": 1767835064118.529,
+            "size": 20208,
+            "lmtime": 1768619320466.1465,
             "modified": false
           }
         },
         "contact.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835064151.2146,
+          "size": 23294,
+          "lmtime": 1768619320474.1257,
+          "modified": false
+        },
+        "detalheperfil.html": {
+          "type": "-",
+          "size": 35966,
+          "lmtime": 1768619320483.1013,
           "modified": false
         },
         "gallery-api-1.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835064184.8892,
+          "size": 20445,
+          "lmtime": 1768619320493.0754,
           "modified": false
         },
         "gallery-api.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835064222.7476,
+          "size": 20445,
+          "lmtime": 1768619320500.0564,
           "modified": false
         },
         "gallery.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835064263.638,
+          "size": 21539,
+          "lmtime": 1768619320507.0378,
           "modified": false
         },
         "index.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835064285.5803,
+          "size": 48613,
+          "lmtime": 1768619320522.9944,
+          "modified": false
+        },
+        "makers.html": {
+          "type": "-",
+          "size": 50027,
+          "lmtime": 1768619320538.9521,
           "modified": false
         },
         "products": {
           "product1.html": {
             "type": "-",
-            "size": 9168,
-            "lmtime": 1767835064358.6543,
+            "size": 20011,
+            "lmtime": 1768619320558.8984,
             "modified": false
           },
           "product2.html": {
             "type": "-",
-            "size": 9168,
-            "lmtime": 1767835064407.5217,
+            "size": 20028,
+            "lmtime": 1768619320577.8477,
             "modified": false
           }
         },
         "products.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835064429.4626,
+          "size": 21567,
+          "lmtime": 1768619320585.8271,
+          "modified": false
+        },
+        "produto.html": {
+          "type": "-",
+          "size": 57634,
+          "lmtime": 1768619320594.803,
+          "modified": false
+        },
+        "produtoslista.html": {
+          "type": "-",
+          "size": 57407,
+          "lmtime": 1768619738860.6582,
           "modified": false
         },
         "projects.html": {
           "type": "-",
-          "size": 9168,
-          "lmtime": 1767835064479.1025,
+          "size": 32670,
+          "lmtime": 1768619320614.7495,
+          "modified": false
+        },
+        "projetoDIY.html": {
+          "type": "-",
+          "size": 27996,
+          "lmtime": 1768619320627.7146,
           "modified": false
         }
       },
       "partials": {
+        "about.html": {
+          "type": "-",
+          "size": 9009,
+          "lmtime": 1768687530516.5437,
+          "modified": false
+        },
+        "breadcrumb.html": {
+          "type": "-",
+          "size": 81,
+          "lmtime": 1768687530663.1501,
+          "modified": false
+        },
+        "categories-section.html": {
+          "type": "-",
+          "size": 189,
+          "lmtime": 1768687531008.228,
+          "modified": false
+        },
+        "chargers-product-card.html": {
+          "type": "-",
+          "size": 1288,
+          "lmtime": 1768687531051.1133,
+          "modified": false
+        },
+        "chargers-section.html": {
+          "type": "-",
+          "size": 3214,
+          "lmtime": 1768687531096.9907,
+          "modified": false
+        },
         "contact-form.html": {
           "type": "-",
           "size": 841,
-          "lmtime": 1767835064573.6292,
+          "lmtime": 1768687531140.8735,
           "modified": false
         },
         "contact-info-cards.html": {
           "type": "-",
           "size": 663,
-          "lmtime": 1767835064597.7573,
+          "lmtime": 1768687531157.8284,
+          "modified": false
+        },
+        "deals-section.html": {
+          "type": "-",
+          "size": 1541,
+          "lmtime": 1768687531184.7563,
+          "modified": false
+        },
+        "detalheperfil.html": {
+          "type": "-",
+          "size": 16061,
+          "lmtime": 1768687531192.7349,
           "modified": false
         },
         "feature-card.html": {
           "type": "-",
           "size": 184,
-          "lmtime": 1767835064629.3372,
+          "lmtime": 1768687531212.0945,
           "modified": false
         },
         "footer.html": {
           "type": "-",
           "size": 6610,
-          "lmtime": 1767835064701.1917,
+          "lmtime": 1768687531218.7366,
           "modified": false
         },
         "header.html": {
           "type": "-",
-          "size": 1809,
-          "lmtime": 1767835065018.344,
+          "size": 12348,
+          "lmtime": 1768687531248.6577,
+          "modified": false
+        },
+        "hero-scripts.html": {
+          "type": "-",
+          "size": 265,
+          "lmtime": 1768687531269.6013,
+          "modified": false
+        },
+        "hero-section.html": {
+          "type": "-",
+          "size": 1300,
+          "lmtime": 1768687531289.548,
+          "modified": false
+        },
+        "hero-styles.html": {
+          "type": "-",
+          "size": 5760,
+          "lmtime": 1768687531308.497,
+          "modified": false
+        },
+        "makers.html": {
+          "type": "-",
+          "size": 30118,
+          "lmtime": 1768687531314.4812,
           "modified": false
         },
         "metadata.html": {
           "type": "-",
           "size": 590,
-          "lmtime": 1767835065116.3794,
+          "lmtime": 1768687531334.4277,
+          "modified": false
+        },
+        "newsletter-section.html": {
+          "type": "-",
+          "size": 603,
+          "lmtime": 1768687531355.3713,
+          "modified": false
+        },
+        "partners-section.html": {
+          "type": "-",
+          "size": 162,
+          "lmtime": 1768687531372.327,
+          "modified": false
+        },
+        "product-card.html": {
+          "type": "-",
+          "size": 1805,
+          "lmtime": 1768687531394.2686,
+          "modified": false
+        },
+        "products-section.html": {
+          "type": "-",
+          "size": 898,
+          "lmtime": 1768687531438.1501,
+          "modified": false
+        },
+        "produto-detalhe.html": {
+          "type": "-",
+          "size": 27969,
+          "lmtime": 1768687531467.0725,
+          "modified": false
+        },
+        "produtoslista.html": {
+          "type": "-",
+          "size": 37504,
+          "lmtime": 1768687531476.049,
           "modified": false
         },
         "project-card.html": {
           "type": "-",
           "size": 712,
-          "lmtime": 1767835065146.353,
+          "lmtime": 1768687531497.1008,
+          "modified": false
+        },
+        "projetoDIY.html": {
+          "type": "-",
+          "size": 8090,
+          "lmtime": 1768687531500.982,
           "modified": false
         },
         "scripts.html": {
           "type": "-",
           "size": 5,
-          "lmtime": 1767835065199.5222,
+          "lmtime": 1768687531520.9294,
           "modified": false
         },
         "skills-section.html": {
           "type": "-",
           "size": 483,
-          "lmtime": 1767835065226.4512,
+          "lmtime": 1768687531543.8677,
           "modified": false
         },
         "social.html": {
           "type": "-",
           "size": 250,
-          "lmtime": 1767835065250.9492,
+          "lmtime": 1768687531561.8193,
           "modified": false
         },
         "styles.html": {
           "type": "-",
           "size": 7,
-          "lmtime": 1767835065281.7756,
+          "lmtime": 1768687531583.7607,
           "modified": false
         },
         "timeline-item.html": {
           "type": "-",
           "size": 238,
-          "lmtime": 1767835065316.0852,
+          "lmtime": 1768687531600.7158,
           "modified": false
         }
       },
       "products": {
         "product1.html": {
           "type": "-",
-          "size": 5373,
-          "lmtime": 1767628216173.3318,
+          "size": 23764,
+          "lmtime": 1768687530387.4895,
           "modified": false
         },
         "product2.html": {
           "type": "-",
-          "size": 5390,
-          "lmtime": 1767628216173.3318,
+          "size": 23781,
+          "lmtime": 1768687530412.423,
           "modified": false
         }
       },
       "products.html": {
         "type": "-",
-        "size": 5502,
-        "lmtime": 1767628216172.335,
+        "size": 25320,
+        "lmtime": 1768687530420.4014,
+        "modified": false
+      },
+      "produto.html": {
+        "type": "-",
+        "size": 61387,
+        "lmtime": 1768687530433.3667,
+        "modified": false
+      },
+      "produtoslista.html": {
+        "type": "-",
+        "size": 61160,
+        "lmtime": 1768687530466.2788,
         "modified": false
       },
       "projects.html": {
         "type": "-",
-        "size": 17664,
-        "lmtime": 1767628216174.3293,
+        "size": 36423,
+        "lmtime": 1768687530490.215,
+        "modified": false
+      },
+      "projetoDIY.html": {
+        "type": "-",
+        "size": 31749,
+        "lmtime": 1768687530501.5825,
         "modified": false
       },
       "settings.json": {
@@ -772,15 +1246,15 @@
           "about": {
             "index.json": {
               "type": "-",
-              "size": 1786,
-              "lmtime": 1767628216176.324,
+              "size": 1915,
+              "lmtime": 1768618956930.1025,
               "modified": false
             }
           },
           "about.json": {
             "type": "-",
-            "size": 1786,
-            "lmtime": 1767628216175.3264,
+            "size": 2993,
+            "lmtime": 1768685584268.092,
             "modified": false
           },
           "blog": {
@@ -837,8 +1311,8 @@
           },
           "contact.json": {
             "type": "-",
-            "size": 932,
-            "lmtime": 1767628216181.111,
+            "size": 1061,
+            "lmtime": 1768618931932.024,
             "modified": false
           },
           "data.json": {
@@ -847,66 +1321,142 @@
             "lmtime": 1767833436746.4575,
             "modified": false
           },
+          "detalheperfil.json": {
+            "type": "-",
+            "size": 4283,
+            "lmtime": 1768618931930.0295,
+            "modified": false
+          },
           "footer.json": {
             "type": "-",
             "size": 3950,
-            "lmtime": 1767832835945.391,
+            "lmtime": 1768314535988.645,
             "modified": false
           },
           "gallery-api-1.json": {
             "type": "-",
-            "size": 1003,
-            "lmtime": 1767628216181.111,
+            "size": 1186,
+            "lmtime": 1768618931934.019,
             "modified": false
           },
           "gallery-api.json": {
             "type": "-",
-            "size": 1001,
-            "lmtime": 1767628216181.9229,
+            "size": 1184,
+            "lmtime": 1768618931933.021,
             "modified": false
           },
           "gallery.json": {
             "type": "-",
-            "size": 1537,
-            "lmtime": 1767628216181.9229,
+            "size": 1665,
+            "lmtime": 1768618931933.021,
             "modified": false
           },
           "global.json": {
             "type": "-",
-            "size": 1280,
-            "lmtime": 1767833902089.6995,
+            "size": 5449,
+            "lmtime": 1768685584270.0874,
             "modified": false
           },
           "index.json": {
             "type": "-",
-            "size": 1120,
-            "lmtime": 1767630577054.2185,
-            "modified": true
+            "size": 14499,
+            "lmtime": 1768683651292.7246,
+            "modified": false
+          },
+          "makers.json": {
+            "type": "-",
+            "size": 11275,
+            "lmtime": 1768618931928.0347,
+            "modified": false
+          },
+          "pages": {
+            "detalheperfil.json": {
+              "type": "-",
+              "size": 4151,
+              "lmtime": 0,
+              "modified": false
+            },
+            "index.json": {
+              "type": "-",
+              "size": 8762,
+              "lmtime": 1768510602876.4717,
+              "modified": false
+            },
+            "makers.json": {
+              "type": "-",
+              "size": 11144,
+              "lmtime": 1768523770931.3433,
+              "modified": true
+            },
+            "produtoslista.json": {
+              "type": "-",
+              "size": 7542,
+              "lmtime": 1768600835396.0168,
+              "modified": false
+            },
+            "projetoDIY.json": {
+              "type": "-",
+              "size": 2336,
+              "lmtime": 1768524421893.2056,
+              "modified": false
+            }
+          },
+          "partials": {
+            "produtoslista.json": {
+              "type": "-",
+              "size": 7542,
+              "lmtime": 1768600629153.1768,
+              "modified": false
+            }
+          },
+          "products.json": {
+            "type": "-",
+            "size": 158,
+            "lmtime": 1768618996123.0442,
+            "modified": false
+          },
+          "produto.json": {
+            "type": "-",
+            "size": 5167,
+            "lmtime": 1768618996123.0442,
+            "modified": false
+          },
+          "produtoslista.json": {
+            "type": "-",
+            "size": 7709,
+            "lmtime": 1768618931927.0376,
+            "modified": false
           },
           "projects.json": {
             "type": "-",
-            "size": 2342,
-            "lmtime": 1767628216183.611,
+            "size": 2471,
+            "lmtime": 1768618931931.0266,
+            "modified": false
+          },
+          "projetoDIY.json": {
+            "type": "-",
+            "size": 2521,
+            "lmtime": 1768618931929.032,
             "modified": false
           }
         },
         "index.mustache": {
           "type": "-",
-          "size": 4659,
-          "lmtime": 1767835031381.3435,
-          "modified": false
+          "size": 264,
+          "lmtime": 1768595555891.981,
+          "modified": true
         },
         "layouts": {
           "layout.mustache": {
             "type": "-",
-            "size": 1928,
-            "lmtime": 1767835029045.869,
+            "size": 2923,
+            "lmtime": 1768687528974.4966,
             "modified": false
           },
           "parent.mustache": {
             "type": "-",
-            "size": 816,
-            "lmtime": 1767628216184.558,
+            "size": 58,
+            "lmtime": 1768314537252.411,
             "modified": false
           },
           "products.mustache": {
@@ -920,23 +1470,29 @@
           "about": {
             "index.mustache": {
               "type": "-",
-              "size": 1024,
-              "lmtime": 1767628216186.558,
+              "size": 1106,
+              "lmtime": 1768618956926.1133,
               "modified": false
             }
+          },
+          "about.mustache": {
+            "type": "-",
+            "size": 65,
+            "lmtime": 1768685584268.092,
+            "modified": false
           },
           "blog": {
             "1": {
               "1.mustache": {
                 "type": "-",
                 "size": 511,
-                "lmtime": 1767628216187.85,
+                "lmtime": 1768501954021.7405,
                 "modified": false
               },
               "2.mustache": {
                 "type": "-",
                 "size": 407,
-                "lmtime": 1767628216188.855,
+                "lmtime": 1768501954335.3728,
                 "modified": false
               }
             },
@@ -945,106 +1501,166 @@
                 "sample.mustache": {
                   "type": "-",
                   "size": 511,
-                  "lmtime": 1767628216189.848,
+                  "lmtime": 1768501954997.0706,
                   "modified": false
                 }
               },
               "test.mustache": {
                 "type": "-",
                 "size": 489,
-                "lmtime": 1767628216189.848,
+                "lmtime": 1768501954655.7002,
                 "modified": false
               }
             },
             "article.mustache": {
               "type": "-",
               "size": 404,
-              "lmtime": 1767628216190.8452,
+              "lmtime": 1768501953395.2092,
               "modified": false
             },
             "index.mustache": {
               "type": "-",
               "size": 818,
-              "lmtime": 1767628216190.8452,
+              "lmtime": 1768501953699.8906,
               "modified": false
             }
           },
           "child.mustache": {
             "type": "-",
             "size": 809,
-            "lmtime": 1767628216191.8423,
+            "lmtime": 1768501950816.0588,
             "modified": false
           },
           "clients": {
             "insert.mustache": {
               "type": "-",
               "size": 362,
-              "lmtime": 1767628216192.6392,
+              "lmtime": 1768501955300.2402,
               "modified": false
             }
           },
           "contact.mustache": {
             "type": "-",
-            "size": 877,
-            "lmtime": 1767628216193.0696,
+            "size": 959,
+            "lmtime": 1768618931931.0266,
+            "modified": false
+          },
+          "detalheperfil.mustache": {
+            "type": "-",
+            "size": 73,
+            "lmtime": 1768435713677.4539,
             "modified": false
           },
           "gallery-api-1.mustache": {
             "type": "-",
-            "size": 226,
-            "lmtime": 1767628216193.5356,
+            "size": 308,
+            "lmtime": 1768618931934.019,
             "modified": false
           },
           "gallery-api.mustache": {
             "type": "-",
-            "size": 226,
-            "lmtime": 1767628216193.5356,
+            "size": 308,
+            "lmtime": 1768618931933.021,
             "modified": false
           },
           "gallery.mustache": {
             "type": "-",
-            "size": 541,
-            "lmtime": 1767628216193.5356,
+            "size": 623,
+            "lmtime": 1768618931932.024,
             "modified": false
           },
           "index.mustache": {
             "type": "-",
-            "size": 1245,
-            "lmtime": 1767628216194.652,
+            "size": 266,
+            "lmtime": 1768412449986.9746,
+            "modified": false
+          },
+          "makers.mustache": {
+            "type": "-",
+            "size": 66,
+            "lmtime": 1768435499501.7034,
             "modified": false
           },
           "products": {
             "product1.mustache": {
               "type": "-",
               "size": 142,
-              "lmtime": 1767628216195.6218,
+              "lmtime": 1768501955615.843,
               "modified": false
             },
             "product2.mustache": {
               "type": "-",
               "size": 2740,
-              "lmtime": 1767628216195.6218,
+              "lmtime": 1768501955942.046,
               "modified": false
             }
           },
           "products.mustache": {
             "type": "-",
-            "size": 285,
-            "lmtime": 1767628216194.652,
+            "size": 534,
+            "lmtime": 1768618956926.1133,
+            "modified": false
+          },
+          "produto.mustache": {
+            "type": "-",
+            "size": 159,
+            "lmtime": 1768617258208.533,
+            "modified": false
+          },
+          "produtoslista.mustache": {
+            "type": "-",
+            "size": 73,
+            "lmtime": 1768516507842.139,
             "modified": false
           },
           "projects.mustache": {
             "type": "-",
-            "size": 818,
-            "lmtime": 1767628216196.6206,
+            "size": 900,
+            "lmtime": 1768618931931.0266,
+            "modified": false
+          },
+          "projetoDIY.mustache": {
+            "type": "-",
+            "size": 70,
+            "lmtime": 1768522942638.484,
             "modified": false
           }
         },
         "partials": {
+          "about.mustache": {
+            "type": "-",
+            "size": 6371,
+            "lmtime": 1768686037055.5273,
+            "modified": false
+          },
           "analytics.mustache": {
             "type": "-",
             "size": 0,
             "lmtime": 1767628216197.0762,
+            "modified": false
+          },
+          "breadcrumb.mustache": {
+            "type": "-",
+            "size": 303,
+            "lmtime": 1768619145989.2595,
+            "modified": false
+          },
+          "categories-section.mustache": {
+            "type": "-",
+            "size": 588,
+            "lmtime": 1768233414678.759,
+            "modified": false
+          },
+          "chargers-product-card.mustache": {
+            "type": "-",
+            "size": 2160,
+            "lmtime": 1768416554313.9905,
+            "modified": false
+          },
+          "chargers-section.mustache": {
+            "type": "-",
+            "size": 4023,
+            "lmtime": 1768417274991.9312,
             "modified": false
           },
           "comments.mustache": {
@@ -1065,6 +1681,18 @@
             "lmtime": 1767628216198.0154,
             "modified": false
           },
+          "deals-section.mustache": {
+            "type": "-",
+            "size": 2684,
+            "lmtime": 1768601808786.8533,
+            "modified": false
+          },
+          "detalheperfil.mustache": {
+            "type": "-",
+            "size": 9621,
+            "lmtime": 1768618931930.0295,
+            "modified": false
+          },
           "feature-card.mustache": {
             "type": "-",
             "size": 216,
@@ -1079,8 +1707,32 @@
           },
           "header.mustache": {
             "type": "-",
-            "size": 1487,
-            "lmtime": 1767628216199.618,
+            "size": 11712,
+            "lmtime": 1768686902970.9436,
+            "modified": false
+          },
+          "hero-scripts.mustache": {
+            "type": "-",
+            "size": 265,
+            "lmtime": 1768231981195.388,
+            "modified": false
+          },
+          "hero-section.mustache": {
+            "type": "-",
+            "size": 1574,
+            "lmtime": 1768231981489.4573,
+            "modified": false
+          },
+          "hero-styles.mustache": {
+            "type": "-",
+            "size": 5791,
+            "lmtime": 1768231981821.4927,
+            "modified": false
+          },
+          "makers.mustache": {
+            "type": "-",
+            "size": 9256,
+            "lmtime": 1768618931928.0347,
             "modified": false
           },
           "metadata.mustache": {
@@ -1089,10 +1741,52 @@
             "lmtime": 1767628216199.618,
             "modified": false
           },
+          "newsletter-section.mustache": {
+            "type": "-",
+            "size": 785,
+            "lmtime": 1768314537896.8606,
+            "modified": false
+          },
+          "partners-section.mustache": {
+            "type": "-",
+            "size": 366,
+            "lmtime": 1768233415004.9236,
+            "modified": false
+          },
+          "product-card.mustache": {
+            "type": "-",
+            "size": 2288,
+            "lmtime": 1768518918020.6987,
+            "modified": false
+          },
+          "products-section.mustache": {
+            "type": "-",
+            "size": 898,
+            "lmtime": 1768417077690.9512,
+            "modified": false
+          },
+          "produto-detalhe.mustache": {
+            "type": "-",
+            "size": 31963,
+            "lmtime": 1768616891313.3982,
+            "modified": false
+          },
+          "produtoslista.mustache": {
+            "type": "-",
+            "size": 8850,
+            "lmtime": 1768618931927.0376,
+            "modified": false
+          },
           "project-card.mustache": {
             "type": "-",
             "size": 1603,
-            "lmtime": 1767628216200.4268,
+            "lmtime": 1768314538225.9436,
+            "modified": false
+          },
+          "projetoDIY.mustache": {
+            "type": "-",
+            "size": 4615,
+            "lmtime": 1768618931929.032,
             "modified": false
           },
           "scripts.mustache": {

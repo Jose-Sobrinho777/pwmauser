@@ -1,0 +1,69 @@
+{
+  "title": "Mauser - Projeto DIY",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Makers Hub", "url": "makers.html" },
+    { "name": "Projeto DIY", "url": "", "active": true }
+  ],
+  "project": {
+    "title": "Tutorial DIY Interativo",
+    "subtitle": "Siga o passo a passo com imagens e um vídeo demonstrativo para concluir o projeto com segurança.",
+    "videoId": "aqz-KE-bpKQ",
+    "videoTitle": "Big Buck Bunny"
+  },
+  "firstStep": {
+    "title": "Preparar materiais",
+    "description": "Reúna componentes, ferramentas e confirme a lista antes de iniciar a montagem.",
+    "image": "https://picsum.photos/seed/projeto-diy-1/900/600"
+  },
+  "shop": {
+    "title": "Se não tiveres o material, compra por aqui",
+    "products": [
+      {
+        "name": "Chave de fendas isolada",
+        "price": "6,90€",
+        "cta": "Comprar agora",
+        "link": "produtoslista.html",
+        "image": "https://picsum.photos/seed/chave-fendas/400/300"
+      },
+      {
+        "name": "Lâmpada inteligente WiFi",
+        "price": "14,99€",
+        "cta": "Comprar agora",
+        "link": "produtoslista.html",
+        "image": "https://picsum.photos/seed/lampada-wifi/400/300"
+      }
+    ]
+  },
+  "stepsDescription": "Resumo dos materiais e ferramentas: prepara uma chave de fendas isolada, componentes compatíveis e verifica as ligações antes de começar o passo a passo.",
+  "steps": [
+    {
+      "index": 0,
+      "number": 1,
+      "title": "Preparar materiais",
+      "description": "Reúna componentes, ferramentas e confirme a lista antes de iniciar a montagem.",
+      "image": "https://picsum.photos/seed/projeto-diy-1/900/600"
+    },
+    {
+      "index": 1,
+      "number": 2,
+      "title": "Montagem da base",
+      "description": "Monte a base principal e fixe as peças seguindo o esquema do projeto.",
+      "image": "https://picsum.photos/seed/projeto-diy-2/900/600"
+    },
+    {
+      "index": 2,
+      "number": 3,
+      "title": "Ligação dos cabos",
+      "description": "Organize a cablagem e verifique as conexões antes de alimentar o circuito.",
+      "image": "https://picsum.photos/seed/projeto-diy-3/900/600"
+    },
+    {
+      "index": 3,
+      "number": 4,
+      "title": "Teste e calibração",
+      "description": "Ligue o sistema, execute o teste e ajuste os parâmetros conforme necessário.",
+      "image": "https://picsum.photos/seed/projeto-diy-4/900/600"
+    }
+  ]
+}

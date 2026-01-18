@@ -67,34 +67,35 @@ function convertRelativeUrlsInHtml(htmlContent) {
     // Remove trailing slash from siteUrl
     const baseUrl = siteUrl.replace(/\/$/, '');
 
+    // Helper function to convert URL
+    function convertUrl(url) {
+        if (url.startsWith('./')) {
+            return baseUrl + url.substring(1);
+        } else if (url.startsWith('/') && !url.startsWith('//') && !url.includes('://')) {
+            return baseUrl + url;
+        } else if (url.startsWith('assets/') && !url.includes('://')) {
+            // Convert paths that start with 'assets/' to absolute URLs
+            return baseUrl + '/' + url;
+        }
+        return url;
+    }
+
     // Convert relative URLs in href attributes
     htmlContent = htmlContent.replace(/href=["']([^"']*?)["']/g, (match, url) => {
-        if (url.startsWith('./')) {
-            return `href="${baseUrl}${url.substring(1)}"`;
-        } else if (url.startsWith('/') && !url.startsWith('//') && !url.includes('://')) {
-            return `href="${baseUrl}${url}"`;
-        }
-        return match;
+        const newUrl = convertUrl(url);
+        return newUrl !== url ? `href="${newUrl}"` : match;
     });
 
     // Convert relative URLs in src attributes
     htmlContent = htmlContent.replace(/src=["']([^"']*?)["']/g, (match, url) => {
-        if (url.startsWith('./')) {
-            return `src="${baseUrl}${url.substring(1)}"`;
-        } else if (url.startsWith('/') && !url.startsWith('//') && !url.includes('://')) {
-            return `src="${baseUrl}${url}"`;
-        }
-        return match;
+        const newUrl = convertUrl(url);
+        return newUrl !== url ? `src="${newUrl}"` : match;
     });
 
     // Convert relative URLs in action attributes (for forms)
     htmlContent = htmlContent.replace(/action=["']([^"']*?)["']/g, (match, url) => {
-        if (url.startsWith('./')) {
-            return `action="${baseUrl}${url.substring(1)}"`;
-        } else if (url.startsWith('/') && !url.startsWith('//') && !url.includes('://')) {
-            return `action="${baseUrl}${url}"`;
-        }
-        return match;
+        const newUrl = convertUrl(url);
+        return newUrl !== url ? `action="${newUrl}"` : match;
     });
 
     return htmlContent;
@@ -341,8 +342,9 @@ function loadGlobalData() {
 // Load page-specific data
 function loadPageData(templateInfo) {
     try {
-        let dataPath = templateInfo.template.replace('.mustache', '.json');
-        dataPath = path.join(dataDir, dataPath);
+        // Extract just the filename without folder path (e.g., "partials/produtoslista.mustache" -> "produtoslista.json")
+        const templateBasename = path.basename(templateInfo.template, '.mustache') + '.json';
+        let dataPath = path.join(dataDir, templateBasename);
 
         // Load footer data
         let footerData = {};
@@ -487,10 +489,16 @@ function scanTemplates() {
                 if (stat.isDirectory()) {
                     scanDirectory(fullPath, relativeItemPath);
                 } else if (item.endsWith('.mustache')) {
+                    // Calculate output path - remove 'pages/' prefix so pages compile to root
+                    let outputPath = relativeItemPath.replace('.mustache', '.html');
+                    if (outputPath.startsWith('pages' + path.sep) || outputPath.startsWith('pages/')) {
+                        outputPath = outputPath.replace(/^pages[\\/]/, '');
+                    }
+                    
                     templates.push({
                         name: path.basename(item, '.mustache'),
                         template: relativeItemPath,
-                        outputPath: relativeItemPath.replace('.mustache', '.html')
+                        outputPath: outputPath
                     });
                 }
             });

@@ -1,5 +1,9 @@
 {
   "title": "Projects",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Projetos", "url": "", "active": true }
+  ],
   "projects": [
     {
       "title": "E-Commerce Platform",

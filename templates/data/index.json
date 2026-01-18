@@ -1,7 +1,61 @@
 {
-  "title": "Home",
+  "title": "Mauser - Tudo por Eletrônica",
+  "heroSection": {
+    "backgroundImage": "https://api.builder.io/api/v1/image/assets/TEMP/e03ecbd46af3079f501e080324822d82ba9020bb?width=2644",
+    "logo": {
+      "text": "i",
+      "subtext": "i"
+    },
+    "heading": "Tudo por eletrónica",
+    "subheading": "Registe-se para descontos diários",
+    "form": {
+      "placeholder": "O seu Email",
+      "button": "Subscreva"
+    },
+    "indicators": [
+      { "active": true },
+      { "active": false }
+    ]
+  },
+  "categoriesSection": {
+    "title": "Melhores categorias",
+    "viewAllText": "Ver tudo",
+    "viewAllLink": "#",
+    "categories": [
+      {
+        "name": "Componentes p/ Eletrodomésticos",
+        "image": "https://api.builder.io/api/v1/image/assets/TEMP/b9e2690bbfa8963f44da47e33b512011879479dd?width=192"
+      },
+      {
+        "name": "Eletrónica",
+        "image": "https://api.builder.io/api/v1/image/assets/TEMP/53ae2a5ec6dff6b637a418a499a47420c3746f3e?width=208"
+      },
+      {
+        "name": "Desenvolvimento e Maker",
+        "image": "https://api.builder.io/api/v1/image/assets/TEMP/ab960051d50eacd01f9434c39738cca5d3b09c45?width=164"
+      },
+      {
+        "name": "Domótica e Smart Home",
+        "image": "https://api.builder.io/api/v1/image/assets/TEMP/9eb7fafd42b0f7ae885459273f1727fbb81d8aa4?width=154"
+      }
+    ]
+  },
+  "partnersSection": {
+    "title": "Parceiros",
+    "partners": [
+      { "name": "Arduino", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/b159bfc14209e2f33d39b85d888ae3cba942c744?width=200" },
+      { "name": "Raspberry Pi", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/a7167fbe11385c3580e180dd7400e2e2b6237fd2?width=300" },
+      { "name": "Roborock", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/75b2ada94371a7dc3d8bb080706a20d0cfa8347d?width=350" },
+      { "name": "Anker", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/61ed7ada56efb79e80da7d5f15b9ed3a8f69861f?width=350" },
+      { "name": "TP-Link", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/e07c2a6f161bc4cffd2d4f749b32e23a7c30257b?width=280" },
+      { "name": "Fluke", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/1076ba8f858042f2ab724f5e815fc91f1cd1cff6?width=320" },
+      { "name": "Shelly", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/ba381efa650c317aa0fa65d487995a6053cb30fa?width=280" },
+      { "name": "Ecoflow", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/1d4b7d47157c3ef9ce33345e8040e1329f503354?width=500" },
+      { "name": "Sonoff", "logo": "https://api.builder.io/api/v1/image/assets/TEMP/e87bc8ba6bd66b9e9034f61312640ccdb6b03b39?width=250" }
+    ]
+  },
   "hero": {
-    "title": "Welcome to Mauser.ptiiiiii",
+    "title": "Welcome to Mauser.pt",
     "subtitle": "Full Stack Developer & Creative Problem Solver",
     "buttons": {
       "projects": "View My Work",
@@ -29,5 +83,295 @@
     "title": "Ready to Start a Project?",
     "description": "Let's work together to bring your ideas to life",
     "button": "Start Conversation"
+  },
+  "productsSection": {
+    "tabs": [
+      { "label": "Destaques", "active": true },
+      { "label": "Novos" },
+      { "label": "Populares" }
+    ],
+    "products": [
+      {
+        "id": "monitor-samsung",
+        "name": "Monitor Samsung 24 Full HD",
+        "price": "149,00€",
+        "image": "/assets/images/Monitor Samsung 24 full hd.jpeg",
+        "badge": "PORTES GRATIS",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "teclado-logitech",
+        "name": "Teclado Logitech K120 USB",
+        "price": "29,00€",
+        "image": "/assets/images/teclado logitech k120 usb.jpeg",
+        "badge": "PORTES GRATIS",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "memoria-ram",
+        "name": "Memória RAM Kingston DDR4 8GB 3200MHz",
+        "price": "45,00€",
+        "image": "/assets/images/memoria ram kingston ddr4 8gb 3200mhz.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "webcam-logitech",
+        "name": "Webcam Logitech C270 HD",
+        "price": "59,00€",
+        "image": "/assets/images/webcam logitech c270 HD.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "router-tp-link",
+        "name": "Router TP-Link Archer C6 AC1200",
+        "price": "89,00€",
+        "image": "/assets/images/router tp link archer c6 ac1200.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "rato-logitech",
+        "name": "Rato Óptico Logitech M185 Wireless",
+        "price": "25,00€",
+        "image": "/assets/images/rato óptico logitech M185 Wireless.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "disco-ssd",
+        "name": "Disco SSD Kingston A400 480GB",
+        "price": "69,00€",
+        "image": "/assets/images/disco ssd kingston a400 480gb.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "fonte-nox",
+        "name": "Fonte de Alimentação Nox 600W",
+        "price": "79,00€",
+        "image": "/assets/images/Fonte de alimentação Nox 600W.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "caixa-atx-nox",
+        "name": "Caixa ATX Nox Infinity Neon",
+        "price": "99,00€",
+        "image": "/assets/images/Caixa ATX NOX Infinity neon.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "switch-tp-link",
+        "name": "Switch TP-Link 8 Portas Gigabit",
+        "price": "45,00€",
+        "image": "/assets/images/switch tp-link 8 portas gigabit.jpeg",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "carregador-rapido-65w",
+        "name": "Carregador Rápido 65W USB-C",
+        "price": "39,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "bateria-portatil-20000mah",
+        "name": "Bateria Portátil 20000mAh",
+        "price": "29,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/bateria%20portatil.webp",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "cabo-usbc-blindado",
+        "name": "Cabo USB-C Blindado 2m",
+        "price": "15,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/cabu%20usb-c%20blindado.webp",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "hub-usb-7-portas",
+        "name": "Hub USB 7 Portas com Fonte",
+        "price": "39,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/HUB%20usb%207%20portas.webp",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "power-station-300w",
+        "name": "Power Station 300W",
+        "price": "299,00€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/power%20station.png",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      },
+      {
+        "id": "ferramentas-multiuso-42",
+        "name": "Ferramentas Multiuso 42 peças",
+        "price": "24,90€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/ferramentas.png",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "hasVariants": false,
+        "variants": []
+      }
+    ]
+  },
+  "dealsSection": {
+    "saveAmount": "30€",
+    "mainImage": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp",
+    "productTitle": "Carregador Rápido 65W USB-C - Compatível com Laptops, Tablets e Smartphones",
+    "currentPrice": "39,99€",
+    "originalPrice": "69,99€",
+    "rating": "★★★★★ (247 avaliações)",
+    "thumbnails": [
+      { "src": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp", "alt": "Carregador Rápido 65W USB-C" },
+      { "src": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/cabu%20usb-c%20blindado.webp", "alt": "Cabo USB-C Blindado", "small": true },
+      { "src": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/bateria%20portatil.webp", "alt": "Bateria Portátil Compatível", "small": true }
+    ],
+    "features": [
+      "✓ Carregamento rápido Power Delivery 3.0",
+      "✓ Compatível com MacBook, Dell, HP, Lenovo, Samsung",
+      "✓ Proteção contra sobrecarga e sobreaquecimento",
+      "✓ Design compacto e portátil",
+      "✓ Cabo USB-C de 2m incluído"
+    ],
+    "badges": [
+      "PORTES GRÁTIS",
+      "Garantia 2 anos"
+    ],
+    "countdownTitle": "Oferta termina em:",
+    "countdown": [
+      { "value": "12", "unit": "Horas" },
+      { "value": "34", "unit": "Minutos" },
+      { "value": "56", "unit": "Segundos" }
+    ],
+    "soldPercentage": 73,
+    "soldCount": "183/250 unidades",
+    "sideBoxes": [
+      { "src": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/anuncio_1.jpg", "alt": "Anúncio 1" },
+      { "src": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/anuncio_2.jpg", "alt": "Anúncio 2" },
+      { "src": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/anuncio_3.jpg", "alt": "Anúncio 3" }
+    ]
+  },
+  "chargersSection": {
+    "title": "Melhores Carregadores e Acessórios",
+    "viewAllText": "Ver Tudo",
+    "featured": {
+      "title": "Carregador Rápido 65W",
+      "subtitle": "USB-C Power Delivery 3.0",
+      "button": "SHOP NOW",
+      "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp"
+    },
+    "categories": [
+      {
+        "title": "Baterias Auto",
+        "count": "24",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/Bateria-Auto.png"
+      },
+      {
+        "title": "Câmaras",
+        "count": "18",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/Camaras.webp"
+      },
+      {
+        "title": "Ferramentas",
+        "count": "32",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/ferramentas.png"
+      },
+      {
+        "title": "Dispositivos",
+        "count": "45",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/dispositivos.png"
+      },
+      {
+        "title": "Power Station",
+        "count": "12",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/power%20station.png"
+      },
+      {
+        "title": "Packs",
+        "count": "8",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/packs.webp"
+      }
+    ],
+    "products": [
+      {
+        "name": "Carregador Rápido 65W USB-C",
+        "price": "39,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/carregador%20rapido%2065W-%20usb-c.webp",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "colors": ["#B91C1C", "#FFFFFF"]
+      },
+      {
+        "name": "Bateria Portátil 20000mAh",
+        "price": "29,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/bateria%20portatil.webp",
+        "badge": "Portes grátis",
+        "stock": "Em stock",
+        "colors": ["#1F2937", "#FBBF24"]
+      },
+      {
+        "name": "Cabo USB-C Blindado 2m",
+        "price": "15,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/cabu%20usb-c%20blindado.webp",
+        "badge": "DESCONTO",
+        "stock": "Em stock",
+        "colors": ["#000000", "#1E40AF"]
+      },
+      {
+        "name": "Hub USB 7 Portas com Fonte",
+        "price": "39,99€",
+        "image": "https://pwmauserjoselauradiogo.infinityfree.me/assets/images/HUB%20usb%207%20portas.webp",
+        "badge": "PORTES GRATIS",
+        "stock": "Em stock",
+        "colors": ["#111827", "#FFFFFF"]
+      }
+    ]
+  },
+  "newsletterSection": {
+    "title": "Inscreve-te na nossa newsletter!",
+    "description": "Subscreve a newsletter e fica a par dos melhores produtos e promoções especiais.",
+    "placeholder": "exemplo@gmail.com",
+    "buttonText": "Enviar",
+    "image": "https://api.builder.io/api/v1/image/assets/TEMP/082d7b01799921b613797212986c83d74f631f5b?width=388",
+    "imageAlt": "Newsletter"
   }
 }

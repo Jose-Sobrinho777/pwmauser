@@ -1,5 +1,10 @@
 {
   "title": "Image Gallery API",
+  "breadcrumb": [
+    { "name": "Início", "url": "index.html" },
+    { "name": "Galeria", "url": "gallery.html" },
+    { "name": "Galeria API", "url": "", "active": true }
+  ],
   "meta_description": "Browse through a stunning image gallery showcasing our latest projects.",
   "meta_keywords": "image gallery, projects, portfolio, slider",
   "meta_author": "Arlindo Santos",

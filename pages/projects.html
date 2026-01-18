@@ -1,38 +1,362 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+    <title>Projects</title>
     <meta name="description" content="">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- CSS relativo à raiz (htdocs) -->
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="https://pwmauserjoselauradiogo.infinityfree.me/assets/css/styles.css?v=4">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="https://pwmauserjoselauradiogo.infinityfree.me/">Mauser</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link active" href="https://pwmauserjoselauradiogo.infinityfree.me/">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="https://pwmauserjoselauradiogo.infinityfree.me/projects">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="https://pwmauserjoselauradiogo.infinityfree.me/about">About</a></li>
-                        <li class="nav-item"><a class="nav-link" href="https://pwmauserjoselauradiogo.infinityfree.me/gallery">Gallery</a></li>
-                        <li class="nav-item"><a class="nav-link" href="https://pwmauserjoselauradiogo.infinityfree.me/products">Products</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
+    <header>
+      <div class="header-top">
+        <div class="header-container">
+          <div class="header-left">
+            <a href="https://pwmauserjoselauradiogo.infinityfree.me/" class="logo" aria-label="Mauser logo">
+              <svg width="124" height="78" viewBox="0 0 124 78" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#FA0000" d="M123.645 15.4948C123.832 13.4472 123.084 11.3533 121.411 9.89565L111.986 1.68195C109.191 -0.759019 104.922 -0.492943 102.466 2.27195L74.9027 33.2179V15.437L74.8559 15.4833C75.0431 13.4356 74.2946 11.3417 72.6223 9.88409L63.1967 1.67038C60.4014 -0.770587 56.1331 -0.504512 53.6771 2.26038L26.0785 33.241V33.1948L1.01741 61.3066C0.362526 62.0469 0 62.9953 0 63.9905V73.9277C0 76.1606 1.83602 77.9766 4.09305 77.9766H14.6882C16.1383 77.9766 17.5299 77.3753 18.5239 76.3223C20.0559 74.6797 21.1435 73.5228 21.1903 73.465L53.5722 37.3943C55.9927 34.6409 60.238 34.3863 62.9861 36.839C65.6991 39.2567 65.7809 43.4563 63.3835 46.1863L49.28 62.1855C49.0113 62.7411 48.8475 63.3424 48.8475 63.9671V73.9507C48.8475 76.1837 50.6837 78 52.9404 78H63.4537C64.8687 78 66.2255 77.41 67.1842 76.3804C68.7396 74.7261 69.8391 73.5345 69.8859 73.4881L102.268 37.4173C104.688 34.664 108.933 34.4095 111.681 36.8621C114.394 39.2797 114.488 43.4793 112.079 46.2093L99.578 60.3809C98.3381 61.7923 97.6482 63.5969 97.6482 65.4711V71.3363C97.6482 73.8469 99.0632 76.0099 101.133 77.1438C102.104 77.6759 103.203 78 104.384 78H116.944C120.675 78 123.692 75.0151 123.692 71.325V15.4486L123.645 15.4948Z" />
+              </svg>
+            </a>
     
+            <nav class="site-nav">
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/" class="site-nav-item">Home</a>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/produtoslista.html" class="site-nav-item">Produtos</a>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/about" class="site-nav-item">Sobre nós</a>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/makers.html" class="site-nav-item">Makers</a>
+            </nav>
+          </div>
+    
+          <div class="header-right">
+            <div class="currency-selector">
+              <button class="selector-btn">EUR</button>
+            </div>
+    
+            <div class="language-selector">
+              <img src="https://api.builder.io/api/v1/image/assets/TEMP/13c50e8d0f400d5c2f8dc76a01c4408a574ab63a?width=43" alt="Portugal">
+              <button class="selector-btn">PT</button>
+            </div>
+    
+            <button class="icon-btn" title="Wishlist" aria-label="Wishlist">
+              <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path fill="#1D1B20" d="M12 21L10.55 19.7C8.86667 18.1833 7.475 16.875 6.375 15.775C5.275 14.675 4.4 13.6917 3.75 12.825C3.1 11.9417 2.64167 11.1333 2.375 10.4C2.125 9.66666 2 8.91666 2 8.14999C2 6.58333 2.525 5.27499 3.575 4.22499C4.625 3.17499 5.93333 2.64999 7.5 2.64999C8.36667 2.64999 9.19167 2.83333 9.975 3.19999C10.7583 3.56666 11.4333 4.08333 12 4.74999C12.5667 4.08333 13.2417 3.56666 14.025 3.19999C14.8083 2.83333 15.6333 2.64999 16.5 2.64999C18.0667 2.64999 19.375 3.17499 20.425 4.22499C21.475 5.27499 22 6.58333 22 8.14999C22 8.91666 21.8667 9.66666 21.6 10.4C21.35 11.1333 20.9 11.9417 20.25 12.825C19.6 13.6917 18.725 14.675 17.625 15.775C16.525 16.875 15.1333 18.1833 13.45 19.7L12 21Z" />
+              </svg>
+            </button>
+    
+            <button class="icon-btn account-btn" title="Conta" aria-label="Conta">
+              <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path fill="#1D1B20" d="M5.85 17.1C6.7 16.45 7.65 15.9375 8.7 15.5625C9.75 15.1875 10.85 15 12 15C13.15 15 14.25 15.1875 15.3 15.5625C16.35 15.9375 17.3 16.45 18.15 17.1C18.7333 16.4167 19.1875 15.6417 19.5125 14.775C19.8375 13.9083 20 12.9833 20 12C20 9.78333 19.2208 7.89583 17.6625 6.3375C16.1042 4.77917 14.2167 4 12 4C9.78333 4 7.89583 4.77917 6.3375 6.3375C4.77917 7.89583 4 9.78333 4 12C4 12.9833 4.1625 13.9083 4.4875 14.775C4.8125 15.6417 5.26667 16.4167 5.85 17.1ZM12 13C11.0167 13 10.1875 12.6625 9.5125 11.9875C8.8375 11.3125 8.5 10.4833 8.5 9.5C8.5 8.51667 8.8375 7.6875 9.5125 7.0125C10.1875 6.3375 11.0167 6 12 6C12.9833 6 13.8125 6.3375 14.4875 7.0125C15.1625 7.6875 15.5 8.51667 15.5 9.5C15.5 10.4833 15.1625 11.3125 14.4875 11.9875C13.8125 12.6625 12.9833 13 12 13ZM12 22C10.6167 22 9.31667 21.7375 8.1 21.2125C6.88333 20.6875 5.825 19.975 4.925 19.075C4.025 18.175 3.3125 17.1167 2.7875 15.9C2.2625 14.6833 2 13.3833 2 12C2 10.6167 2.2625 9.31667 2.7875 8.1C3.3125 6.88333 4.025 5.825 4.925 4.925C5.825 4.025 6.88333 3.3125 8.1 2.7875C9.31667 2.2625 10.6167 2 12 2C13.3833 2 14.6833 2.2625 15.9 2.7875C17.1167 3.3125 18.175 4.025 19.075 4.925C19.975 5.825 20.6875 6.88333 21.2125 8.1C21.7375 9.31667 22 10.6167 22 12C22 13.3833 21.7375 14.6833 21.2125 15.9C20.6875 17.1167 19.975 18.175 19.075 19.075C18.175 19.975 17.1167 20.6875 15.9 21.2125C14.6833 21.7375 13.3833 22 12 22Z" />
+              </svg>
+            </button>
+    
+            <div class="login-text">
+              <div class="label">Bem-vindo</div>
+              <a href="https://pwmauserjoselauradiogo.infinityfree.me/login" class="value">login / registo</a>
+            </div>
+    
+            <button class="icon-btn cart-btn" title="Carrinho" aria-label="Carrinho">
+              <svg width="26" height="26" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path stroke="#1E1E1E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M1.083 1.083H5.417L8.32 15.589A2.167 2.167 0 0 0 10.487 17.333H21.017A2.167 2.167 0 0 0 23.183 15.589L24.917 6.5H6.5" />
+                <circle cx="9.75" cy="22.75" r="1.083" fill="none" stroke="#1E1E1E" stroke-width="2" />
+                <circle cx="21.667" cy="22.75" r="1.083" fill="none" stroke="#1E1E1E" stroke-width="2" />
+              </svg>
+              <span class="badge">5</span>
+            </button>
+    
+            <div class="cart-info">
+              <div class="label">Carrinho</div>
+              <div class="value">1000€</div>
+            </div>
+          </div>
+        </div>
+    
+        <div class="header-search">
+        <div class="search-container">
+          <div class="search-bar">
+            <div class="search-category">
+              <span>Categorias</span>
+            </div>
+            <input type="text" class="search-input" placeholder="Procure por alguma coisa...">
+            <button class="search-btn" aria-label="Pesquisar">
+              <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="2" fill="none" />
+                <path d="M14 14L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </div>
+    
+          <div class="header-features">
+            <div class="header-feature-item">
+              <span class="header-feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 7h13v9H3V7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="M16 10h3l2 3v3h-5V10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <circle cx="7" cy="18" r="2" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="18" cy="18" r="2" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+              </span>
+              <span class="header-feature-text">Encomenda gratis a partir de 199€</span>
+            </div>
+            <div class="header-feature-item">
+              <span class="header-feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 12a9 9 0 1 0 3-6.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M3 4v5h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+              </span>
+              <span class="header-feature-text">Dinheiro de volta em 30 dias</span>
+            </div>
+            <div class="header-feature-item">
+              <span class="header-feature-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="5" y="11" width="14" height="9" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8 11V8a4 4 0 1 1 8 0v3" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+              </span>
+              <span class="header-feature-text">Pagamento seguro a 100%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+         
     <main>
         
+<div class="container" style="padding-top: 20px;">
+  <nav class="page-breadcrumb" aria-label="Navegação">
+    <ol>
+      <li>
+        <a href="index.html">Início</a>
+      </li>
+      <li>
+        <span class="current">Projetos</span>
+      </li>
+    </ol>
+  </nav>
+</div>
+
+<section class="page-header">
+    <div class="container">
+        <h1>Meus Projectos</h1>
+        <p>Uma vitrine do meu trabalho recente e conquistas</p>
+    </div>
+</section>
+
+<section class="projects-grid">
+    <div class="container">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn" data-filter="api">APIs</button>
+        </div>
+        
+        <div class="projects-container">
+            <div class="project-card" data-category="web">
+                <div class="project-image">
+                    <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/project1.svg" alt="E-Commerce Platform" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="project-placeholder" style="display:none;">
+                        <div class="placeholder-content">
+                            <i class="fas fa-web"></i>
+                            <span class="placeholder-text">E-Commerce Platform</span>
+                            <span class="placeholder-category">web</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-description">
+                        A full-featured e-commerce solution built with React and Node.js, featuring user authentication, payment processing, and admin dashboard.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-category="mobile">
+                <div class="project-image">
+                    <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/project2.svg" alt="Task Management App" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="project-placeholder" style="display:none;">
+                        <div class="placeholder-content">
+                            <i class="fas fa-mobile"></i>
+                            <span class="placeholder-text">Task Management App</span>
+                            <span class="placeholder-category">mobile</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Task Management App</h3>
+                    <p class="project-description">
+                        A mobile application for task management with real-time synchronization, offline support, and intuitive user interface design.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Redux</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-category="api">
+                <div class="project-image">
+                    <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/project3.svg" alt="RESTful API Service" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="project-placeholder" style="display:none;">
+                        <div class="placeholder-content">
+                            <i class="fas fa-api"></i>
+                            <span class="placeholder-text">RESTful API Service</span>
+                            <span class="placeholder-category">api</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">RESTful API Service</h3>
+                    <p class="project-description">
+                        A scalable REST API built with Express.js and PostgreSQL, featuring authentication, rate limiting, and comprehensive documentation.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Express.js</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">JWT</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-category="web">
+                <div class="project-image">
+                    <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/project4.svg" alt="Social Media Dashboard" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="project-placeholder" style="display:none;">
+                        <div class="placeholder-content">
+                            <i class="fas fa-web"></i>
+                            <span class="placeholder-text">Social Media Dashboard</span>
+                            <span class="placeholder-category">web</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Social Media Dashboard</h3>
+                    <p class="project-description">
+                        A comprehensive social media analytics dashboard with real-time data visualization, user engagement metrics, and reporting features.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">D3.js</span>
+                        <span class="tech-tag">Node.js</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-category="web">
+                <div class="project-image">
+                    <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/project5.svg" alt="Learning Management System" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="project-placeholder" style="display:none;">
+                        <div class="placeholder-content">
+                            <i class="fas fa-web"></i>
+                            <span class="placeholder-text">Learning Management System</span>
+                            <span class="placeholder-category">web</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Learning Management System</h3>
+                    <p class="project-description">
+                        An online learning platform with course management, video streaming, progress tracking, and interactive quizzes for educational institutions.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Prisma</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card" data-category="mobile">
+                <div class="project-image">
+                    <img src="https://pwmauserjoselauradiogo.infinityfree.me/assets/images/project6.svg" alt="Fitness Tracking App" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="project-placeholder" style="display:none;">
+                        <div class="placeholder-content">
+                            <i class="fas fa-mobile"></i>
+                            <span class="placeholder-text">Fitness Tracking App</span>
+                            <span class="placeholder-category">mobile</span>
+                        </div>
+                    </div>
+                    <div class="project-overlay">
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                            <a href="#" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Fitness Tracking App</h3>
+                    <p class="project-description">
+                        A comprehensive fitness application with workout tracking, nutrition logging, progress visualization, and social features for fitness enthusiasts.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Flutter</span>
+                        <span class="tech-tag">Firebase</span>
+                        <span class="tech-tag">Charts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
     </main>
 
     <footer>
@@ -135,6 +459,56 @@
         </div>
       </div>
     </footer>
+    <!-- Core Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Mauser Core Library (load first) -->
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/main.js"></script>
+    
+    <!-- Feature Scripts -->
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/cart.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/wishlist.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/search.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/countdown.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/forms.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/carousel.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/performance.js"></script>
+    
+    <!-- UI Enhancement Scripts -->
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/ui-enhancements.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/gallery.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/quick-view.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/mega-menu.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/compare.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/notifications.js"></script>
+    
+    <!-- Page Scripts -->
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/hero.js"></script>
+    <script src="https://pwmauserjoselauradiogo.infinityfree.me/assets/js/newsletter.js"></script>
+    
+    <!-- Page-Specific Scripts -->
+    
+    
+    <script>
+      // Account button click to navigate to profile page
+      const accountBtn = document.querySelector('.account-btn');
+      if (accountBtn) {
+        accountBtn.addEventListener('click', function() {
+          window.location.href = 'detalheperfil.html';
+        });
+      }
+
+      // Initialize cart button click
+      const cartBtn = document.querySelector('.cart-btn');
+      if (cartBtn) {
+        cartBtn.addEventListener('click', function() {
+          // Show cart preview modal
+          const content = document.createElement('div');
+          content.id = 'cart-preview';
+          MauserCart.renderCartPreview(content);
+          Mauser.modal.open(content.innerHTML, { title: 'O Meu Carrinho', size: 'medium' });
+        });
+      }
+    </script>
 </body>
 </html>

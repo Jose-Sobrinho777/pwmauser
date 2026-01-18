@@ -1,0 +1,17 @@
+<section class="categorias-section">
+    <div class="section-header">
+        <h2>{{categoriesSection.title}}</h2>
+        <a href="{{categoriesSection.viewAllLink}}">{{categoriesSection.viewAllText}}</a>
+    </div>
+
+    <div class="categories-grid">
+        {{#categoriesSection.categories}}
+        <div class="category-item">
+            <div class="category-image">
+                <img src="{{image}}" alt="{{name}}">
+            </div>
+            <p class="category-name">{{name}}</p>
+        </div>
+        {{/categoriesSection.categories}}
+    </div>
+</section>

@@ -1,0 +1,241 @@
+<section class="makers-section">
+  <div class="container">
+    <!-- Breadcrumb -->
+    {{> breadcrumb}}
+    
+    <!-- Page Header -->
+    <div class="makers-header">
+      <h1 class="makers-title">DIY Makers Hub</h1>
+      <p class="makers-subtitle">{{pageDescription}}</p>
+    </div>
+
+    <div class="makers-toolbar">
+      <div class="makers-search">
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <input id="makersSearch" type="search" placeholder="{{filters.searchPlaceholder}}" aria-label="Pesquisar projetos">
+      </div>
+
+      <div class="makers-filters">
+        <label class="makers-filter">
+          <span>{{filters.categoryLabel}}</span>
+          <select id="makersCategory">
+            {{#filters.categories}}
+            <option value="{{value}}">{{label}}</option>
+            {{/filters.categories}}
+          </select>
+        </label>
+        <label class="makers-filter">
+          <span>{{filters.difficultyLabel}}</span>
+          <select id="makersDifficulty">
+            {{#filters.difficulties}}
+            <option value="{{value}}">{{label}}</option>
+            {{/filters.difficulties}}
+          </select>
+        </label>
+        <label class="makers-filter">
+          <span>{{filters.durationLabel}}</span>
+          <select id="makersDuration">
+            {{#filters.durations}}
+            <option value="{{value}}">{{label}}</option>
+            {{/filters.durations}}
+          </select>
+        </label>
+      </div>
+
+      <div class="makers-actions">
+        <button class="btn-link" id="makersClear" type="button">{{filters.clearLabel}}</button>
+        <span class="makers-count" id="makersCount"></span>
+      </div>
+    </div>
+
+    <!-- Makers Grid -->
+    <div class="makers-grid">
+      {{#makers}}
+      <div class="maker-card" data-title="{{title}}" data-category="{{category}}" data-difficulty="{{difficulty}}" data-duration="{{duration}}" data-description="{{description}}" data-tools="{{#tools}}{{.}}, {{/tools}}" data-components="{{#components}}{{.}}, {{/components}}">
+        <!-- Project Header -->
+        <div class="maker-card-header">
+          <h2 class="maker-project-title">{{title}}</h2>
+          <div class="maker-meta">
+            <span class="maker-category badge">{{category}}</span>
+            <span class="maker-difficulty badge difficulty-{{difficulty_level}}">{{difficulty}}</span>
+            <span class="maker-duration">
+              <i class="fas fa-clock"></i> {{duration}}
+            </span>
+          </div>
+          <p class="maker-video-caption">{{videoTitle}}</p>
+        </div>
+
+        <!-- Installation Steps -->
+        <div class="maker-installation">
+          <h3>Instruções de Instalação</h3>
+          <div class="installation-steps">
+            {{#installation}}
+            <div class="installation-step">
+              <div class="step-number">
+                <span class="step-circle">{{step}}</span>
+              </div>
+              <div class="step-content">
+                <h4 class="step-title">{{title}}</h4>
+                <p class="step-description">{{description}}</p>
+              </div>
+            </div>
+            {{/installation}}
+          </div>
+        </div>
+
+        <!-- Components & Tools -->
+        <div class="maker-requirements">
+          <div class="requirements-column">
+            <h4>Ferramentas Necessárias</h4>
+            <ul class="maker-tools-list">
+              {{#tools}}
+              <li>
+                <i class="fas fa-check-circle"></i> {{.}}
+              </li>
+              {{/tools}}
+            </ul>
+            {{#toolsDescription}}
+            <p class="requirements-note">{{toolsDescription}}</p>
+            {{/toolsDescription}}
+          </div>
+          <div class="requirements-column">
+            <h4>Componentes</h4>
+            <ul class="maker-components-list">
+              {{#components}}
+              <li>
+                <i class="fas fa-microchip"></i> {{.}}
+              </li>
+              {{/components}}
+            </ul>
+            {{#componentsDescription}}
+            <p class="requirements-note">{{componentsDescription}}</p>
+            {{/componentsDescription}}
+          </div>
+        </div>
+
+        {{#shop}}
+        <div class="maker-shop">
+          <h4>{{title}}</h4>
+          <div class="maker-shop-grid">
+            {{#products}}
+            <a class="maker-shop-card" href="{{link}}">
+              <div class="shop-image">
+                <img src="{{image}}" alt="{{name}}">
+              </div>
+              <div class="shop-info">
+                <div class="shop-name">{{name}}</div>
+                <div class="shop-price">{{price}}</div>
+                <div class="shop-cta">Comprar agora</div>
+              </div>
+            </a>
+            {{/products}}
+          </div>
+        </div>
+        {{/shop}}
+
+        <!-- Price and CTA -->
+        <div class="maker-cta">
+          <div class="maker-price">Custo Aproximado: <strong>{{price}}</strong></div>
+          <button class="btn-primary maker-btn" data-project="{{id}}">Começar Projeto</button>
+        </div>
+      </div>
+      {{/makers}}
+    </div>
+    <div class="makers-empty" id="makersEmpty">{{filters.emptyLabel}}</div>
+  </div>
+</section>
+
+
+<script>
+  document.querySelectorAll('.maker-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const projectId = this.dataset.project;
+      window.location.href = `projetoDIY.html?project=${encodeURIComponent(projectId)}`;
+    });
+  });
+
+  const makerCards = Array.from(document.querySelectorAll('.maker-card'));
+  const searchInput = document.getElementById('makersSearch');
+  const categorySelect = document.getElementById('makersCategory');
+  const difficultySelect = document.getElementById('makersDifficulty');
+  const durationSelect = document.getElementById('makersDuration');
+  const clearBtn = document.getElementById('makersClear');
+  const countEl = document.getElementById('makersCount');
+  const emptyEl = document.getElementById('makersEmpty');
+
+  function normalize(value) {
+    return (value || '').toString().toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+  }
+
+  function durationToMinutes(text) {
+    const normalized = normalize(text);
+    const numberMatch = normalized.match(/(\d+(?:[.,]\d+)?)/);
+    const value = numberMatch ? parseFloat(numberMatch[1].replace(',', '.')) : null;
+    if (!value) return null;
+    if (normalized.includes('hora')) return Math.round(value * 60);
+    if (normalized.includes('min')) return Math.round(value);
+    return null;
+  }
+
+  function matchesDuration(minutes, filter) {
+    if (filter === 'any') return true;
+    if (!minutes) return false;
+    if (filter === 'short') return minutes <= 45;
+    if (filter === 'medium') return minutes > 45 && minutes <= 90;
+    if (filter === 'long') return minutes > 90;
+    return true;
+  }
+
+  function applyFilters() {
+    const searchValue = normalize(searchInput?.value);
+    const categoryValue = categorySelect?.value || 'all';
+    const difficultyValue = difficultySelect?.value || 'all';
+    const durationValue = durationSelect?.value || 'any';
+    let visibleCount = 0;
+
+    makerCards.forEach(card => {
+      const title = card.dataset.title || '';
+      const description = card.dataset.description || '';
+      const category = card.dataset.category || '';
+      const difficulty = card.dataset.difficulty || '';
+      const tools = card.dataset.tools || '';
+      const components = card.dataset.components || '';
+      const durationText = card.dataset.duration || '';
+
+      const haystack = normalize([title, description, category, difficulty, tools, components].join(' '));
+      const matchesSearch = !searchValue || haystack.includes(searchValue);
+      const matchesCategory = categoryValue === 'all' || category === categoryValue;
+      const matchesDifficulty = difficultyValue === 'all' || difficulty === difficultyValue;
+      const durationMinutes = durationToMinutes(durationText);
+      const matchesTime = matchesDuration(durationMinutes, durationValue);
+
+      const isVisible = matchesSearch && matchesCategory && matchesDifficulty && matchesTime;
+      card.style.display = isVisible ? '' : 'none';
+      if (isVisible) visibleCount += 1;
+    });
+
+    if (countEl) {
+      countEl.textContent = `${visibleCount} projeto${visibleCount === 1 ? '' : 's'}`;
+    }
+
+    if (emptyEl) {
+      emptyEl.style.display = visibleCount ? 'none' : 'block';
+    }
+  }
+
+  [searchInput, categorySelect, difficultySelect, durationSelect].forEach(element => {
+    if (!element) return;
+    element.addEventListener('input', applyFilters);
+    element.addEventListener('change', applyFilters);
+  });
+
+  clearBtn?.addEventListener('click', () => {
+    if (searchInput) searchInput.value = '';
+    if (categorySelect) categorySelect.value = 'all';
+    if (difficultySelect) difficultySelect.value = 'all';
+    if (durationSelect) durationSelect.value = 'any';
+    applyFilters();
+  });
+
+  applyFilters();
+</script>

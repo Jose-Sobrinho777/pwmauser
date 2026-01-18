@@ -1,39 +1,115 @@
+
 {
-  "site": {
-    "title": "Arlindo Santos",
-    "description": "Full Stack Developer & Creative Problem Solver",
-    "author": "Arlindo Santos"
+  "company": {
+    "email": "info@mauser.pt",
+    "phone": "218435990",
+    "phoneFormatted": "218 435 990",
+    "name": "Robert Mauser, LDA",
+    "nif": "PT505993058",
+    "location": "Lousa, Portugal",
+    "legalText": "As imagens podem não corresponder exatamente ao produto, mas as suas características essenciais mantêm-se; Os preços e as especificações poderão ser alterados sem aviso prévio; A Robert Mauser, Lda. não se responsabiliza por eventuais erros no site, incluindo preços e dados de produtos; As encomendas só são válidas após confirmação; As marcas mencionadas são propriedade dos respetivos titulares e não estão relacionadas com a Robert Mauser, Lda; Qualquer reprodução de conteúdos exige autorização prévia e por escrito da Robert Mauser, Lda."
   },
-  "hero": {
-    "title": "Hi, I'm Arlindo Santos",
-    "subtitle": "Full Stack Developer & Creative Problem Solver",
-    "buttons": {
-      "projects": "View My Work",
-      "contact": "Get In Touch"
-    }
+  "header": {
+    "logoHref": "https://pwmauserjoselauradiogo.infinityfree.me/",
+    "nav": [
+      { "label": "Home", "href": "https://pwmauserjoselauradiogo.infinityfree.me/" },
+      { "label": "Produtos", "href": "https://pwmauserjoselauradiogo.infinityfree.me/produtoslista.html" },
+      { "label": "Sobre nós", "href": "https://pwmauserjoselauradiogo.infinityfree.me/about.html" },
+      { "label": "Makers", "href": "https://pwmauserjoselauradiogo.infinityfree.me/makers.html" }
+    ],
+    "currency": {
+      "code": "EUR",
+      "flagSrc": "https://api.builder.io/api/v1/image/assets/TEMP/74aeaf1a7b88bcbb6a3e5c230f3b3c6c04c0a0ef?width=26",
+      "label": "Euro"
+    },
+    "language": {
+      "code": "PT",
+      "label": "Portugues",
+      "flagSrc": "https://api.builder.io/api/v1/image/assets/TEMP/13c50e8d0f400d5c2f8dc76a01c4408a574ab63a?width=43",
+      "name": "Portugal"
+    },
+    "search": {
+      "categoryLabel": "Categorias",
+      "placeholder": "Procure por alguma coisa..."
+    },
+    "login": {
+      "label": "login / registo",
+      "href": "https://pwmauserjoselauradiogo.infinityfree.me/login"
+    },
+    "cart": {
+      "count": "5",
+      "total": "1000€"
+    },
+    "features": [
+      { "icon": { "truck": true }, "text": "Encomenda gratis a partir de 199€" },
+      { "icon": { "refund": true }, "text": "Dinheiro de volta em 30 dias" },
+      { "icon": { "lock": true }, "text": "Pagamento seguro a 100%" }
+    ]
   },
-  "features": [
-    {
-      "icon": "fas fa-code",
-      "title": "Web Development",
-      "description": "Building modern, responsive websites and web applications using the latest technologies."
-    },
-    {
-      "icon": "fas fa-mobile-alt",
-      "title": "Mobile Apps",
-      "description": "Creating cross-platform mobile applications with native performance and user experience."
-    },
-    {
-      "icon": "fas fa-server",
-      "title": "Backend Development",
-      "description": "Developing robust APIs and server-side applications with scalable architecture."
-    }
+  "logos": [
+    { "src": "https://api.builder.io/api/v1/image/assets/TEMP/027de388926f1ece5948d3826afb81332e3501fc?width=202", "alt": "Nacex", "height": "28px" },
+    { "src": "https://api.builder.io/api/v1/image/assets/TEMP/34885ce25a1baf0f945b5469c427e6fecb0b8aa4?width=123", "alt": "DPD", "height": "26px" },
+    { "src": "https://api.builder.io/api/v1/image/assets/TEMP/410cd789f9e470b3c541426c2fbd89fb935fb164?width=247", "alt": "MB Way", "height": "40px" },
+    { "src": "https://api.builder.io/api/v1/image/assets/TEMP/5e989076d76cbce522c8ef50d9cff62ba2f833b3?width=75", "alt": "Payment", "height": "14px" },
+    { "src": "https://api.builder.io/api/v1/image/assets/TEMP/2d5a82adff9d507f691322d3a67636e5b08be949?width=48", "alt": "Payment", "height": "14px" },
+    { "src": "https://api.builder.io/api/v1/image/assets/TEMP/58d4c33617085ef8a100148736c187abf654e1cb?width=132", "alt": "Klarna", "height": "14px" }
   ],
-  "cta": {
-    "title": "Ready to Start Your Project?",
-    "description": "Let's work together to bring your ideas to life. Contact me today to discuss your next project.",
-    "button": "Start Project"
+  "socialIcons": [
+    { "url": "#", "name": "Twitter", "icon": "𝕏" },
+    { "url": "#", "name": "Facebook", "icon": "f" },
+    { "url": "#", "name": "Instagram", "icon": "📷" },
+    { "url": "#", "name": "YouTube", "icon": "▶" },
+    { "url": "#", "name": "Pinterest", "icon": "P" }
+  ],
+  "certifications": {
+    "src": "https://api.builder.io/api/v1/image/assets/TEMP/5131dd27f613ef5c7c46a2fcc063e94724fcee5c?width=661",
+    "alt": "Certifications"
   },
-  "siteName": "Mauser",
-  "siteUrl": "https://pwmauserjoselauradiogo.infinityfree.me"
+  "columns": {
+    "services": {
+      "title": "Serviços",
+      "links": [{ "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Imprimir em 3D" }]
+    },
+    "international": {
+      "title": "Internacional"
+    },
+    "stores": {
+      "title": "Lojas Mauser",
+      "links": [
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Freixeira" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Lisboa" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Portela" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Corroios" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Porto" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Funchal" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Leiria" }
+      ]
+    },
+    "orders": {
+      "title": "Encomendas",
+      "links": [
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Custos de Transporte" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Métodos de Pagamento" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Termos e Condições" }
+      ]
+    },
+    "info": {
+      "title": "Informações",
+      "links": [
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Sobre a Mauser" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Lojas Físicas" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Recrutamento" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Revenda" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Contactos" },
+        { "link": "https://www.livroreclamacoes.pt/", "name": "Livro de Reclamações" },
+        { "link": "https://pwmauserjoselauradiogo.infinityfree.me/about.html", "name": "Política de Privacidade" }
+      ]
+    }
+  },
+  "language": {
+    "flagSrc": "https://api.builder.io/api/v1/image/assets/TEMP/13c50e8d0f400d5c2f8dc76a01c4408a574ab63a?width=43",
+    "name": "Portugal",
+    "code": "PT"
+  },
+  "currentYear": "2025"
 }
