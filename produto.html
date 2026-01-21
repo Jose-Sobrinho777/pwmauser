@@ -130,6 +130,15 @@
           </div>
         </div>
       </div>
+    
+      <!-- Promo Banner - Passagem de Ano -->
+      <a href="produtoslista.html" class="promo-banner" aria-label="Ver produtos em promoção">
+        <div class="promo-banner-content">
+          <span class="promo-icon">🎉</span>
+          <span class="promo-text"><strong>Desconto de Passagem de Ano!</strong> Aproveite até 30% OFF em produtos selecionados</span>
+          <span class="promo-cta">Ver Produtos →</span>
+        </div>
+      </a>
       
       <!-- Mobile Navigation Menu -->
       <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
@@ -236,7 +245,10 @@
       <div class="produto-info">
         <div class="produto-header">
           <span class="produto-brand">Anker</span>
-          <a href="produtoslista.html?categoria=carregadores" class="produto-category">Carregadores</a>
+          <div class="produto-categories">
+            <a href="produtoslista.html?categoria=carregadores" class="produto-category">Carregadores</a>
+            <a href="produtoslista.html?categoria=eletricidade" class="produto-category">Eletricidade</a>
+          </div>
         </div>
 
         <h1 class="produto-title">Carregador USB-C 65W Fast Charge</h1>
@@ -776,6 +788,7 @@
   display: flex;
   align-items: center;
   gap: 15px;
+  flex-wrap: wrap;
 }
 
 .produto-brand {
@@ -786,6 +799,13 @@
   letter-spacing: 0.5px;
 }
 
+.produto-categories {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .produto-category {
   font-size: 13px;
   color: #666;
@@ -793,11 +813,12 @@
   padding: 4px 12px;
   background: #f5f5f5;
   border-radius: 20px;
+  transition: all 0.2s ease;
 }
 
 .produto-category:hover {
-  background: #eee;
-  color: #333;
+  background: #3b82f6;
+  color: #fff;
 }
 
 .produto-title {

@@ -27,9 +27,13 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="product-info">
               <h3 class="product-name">${escapeHtml(p.name)}</h3>
               <div class="product-price">${escapeHtml(p.price)}</div>
+              ${p.categories && p.categories.length > 0 ? `
+                <div class="product-categories">
+                  ${p.categories.map(cat => `<a href="${cat.url}" class="product-category-tag" onclick="event.stopPropagation();">${escapeHtml(cat.name)}</a>`).join('')}
+                </div>
+              ` : ''}
               ${p.badge ? `<div class="shipping-badge"><span>${escapeHtml(p.badge)}</span></div>` : ''}
-              ${p.stock ? `<div class="stock-status"><span class="stock-text">${escapeHtml(p.stock)}</span></div>` : ''}
-            </div>
+              ${p.stock ? `<div class="stock-status"><span class="stock-text">${escapeHtml(p.stock)}</span></div>` : ''}            </div>
           </a>
         `;
         grid.appendChild(card);

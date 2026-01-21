@@ -40,6 +40,14 @@
             {{/filters.durations}}
           </select>
         </label>
+        <label class="makers-filter">
+          <span>{{filters.authorLabel}}</span>
+          <select id="makersAuthor">
+            {{#filters.authors}}
+            <option value="{{value}}">{{label}}</option>
+            {{/filters.authors}}
+          </select>
+        </label>
       </div>
 
       <div class="makers-actions">
@@ -51,10 +59,14 @@
     <!-- Makers Grid -->
     <div class="makers-grid">
       {{#makers}}
-      <div class="maker-card" data-title="{{title}}" data-category="{{category}}" data-difficulty="{{difficulty}}" data-duration="{{duration}}" data-description="{{description}}" data-tools="{{#tools}}{{.}}, {{/tools}}" data-components="{{#components}}{{.}}, {{/components}}">
+      <div class="maker-card" data-title="{{title}}" data-category="{{category}}" data-difficulty="{{difficulty}}" data-duration="{{duration}}" data-author="{{author}}" data-description="{{description}}" data-tools="{{#tools}}{{.}}, {{/tools}}" data-components="{{#components}}{{.}}, {{/components}}">
         <!-- Project Header -->
         <div class="maker-card-header">
           <h2 class="maker-project-title">{{title}}</h2>
+          <div class="maker-author">
+            <i class="fas fa-user-circle"></i>
+            <span>{{author}}</span>
+          </div>
           <div class="maker-meta">
             <span class="maker-category badge">{{category}}</span>
             <span class="maker-difficulty badge difficulty-{{difficulty_level}}">{{difficulty}}</span>
@@ -159,6 +171,7 @@
   const categorySelect = document.getElementById('makersCategory');
   const difficultySelect = document.getElementById('makersDifficulty');
   const durationSelect = document.getElementById('makersDuration');
+  const authorSelect = document.getElementById('makersAuthor');
   const clearBtn = document.getElementById('makersClear');
   const countEl = document.getElementById('makersCount');
   const emptyEl = document.getElementById('makersEmpty');
@@ -191,6 +204,7 @@
     const categoryValue = categorySelect?.value || 'all';
     const difficultyValue = difficultySelect?.value || 'all';
     const durationValue = durationSelect?.value || 'any';
+    const authorValue = authorSelect?.value || 'all';
     let visibleCount = 0;
 
     makerCards.forEach(card => {
@@ -201,15 +215,17 @@
       const tools = card.dataset.tools || '';
       const components = card.dataset.components || '';
       const durationText = card.dataset.duration || '';
+      const author = card.dataset.author || '';
 
-      const haystack = normalize([title, description, category, difficulty, tools, components].join(' '));
+      const haystack = normalize([title, description, category, difficulty, tools, components, author].join(' '));
       const matchesSearch = !searchValue || haystack.includes(searchValue);
       const matchesCategory = categoryValue === 'all' || category === categoryValue;
       const matchesDifficulty = difficultyValue === 'all' || difficulty === difficultyValue;
       const durationMinutes = durationToMinutes(durationText);
       const matchesTime = matchesDuration(durationMinutes, durationValue);
+      const matchesAuthor = authorValue === 'all' || author === authorValue;
 
-      const isVisible = matchesSearch && matchesCategory && matchesDifficulty && matchesTime;
+      const isVisible = matchesSearch && matchesCategory && matchesDifficulty && matchesTime && matchesAuthor;
       card.style.display = isVisible ? '' : 'none';
       if (isVisible) visibleCount += 1;
     });
@@ -223,7 +239,7 @@
     }
   }
 
-  [searchInput, categorySelect, difficultySelect, durationSelect].forEach(element => {
+  [searchInput, categorySelect, difficultySelect, durationSelect, authorSelect].forEach(element => {
     if (!element) return;
     element.addEventListener('input', applyFilters);
     element.addEventListener('change', applyFilters);
@@ -234,6 +250,7 @@
     if (categorySelect) categorySelect.value = 'all';
     if (difficultySelect) difficultySelect.value = 'all';
     if (durationSelect) durationSelect.value = 'any';
+    if (authorSelect) authorSelect.value = 'all';
     applyFilters();
   });
 

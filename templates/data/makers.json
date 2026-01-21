@@ -11,6 +11,7 @@
     "categoryLabel": "Categoria",
     "difficultyLabel": "Dificuldade",
     "durationLabel": "Duração",
+    "authorLabel": "Autor",
     "clearLabel": "Limpar filtros",
     "emptyLabel": "Nenhum projeto encontrado com estes filtros.",
     "categories": [
@@ -31,6 +32,12 @@
       { "label": "Até 45 min", "value": "short" },
       { "label": "45-90 min", "value": "medium" },
       { "label": "Mais de 90 min", "value": "long" }
+    ],
+    "authors": [
+      { "label": "Todos", "value": "all" },
+      { "label": "Diogo Santos", "value": "Diogo Santos" },
+      { "label": "Laura Morais", "value": "Laura Morais" },
+      { "label": "José Sobrinho", "value": "José Sobrinho" }
     ]
   },
   "makers": [
@@ -43,6 +50,7 @@
       "category": "Iluminação",
       "difficulty": "Médio",
       "duration": "45 minutos",
+      "author": "Diogo Santos",
       "videoId": "dQw4w9WgXcQ",
       "videoTitle": "Tutorial: Smart Home Lighting System",
       "installation": [
@@ -105,6 +113,7 @@
       "category": "Energia",
       "difficulty": "Fácil",
       "duration": "30 minutos",
+      "author": "Laura Morais",
       "videoId": "9bZkp7q19f0",
       "videoTitle": "DIY Solar Charger - Passo a Passo",
       "installation": [
@@ -162,6 +171,7 @@
       "category": "IoT",
       "difficulty": "Avançado",
       "duration": "2 horas",
+      "author": "José Sobrinho",
       "videoId": "lAXZhUXe4FA",
       "videoTitle": "IoT Temperature Monitor - Tutorial Completo",
       "installation": [
@@ -224,6 +234,7 @@
       "category": "Carregamento",
       "difficulty": "Médio",
       "duration": "1 hora",
+      "author": "Diogo Santos",
       "videoId": "PL1BWqBxT_NYRjqxJm5Ks5hxQGHg",
       "videoTitle": "Custom 65W USB Charger Build",
       "installation": [

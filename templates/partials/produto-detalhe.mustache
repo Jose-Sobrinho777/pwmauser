@@ -54,7 +54,11 @@
       <div class="produto-info">
         <div class="produto-header">
           <span class="produto-brand">{{product.brand}}</span>
-          <a href="{{product.categoryUrl}}" class="produto-category">{{product.category}}</a>
+          <div class="produto-categories">
+            {{#product.categories}}
+            <a href="{{url}}" class="produto-category">{{name}}</a>
+            {{/product.categories}}
+          </div>
         </div>
 
         <h1 class="produto-title">{{product.name}}</h1>
@@ -493,6 +497,7 @@
   display: flex;
   align-items: center;
   gap: 15px;
+  flex-wrap: wrap;
 }
 
 .produto-brand {
@@ -503,6 +508,13 @@
   letter-spacing: 0.5px;
 }
 
+.produto-categories {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .produto-category {
   font-size: 13px;
   color: #666;
@@ -510,11 +522,12 @@
   padding: 4px 12px;
   background: #f5f5f5;
   border-radius: 20px;
+  transition: all 0.2s ease;
 }
 
 .produto-category:hover {
-  background: #eee;
-  color: #333;
+  background: #3b82f6;
+  color: #fff;
 }
 
 .produto-title {

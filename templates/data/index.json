@@ -99,7 +99,11 @@
         "badge": "PORTES GRATIS",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Informática", "url": "produtoslista.html?categoria=informatica" },
+          { "name": "Monitores", "url": "produtoslista.html?categoria=monitores" }
+        ]
       },
       {
         "id": "teclado-logitech",
@@ -109,7 +113,10 @@
         "badge": "PORTES GRATIS",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Periféricos", "url": "produtoslista.html?categoria=perifericos" }
+        ]
       },
       {
         "id": "memoria-ram",
@@ -119,7 +126,11 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Componentes", "url": "produtoslista.html?categoria=componentes" },
+          { "name": "Informática", "url": "produtoslista.html?categoria=informatica" }
+        ]
       },
       {
         "id": "webcam-logitech",
@@ -129,7 +140,11 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Periféricos", "url": "produtoslista.html?categoria=perifericos" },
+          { "name": "Vídeo", "url": "produtoslista.html?categoria=video" }
+        ]
       },
       {
         "id": "router-tp-link",
@@ -139,7 +154,10 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Redes", "url": "produtoslista.html?categoria=redes" }
+        ]
       },
       {
         "id": "rato-logitech",
@@ -149,7 +167,11 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Periféricos", "url": "produtoslista.html?categoria=perifericos" },
+          { "name": "Wireless", "url": "produtoslista.html?categoria=wireless" }
+        ]
       },
       {
         "id": "disco-ssd",
@@ -159,8 +181,14 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Armazenamento", "url": "produtoslista.html?categoria=armazenamento" },
+          { "name": "Componentes", "url": "produtoslista.html?categoria=componentes" },
+          { "name": "Informática", "url": "produtoslista.html?categoria=informatica" }
+        ]
       },
+      
       {
         "id": "fonte-nox",
         "name": "Fonte de Alimentação Nox 600W",
@@ -169,7 +197,12 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Componentes", "url": "produtoslista.html?categoria=componentes" },
+          { "name": "Energia", "url": "produtoslista.html?categoria=energia" },
+          { "name": "Informática", "url": "produtoslista.html?categoria=informatica" }
+        ]
       },
       {
         "id": "caixa-atx-nox",
@@ -179,7 +212,11 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Componentes", "url": "produtoslista.html?categoria=componentes" },
+          { "name": "Gaming", "url": "produtoslista.html?categoria=gaming" }
+        ]
       },
       {
         "id": "switch-tp-link",
@@ -189,7 +226,10 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Redes", "url": "produtoslista.html?categoria=redes" }
+        ]
       },
       {
         "id": "carregador-rapido-65w",
@@ -199,7 +239,12 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Carregadores", "url": "produtoslista.html?categoria=carregadores" },
+          { "name": "Energia", "url": "produtoslista.html?categoria=energia" },
+          { "name": "Acessórios", "url": "produtoslista.html?categoria=acessorios" }
+        ]
       },
       {
         "id": "bateria-portatil-20000mah",
@@ -209,7 +254,11 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Energia", "url": "produtoslista.html?categoria=energia" },
+          { "name": "Portátil", "url": "produtoslista.html?categoria=portatil" }
+        ]
       },
       {
         "id": "cabo-usbc-blindado",
@@ -219,7 +268,10 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Cabos", "url": "produtoslista.html?categoria=cabos" }
+        ]
       },
       {
         "id": "hub-usb-7-portas",
@@ -229,7 +281,11 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Periféricos", "url": "produtoslista.html?categoria=perifericos" },
+          { "name": "Conectividade", "url": "produtoslista.html?categoria=conectividade" }
+        ]
       },
       {
         "id": "power-station-300w",
@@ -239,7 +295,12 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Energia", "url": "produtoslista.html?categoria=energia" },
+          { "name": "Portátil", "url": "produtoslista.html?categoria=portatil" },
+          { "name": "Outdoor", "url": "produtoslista.html?categoria=outdoor" }
+        ]
       },
       {
         "id": "ferramentas-multiuso-42",
@@ -249,7 +310,11 @@
         "badge": "Portes grátis",
         "stock": "Em stock",
         "hasVariants": false,
-        "variants": []
+        "variants": [],
+        "categories": [
+          { "name": "Ferramentas", "url": "produtoslista.html?categoria=ferramentas" },
+          { "name": "DIY", "url": "produtoslista.html?categoria=diy" }
+        ]
       }
     ]
   },

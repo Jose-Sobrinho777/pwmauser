@@ -44,7 +44,15 @@
       { "icon": { "truck": true }, "text": "Encomenda gratis a partir de 199€" },
       { "icon": { "refund": true }, "text": "Dinheiro de volta em 30 dias" },
       { "icon": { "lock": true }, "text": "Pagamento seguro a 100%" }
-    ]
+    ],
+    "promoBanner": {
+      "enabled": true,
+      "icon": "🎉",
+      "text": "Desconto de Passagem de Ano!",
+      "highlight": "Aproveite até 30% OFF em produtos selecionados",
+      "cta": "Ver Produtos →",
+      "link": "produtoslista.html"
+    }
   },
   "logos": [
     { "src": "https://api.builder.io/api/v1/image/assets/TEMP/027de388926f1ece5948d3826afb81332e3501fc?width=202", "alt": "Nacex", "height": "28px" },

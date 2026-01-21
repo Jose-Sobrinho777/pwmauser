@@ -33,7 +33,8 @@ try {
       'stock' => $product['stock'] ?? '',
       'badge' => $product['badge'] ?? '',
       'hasVariants' => $product['hasVariants'] ?? false,
-      'variants' => $product['variants'] ?? []
+      'variants' => $product['variants'] ?? [],
+      'categories' => $product['categories'] ?? []
     ];
   }, $data['productsSection']['products']);
   

@@ -9,8 +9,10 @@
     "id": "prod-001",
     "name": "Carregador USB-C 65W Fast Charge",
     "brand": "Anker",
-    "category": "Carregadores",
-    "categoryUrl": "produtoslista.html?categoria=carregadores",
+    "categories": [
+      { "name": "Carregadores", "url": "produtoslista.html?categoria=carregadores" },
+      { "name": "Eletricidade", "url": "produtoslista.html?categoria=eletricidade" }
+    ],
     "sku": "ANK-65W-USB-C",
     "price": "34,90€",
     "originalPrice": "49,90€",

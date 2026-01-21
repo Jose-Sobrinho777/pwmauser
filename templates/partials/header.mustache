@@ -115,6 +115,17 @@
       </div>
     </div>
   </div>
+
+  <!-- Promo Banner - Passagem de Ano -->
+  {{#header.promoBanner.enabled}}
+  <a href="{{header.promoBanner.link}}" class="promo-banner" aria-label="Ver produtos em promoção">
+    <div class="promo-banner-content">
+      <span class="promo-icon">{{header.promoBanner.icon}}</span>
+      <span class="promo-text"><strong>{{header.promoBanner.text}}</strong> {{header.promoBanner.highlight}}</span>
+      <span class="promo-cta">{{header.promoBanner.cta}}</span>
+    </div>
+  </a>
+  {{/header.promoBanner.enabled}}
   
   <!-- Mobile Navigation Menu -->
   <nav class="mobile-nav" id="mobileNav" aria-hidden="true">

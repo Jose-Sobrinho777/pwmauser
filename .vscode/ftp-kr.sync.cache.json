@@ -42,9 +42,9 @@
       },
       "about.html": {
         "type": "-",
-        "size": 32667,
+        "size": 44962,
         "lmtime": 1768687530109.8142,
-        "modified": false
+        "modified": true
       },
       "api": {
         "config.php": {
@@ -606,9 +606,9 @@
       },
       "contact.html": {
         "type": "-",
-        "size": 27047,
+        "size": 29648,
         "lmtime": 1768687530301.171,
-        "modified": false
+        "modified": true
       },
       "cv.html": {
         "type": "-",
@@ -618,27 +618,27 @@
       },
       "detalheperfil.html": {
         "type": "-",
-        "size": 39719,
+        "size": 42320,
         "lmtime": 1768687530308.153,
-        "modified": false
+        "modified": true
       },
       "gallery-api-1.html": {
         "type": "-",
-        "size": 24198,
+        "size": 26799,
         "lmtime": 1768687530319.1228,
-        "modified": false
+        "modified": true
       },
       "gallery-api.html": {
         "type": "-",
-        "size": 24198,
+        "size": 26799,
         "lmtime": 1768687530326.1052,
-        "modified": false
+        "modified": true
       },
       "gallery.html": {
         "type": "-",
-        "size": 25292,
+        "size": 27893,
         "lmtime": 1768687530336.2783,
-        "modified": false
+        "modified": true
       },
       "index.backup.20260116.html": {
         "type": "-",
@@ -648,9 +648,9 @@
       },
       "index.html": {
         "type": "-",
-        "size": 50563,
+        "size": 53164,
         "lmtime": 1768687530353.58,
-        "modified": false
+        "modified": true
       },
       "index.html.bak": {
         "type": "-",
@@ -680,9 +680,9 @@
       },
       "makers.html": {
         "type": "-",
-        "size": 53780,
+        "size": 56381,
         "lmtime": 1768687530368.5398,
-        "modified": false
+        "modified": true
       },
       "mustache-website": {},
       "mustache-website.code-workspace": {
@@ -1207,33 +1207,33 @@
       },
       "products.html": {
         "type": "-",
-        "size": 25320,
+        "size": 27921,
         "lmtime": 1768687530420.4014,
-        "modified": false
+        "modified": true
       },
       "produto.html": {
         "type": "-",
-        "size": 61387,
+        "size": 63988,
         "lmtime": 1768687530433.3667,
-        "modified": false
+        "modified": true
       },
       "produtoslista.html": {
         "type": "-",
-        "size": 61160,
+        "size": 63761,
         "lmtime": 1768687530466.2788,
-        "modified": false
+        "modified": true
       },
       "projects.html": {
         "type": "-",
-        "size": 36423,
+        "size": 39024,
         "lmtime": 1768687530490.215,
-        "modified": false
+        "modified": true
       },
       "projetoDIY.html": {
         "type": "-",
-        "size": 31749,
+        "size": 34350,
         "lmtime": 1768687530501.5825,
-        "modified": false
+        "modified": true
       },
       "settings.json": {
         "type": "-",

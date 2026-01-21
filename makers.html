@@ -130,6 +130,15 @@
           </div>
         </div>
       </div>
+    
+      <!-- Promo Banner - Passagem de Ano -->
+      <a href="produtoslista.html" class="promo-banner" aria-label="Ver produtos em promoção">
+        <div class="promo-banner-content">
+          <span class="promo-icon">🎉</span>
+          <span class="promo-text"><strong>Desconto de Passagem de Ano!</strong> Aproveite até 30% OFF em produtos selecionados</span>
+          <span class="promo-cta">Ver Produtos →</span>
+        </div>
+      </a>
       
       <!-- Mobile Navigation Menu -->
       <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
@@ -230,6 +239,15 @@
             <option value="long">Mais de 90 min</option>
           </select>
         </label>
+        <label class="makers-filter">
+          <span>Autor</span>
+          <select id="makersAuthor">
+            <option value="all">Todos</option>
+            <option value="Diogo Santos">Diogo Santos</option>
+            <option value="Laura Morais">Laura Morais</option>
+            <option value="José Sobrinho">José Sobrinho</option>
+          </select>
+        </label>
       </div>
 
       <div class="makers-actions">
@@ -240,10 +258,14 @@
 
     <!-- Makers Grid -->
     <div class="makers-grid">
-      <div class="maker-card" data-title="Smart Home Lighting System" data-category="Iluminação" data-difficulty="Médio" data-duration="45 minutos" data-description="Crie um sistema de iluminação inteligente para sua casa com controlo remoto via smartphone" data-tools="Chave de fendas, Multímetro, Alicate, " data-components="Lâmpada Inteligente, Controlador WiFi, Cabos de Conexão, ">
+      <div class="maker-card" data-title="Smart Home Lighting System" data-category="Iluminação" data-difficulty="Médio" data-duration="45 minutos" data-author="Diogo Santos" data-description="Crie um sistema de iluminação inteligente para sua casa com controlo remoto via smartphone" data-tools="Chave de fendas, Multímetro, Alicate, " data-components="Lâmpada Inteligente, Controlador WiFi, Cabos de Conexão, ">
         <!-- Project Header -->
         <div class="maker-card-header">
           <h2 class="maker-project-title">Smart Home Lighting System</h2>
+          <div class="maker-author">
+            <i class="fas fa-user-circle"></i>
+            <span>Diogo Santos</span>
+          </div>
           <div class="maker-meta">
             <span class="maker-category badge">Iluminação</span>
             <span class="maker-difficulty badge difficulty-2">Médio</span>
@@ -372,10 +394,14 @@
           <button class="btn-primary maker-btn" data-project="1">Começar Projeto</button>
         </div>
       </div>
-      <div class="maker-card" data-title="Carregador Solar Portátil" data-category="Energia" data-difficulty="Fácil" data-duration="30 minutos" data-description="Construa um carregador solar portátil para carregar seus dispositivos em qualquer lugar" data-tools="Soldador, Fio de Solda, Termoretrátil, " data-components="Painel Solar, Bateria Portátil, Regulador PWM, Conectores USB, ">
+      <div class="maker-card" data-title="Carregador Solar Portátil" data-category="Energia" data-difficulty="Fácil" data-duration="30 minutos" data-author="Laura Morais" data-description="Construa um carregador solar portátil para carregar seus dispositivos em qualquer lugar" data-tools="Soldador, Fio de Solda, Termoretrátil, " data-components="Painel Solar, Bateria Portátil, Regulador PWM, Conectores USB, ">
         <!-- Project Header -->
         <div class="maker-card-header">
           <h2 class="maker-project-title">Carregador Solar Portátil</h2>
+          <div class="maker-author">
+            <i class="fas fa-user-circle"></i>
+            <span>Laura Morais</span>
+          </div>
           <div class="maker-meta">
             <span class="maker-category badge">Energia</span>
             <span class="maker-difficulty badge difficulty-1">Fácil</span>
@@ -498,10 +524,14 @@
           <button class="btn-primary maker-btn" data-project="2">Começar Projeto</button>
         </div>
       </div>
-      <div class="maker-card" data-title="Sistema de Monitoramento de Temperatura" data-category="IoT" data-difficulty="Avançado" data-duration="2 horas" data-description="Implemente um sistema IoT para monitorar temperatura e humidade em tempo real" data-tools="Soldador, Multímetro, Testador de Continuidade, " data-components="Microcontrolador ESP32, Sensor DHT22, Módulo WiFi, Resistores, ">
+      <div class="maker-card" data-title="Sistema de Monitoramento de Temperatura" data-category="IoT" data-difficulty="Avançado" data-duration="2 horas" data-author="José Sobrinho" data-description="Implemente um sistema IoT para monitorar temperatura e humidade em tempo real" data-tools="Soldador, Multímetro, Testador de Continuidade, " data-components="Microcontrolador ESP32, Sensor DHT22, Módulo WiFi, Resistores, ">
         <!-- Project Header -->
         <div class="maker-card-header">
           <h2 class="maker-project-title">Sistema de Monitoramento de Temperatura</h2>
+          <div class="maker-author">
+            <i class="fas fa-user-circle"></i>
+            <span>José Sobrinho</span>
+          </div>
           <div class="maker-meta">
             <span class="maker-category badge">IoT</span>
             <span class="maker-difficulty badge difficulty-3">Avançado</span>
@@ -633,10 +663,14 @@
           <button class="btn-primary maker-btn" data-project="3">Começar Projeto</button>
         </div>
       </div>
-      <div class="maker-card" data-title="Carregador USB Rápido Custom" data-category="Carregamento" data-difficulty="Médio" data-duration="1 hora" data-description="Crie seu próprio carregador rápido de 65W com proteção inteligente" data-tools="Soldador, Fio de Solda, Multímetro, " data-components="Módulo de Alimentação 65W, Controlador PD, Cabo USB-C, ">
+      <div class="maker-card" data-title="Carregador USB Rápido Custom" data-category="Carregamento" data-difficulty="Médio" data-duration="1 hora" data-author="Diogo Santos" data-description="Crie seu próprio carregador rápido de 65W com proteção inteligente" data-tools="Soldador, Fio de Solda, Multímetro, " data-components="Módulo de Alimentação 65W, Controlador PD, Cabo USB-C, ">
         <!-- Project Header -->
         <div class="maker-card-header">
           <h2 class="maker-project-title">Carregador USB Rápido Custom</h2>
+          <div class="maker-author">
+            <i class="fas fa-user-circle"></i>
+            <span>Diogo Santos</span>
+          </div>
           <div class="maker-meta">
             <span class="maker-category badge">Carregamento</span>
             <span class="maker-difficulty badge difficulty-2">Médio</span>
@@ -775,6 +809,7 @@
   const categorySelect = document.getElementById('makersCategory');
   const difficultySelect = document.getElementById('makersDifficulty');
   const durationSelect = document.getElementById('makersDuration');
+  const authorSelect = document.getElementById('makersAuthor');
   const clearBtn = document.getElementById('makersClear');
   const countEl = document.getElementById('makersCount');
   const emptyEl = document.getElementById('makersEmpty');
@@ -807,6 +842,7 @@
     const categoryValue = categorySelect?.value || 'all';
     const difficultyValue = difficultySelect?.value || 'all';
     const durationValue = durationSelect?.value || 'any';
+    const authorValue = authorSelect?.value || 'all';
     let visibleCount = 0;
 
     makerCards.forEach(card => {
@@ -817,15 +853,17 @@
       const tools = card.dataset.tools || '';
       const components = card.dataset.components || '';
       const durationText = card.dataset.duration || '';
+      const author = card.dataset.author || '';
 
-      const haystack = normalize([title, description, category, difficulty, tools, components].join(' '));
+      const haystack = normalize([title, description, category, difficulty, tools, components, author].join(' '));
       const matchesSearch = !searchValue || haystack.includes(searchValue);
       const matchesCategory = categoryValue === 'all' || category === categoryValue;
       const matchesDifficulty = difficultyValue === 'all' || difficulty === difficultyValue;
       const durationMinutes = durationToMinutes(durationText);
       const matchesTime = matchesDuration(durationMinutes, durationValue);
+      const matchesAuthor = authorValue === 'all' || author === authorValue;
 
-      const isVisible = matchesSearch && matchesCategory && matchesDifficulty && matchesTime;
+      const isVisible = matchesSearch && matchesCategory && matchesDifficulty && matchesTime && matchesAuthor;
       card.style.display = isVisible ? '' : 'none';
       if (isVisible) visibleCount += 1;
     });
@@ -839,7 +877,7 @@
     }
   }
 
-  [searchInput, categorySelect, difficultySelect, durationSelect].forEach(element => {
+  [searchInput, categorySelect, difficultySelect, durationSelect, authorSelect].forEach(element => {
     if (!element) return;
     element.addEventListener('input', applyFilters);
     element.addEventListener('change', applyFilters);
@@ -850,6 +888,7 @@
     if (categorySelect) categorySelect.value = 'all';
     if (difficultySelect) difficultySelect.value = 'all';
     if (durationSelect) durationSelect.value = 'any';
+    if (authorSelect) authorSelect.value = 'all';
     applyFilters();
   });
 
